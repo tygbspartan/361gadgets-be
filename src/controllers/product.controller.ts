@@ -1307,9 +1307,23 @@ export class ProductController {
         throw new NotFoundError("No matching products found to compare.");
       }
 
-      const transformed = ordered.map((p) =>
-        ProductController.transformProductResponse(p, false),
-      );
+      // Approved-review rating per product (same basis as the product page).
+      const ratings = await prisma.review.groupBy({
+        by: ["productId"],
+        where: { productId: { in: ordered.map((p) => p.id) }, isApproved: true },
+        _avg: { rating: true },
+        _count: { _all: true },
+      });
+      const ratingById = new Map(ratings.map((r) => [r.productId, r]));
+
+      const transformed = ordered.map((p) => {
+        const r = ratingById.get(p.id);
+        return {
+          ...ProductController.transformProductResponse(p, false),
+          averageRating: r?._avg.rating ? Math.round(r._avg.rating * 10) / 10 : 0,
+          reviewCount: r?._count._all ?? 0,
+        };
+      });
 
       // Union of spec keys in first-seen order — lets the UI render aligned rows.
       const specKeys: string[] = [];
