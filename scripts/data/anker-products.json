@@ -1,0 +1,3256 @@
+{
+  "_readme": "Anker, soundcore, eufy and Nebula catalogue (all sold under the Anker brand), researched from official spec pages on 2026-11-24. Loaded by scripts/seed-anker-products.ts. price/originalPrice start at the Anker Nepal shop price; change them to yours. category null = no matching 361 category yet (skipped by the seed until you set one). warranty is added as a spec row and an FAQ.",
+  "products": [
+    {
+      "name": "Soundcore Liberty 5 Pro",
+      "line": "soundcore",
+      "model": "A3973",
+      "category": "wireless-earbuds",
+      "price": 34999,
+      "originalPrice": null,
+      "warranty": "18 months",
+      "shortDescription": "Flagship ANC earbuds with an AI chip and a touch-screen charging case.",
+      "description": "Liberty 5 Pro is soundcore's top earbud, built around the Thus AI chip for strong adaptive noise cancelling and very clear calls, even in loud streets and buses. LDAC Hi-Res audio, IP55 sweat and dust protection and a smart case with its own screen make it the pick for anyone who wants the best soundcore makes.",
+      "specifications": [
+        {
+          "key": "Driver",
+          "value": "9.2mm wool-paper diaphragm"
+        },
+        {
+          "key": "ANC",
+          "value": "Adaptive ANC (Thus AI chip)"
+        },
+        {
+          "key": "Bluetooth",
+          "value": "6.1 (case 6.0)"
+        },
+        {
+          "key": "Codecs",
+          "value": "SBC, AAC, LDAC"
+        },
+        {
+          "key": "Battery",
+          "value": "ANC on: 6.5H / 28H with case"
+        },
+        {
+          "key": "Water resistance",
+          "value": "IP55"
+        },
+        {
+          "key": "Charging",
+          "value": "Full charge in 1H, wireless charging case"
+        },
+        {
+          "key": "Extras",
+          "value": "Smart touch-screen case, 20 offline voice commands"
+        }
+      ],
+      "metaTitle": "Soundcore Liberty 5 Pro Price in Nepal",
+      "metaDescription": "Buy Soundcore Liberty 5 Pro in Nepal at 361 Gadgets. Flagship ANC earbuds with an AI chip and a touch-screen charging case.",
+      "specSource": "https://soundcore.com/products/d1203-liberty-5-pro-anc-earbuds-clear-calls"
+    },
+    {
+      "name": "Soundcore Liberty 5",
+      "line": "soundcore",
+      "model": "A3957",
+      "category": "wireless-earbuds",
+      "price": 16999,
+      "originalPrice": null,
+      "warranty": "18 months",
+      "shortDescription": "Adaptive ANC 3.0 earbuds with Dolby Audio and LDAC.",
+      "description": "Liberty 5 brings adaptive noise cancelling that re-tunes itself every 0.3 seconds, Dolby Audio and LDAC Hi-Res sound to a mid-range price. Six mics keep calls clear, multipoint lets you switch between phone and laptop, and up to 48 hours with the case covers a long week of commuting.",
+      "specifications": [
+        {
+          "key": "Driver",
+          "value": "9.2mm wool-paper diaphragm"
+        },
+        {
+          "key": "ANC",
+          "value": "Adaptive ANC 3.0"
+        },
+        {
+          "key": "Bluetooth",
+          "value": "5.4, multipoint"
+        },
+        {
+          "key": "Codecs",
+          "value": "SBC, AAC, LDAC"
+        },
+        {
+          "key": "Battery",
+          "value": "ANC off 12H/48H, ANC on 8H/32H"
+        },
+        {
+          "key": "Fast charge",
+          "value": "10 min = 5H"
+        },
+        {
+          "key": "Audio",
+          "value": "Dolby Audio"
+        },
+        {
+          "key": "Mics",
+          "value": "6 with AI"
+        },
+        {
+          "key": "Water resistance",
+          "value": "IP55"
+        }
+      ],
+      "metaTitle": "Soundcore Liberty 5 Price in Nepal",
+      "metaDescription": "Buy Soundcore Liberty 5 in Nepal at 361 Gadgets. Adaptive ANC 3.0 earbuds with Dolby Audio and LDAC.",
+      "specSource": "https://anker.com/uk/products/a3957-liberty-5-tws-earbuds"
+    },
+    {
+      "name": "Soundcore Liberty 4 Pro",
+      "line": "soundcore",
+      "model": "A3954",
+      "category": "wireless-earbuds",
+      "price": 15999,
+      "originalPrice": 24999,
+      "warranty": "18 months",
+      "shortDescription": "Dual-driver ANC earbuds with a touch-bar display case.",
+      "description": "Liberty 4 Pro pairs a 10.5mm bass driver with a titanium-coated tweeter for detailed, full sound, and uses seven sensors for adaptive noise cancelling. The charging case has a touch bar and display to change ANC levels without your phone, and a 5-minute charge gives about 4 hours of music.",
+      "specifications": [
+        {
+          "key": "Driver",
+          "value": "10.5mm + 4.6mm titanium-coated tweeter (dual)"
+        },
+        {
+          "key": "ANC",
+          "value": "Adaptive ANC, 7 sensors"
+        },
+        {
+          "key": "Bluetooth",
+          "value": "5.3, multipoint"
+        },
+        {
+          "key": "Codecs",
+          "value": "SBC, AAC, LDAC"
+        },
+        {
+          "key": "Battery",
+          "value": "10H / 40H with case"
+        },
+        {
+          "key": "Fast charge",
+          "value": "5 min = 4H"
+        },
+        {
+          "key": "Mics",
+          "value": "6 with AI"
+        },
+        {
+          "key": "Water resistance",
+          "value": "IPX5"
+        },
+        {
+          "key": "Weight",
+          "value": "5.5g per earbud"
+        },
+        {
+          "key": "Extras",
+          "value": "Case with touch bar and display"
+        }
+      ],
+      "metaTitle": "Soundcore Liberty 4 Pro Price in Nepal",
+      "metaDescription": "Buy Soundcore Liberty 4 Pro in Nepal at 361 Gadgets. Dual-driver ANC earbuds with a touch-bar display case.",
+      "specSource": "https://anker.com/uk/products/a3954-liberty-4-pro-tws-earbuds"
+    },
+    {
+      "name": "Soundcore Liberty Buds",
+      "line": "soundcore",
+      "model": "D1200",
+      "category": "wireless-earbuds",
+      "price": 14499,
+      "originalPrice": 16499,
+      "warranty": "18 months",
+      "shortDescription": "Semi-in-ear earbuds with real-time adaptive ANC.",
+      "description": "Liberty Buds give you noise cancelling without the plugged-up feeling of full in-ear tips. The semi-in-ear shape with soft ear fins sits comfortably all day, while 11mm drivers, LDAC, AI translation and Bluetooth 6.1 keep them feature-rich. IP55 rated against sweat and rain.",
+      "specifications": [
+        {
+          "key": "Design",
+          "value": "Semi-in-ear with ear fins"
+        },
+        {
+          "key": "Driver",
+          "value": "11mm dynamic"
+        },
+        {
+          "key": "ANC",
+          "value": "Adaptive ANC 3.0"
+        },
+        {
+          "key": "Bluetooth",
+          "value": "6.1"
+        },
+        {
+          "key": "Codecs",
+          "value": "LDAC, Hi-Res Audio"
+        },
+        {
+          "key": "Battery",
+          "value": "7H / 30H with case (ANC on 6H/26H)"
+        },
+        {
+          "key": "Mics",
+          "value": "4 with AI"
+        },
+        {
+          "key": "Water resistance",
+          "value": "IP55"
+        },
+        {
+          "key": "Extras",
+          "value": "AI translation, spatial audio"
+        }
+      ],
+      "metaTitle": "Soundcore Liberty Buds Price in Nepal",
+      "metaDescription": "Buy Soundcore Liberty Buds in Nepal at 361 Gadgets. Semi-in-ear earbuds with real-time adaptive ANC.",
+      "specSource": "https://soundcore.com/products/d1200-liberty-buds-wireless-semi-in-ear"
+    },
+    {
+      "name": "Soundcore Sport X20",
+      "line": "soundcore",
+      "model": "A3968",
+      "category": "wireless-earbuds",
+      "price": 12999,
+      "originalPrice": null,
+      "warranty": "18 months",
+      "shortDescription": "Workout earbuds with adjustable ear hooks, ANC and IP68.",
+      "description": "Sport X20 is made for the gym and the trail. Rotating, extendable ear hooks lock the buds in place, adaptive ANC blocks out gym noise, and IP68 protection with SweatGuard means sweat and rain are not a worry. Up to 12 hours per charge and 48 hours with the case.",
+      "specifications": [
+        {
+          "key": "Design",
+          "value": "Adjustable rotating ear hooks"
+        },
+        {
+          "key": "Driver",
+          "value": "11mm dynamic, BassUp"
+        },
+        {
+          "key": "ANC",
+          "value": "Adaptive ANC"
+        },
+        {
+          "key": "Bluetooth",
+          "value": "5.4, multipoint"
+        },
+        {
+          "key": "Battery",
+          "value": "ANC off 12H/48H, ANC on 7H/28H"
+        },
+        {
+          "key": "Fast charge",
+          "value": "5 min = 2H"
+        },
+        {
+          "key": "Water resistance",
+          "value": "IP68 (SweatGuard)"
+        }
+      ],
+      "metaTitle": "Soundcore Sport X20 Price in Nepal",
+      "metaDescription": "Buy Soundcore Sport X20 in Nepal at 361 Gadgets. Workout earbuds with adjustable ear hooks, ANC and IP68.",
+      "specSource": "https://anker.com/uk/products/a3968-sport-x20-earbuds"
+    },
+    {
+      "name": "Soundcore C40i",
+      "line": "soundcore",
+      "model": "A3331",
+      "category": "wireless-earbuds",
+      "price": 11999,
+      "originalPrice": null,
+      "warranty": "18 months",
+      "shortDescription": "Open-ear clip-on earbuds that leave your ears free.",
+      "description": "C40i clips onto your ear instead of sitting inside it, so you can hear traffic and conversations while your music plays. Titanium memory wire keeps the fit secure and light (5.8g per bud), physical buttons avoid accidental taps, and Bluetooth 5.4 multipoint connects to phone and laptop at once.",
+      "specifications": [
+        {
+          "key": "Design",
+          "value": "Open-ear clip-on, titanium memory wire"
+        },
+        {
+          "key": "Driver",
+          "value": "12mm x 17mm titanium-coated"
+        },
+        {
+          "key": "Bluetooth",
+          "value": "5.4, multipoint"
+        },
+        {
+          "key": "Battery",
+          "value": "7H / 21H with case"
+        },
+        {
+          "key": "Controls",
+          "value": "Physical buttons"
+        },
+        {
+          "key": "Water resistance",
+          "value": "IPX4"
+        },
+        {
+          "key": "Weight",
+          "value": "5.8g per earbud"
+        }
+      ],
+      "metaTitle": "Soundcore C40i Price in Nepal",
+      "metaDescription": "Buy Soundcore C40i in Nepal at 361 Gadgets. Open-ear clip-on earbuds that leave your ears free.",
+      "specSource": "https://soundcore.com/products/a3331-c40i-clip-earbuds"
+    },
+    {
+      "name": "Soundcore Liberty 4 NC",
+      "line": "soundcore",
+      "model": "A3947",
+      "category": "wireless-earbuds",
+      "price": 9999,
+      "originalPrice": 12999,
+      "warranty": "18 months",
+      "shortDescription": "Up to 98.5% noise reduction with LDAC and 50-hour battery.",
+      "description": "Liberty 4 NC is one of the best-value noise cancelling earbuds you can buy. Adaptive ANC 2.0 adjusts to your ears and surroundings, 11mm drivers with LDAC deliver Hi-Res sound, and you get 10 hours per charge (50 with the case) plus wireless charging and multipoint.",
+      "specifications": [
+        {
+          "key": "Driver",
+          "value": "11mm"
+        },
+        {
+          "key": "ANC",
+          "value": "Adaptive ANC 2.0, up to 98.5% noise reduction"
+        },
+        {
+          "key": "Bluetooth",
+          "value": "5.3, multipoint"
+        },
+        {
+          "key": "Codecs",
+          "value": "SBC, AAC, LDAC"
+        },
+        {
+          "key": "Battery",
+          "value": "10H / 50H with case"
+        },
+        {
+          "key": "Mics",
+          "value": "6 with AI"
+        },
+        {
+          "key": "Water resistance",
+          "value": "IPX4"
+        },
+        {
+          "key": "Weight",
+          "value": "5.2g per earbud"
+        },
+        {
+          "key": "Charging",
+          "value": "Wireless charging case"
+        }
+      ],
+      "metaTitle": "Soundcore Liberty 4 NC Price in Nepal",
+      "metaDescription": "Buy Soundcore Liberty 4 NC in Nepal at 361 Gadgets. Up to 98.5% noise reduction with LDAC and 50-hour battery.",
+      "specSource": "https://anker.com/uk/products/liberty-4-nc-a3947g11"
+    },
+    {
+      "name": "Soundcore P41i",
+      "line": "soundcore",
+      "model": "A3937",
+      "category": "wireless-earbuds",
+      "price": 9499,
+      "originalPrice": 9999,
+      "warranty": "18 months",
+      "shortDescription": "ANC earbuds whose case doubles as a 3,000mAh phone power bank.",
+      "description": "P41i solves two problems at once: noise cancelling earbuds for the commute and a charging case that can top up your phone. The 3,000mAh case gives up to 192 hours of earbud playtime and charges a phone at 10W in an emergency. IPX5 earbuds, 6 mics and BassUp bass.",
+      "specifications": [
+        {
+          "key": "Driver",
+          "value": "11mm titanium-coated composite, BassUp"
+        },
+        {
+          "key": "ANC",
+          "value": "Adaptive ANC"
+        },
+        {
+          "key": "Bluetooth",
+          "value": "5.3"
+        },
+        {
+          "key": "Battery",
+          "value": "ANC off 12H / 192H with case; ANC on 10H / 160H"
+        },
+        {
+          "key": "Case",
+          "value": "3,000mAh, 10W reverse charging for your phone"
+        },
+        {
+          "key": "Fast charge",
+          "value": "10 min = 5H"
+        },
+        {
+          "key": "Mics",
+          "value": "6 with AI"
+        },
+        {
+          "key": "Water resistance",
+          "value": "IPX5 (earbuds)"
+        }
+      ],
+      "metaTitle": "Soundcore P41i Price in Nepal",
+      "metaDescription": "Buy Soundcore P41i in Nepal at 361 Gadgets. ANC earbuds whose case doubles as a 3,000mAh phone power bank.",
+      "specSource": "https://anker.ph/products/soundcore-p41i"
+    },
+    {
+      "name": "Soundcore R60i NC",
+      "line": "soundcore",
+      "model": "D1202",
+      "category": "wireless-earbuds",
+      "price": 5999,
+      "originalPrice": 6999,
+      "warranty": "18 months",
+      "shortDescription": "Budget ANC earbuds with LDAC Hi-Res sound and AI translation.",
+      "description": "R60i NC brings features usually found in pricier earbuds: up to 52dB adaptive noise cancelling, LDAC Hi-Res wireless audio, a 50ms game mode and AI translation in 100+ languages. IP55 rated, with up to 50 hours of total playtime and 10-minute fast charging.",
+      "specifications": [
+        {
+          "key": "Driver",
+          "value": "11mm titanium-coated"
+        },
+        {
+          "key": "ANC",
+          "value": "Adaptive ANC up to 52dB"
+        },
+        {
+          "key": "Codecs",
+          "value": "SBC, AAC, LDAC (Hi-Res Wireless)"
+        },
+        {
+          "key": "Battery",
+          "value": "ANC off 10H/50H, ANC on 8H/40H"
+        },
+        {
+          "key": "Fast charge",
+          "value": "10 min = 3.5H"
+        },
+        {
+          "key": "Mics",
+          "value": "6 with AI"
+        },
+        {
+          "key": "Game mode",
+          "value": "approx. 50ms low latency"
+        },
+        {
+          "key": "Water resistance",
+          "value": "IP55"
+        },
+        {
+          "key": "Extras",
+          "value": "AI translation (100+ languages)"
+        }
+      ],
+      "metaTitle": "Soundcore R60i NC Price in Nepal",
+      "metaDescription": "Buy Soundcore R60i NC in Nepal at 361 Gadgets. Budget ANC earbuds with LDAC Hi-Res sound and AI translation.",
+      "specSource": "https://anker.ph/products/soundcore-r60i-nc-wireless-earbuds"
+    },
+    {
+      "name": "Soundcore R50i NC",
+      "line": "soundcore",
+      "model": "A3959",
+      "category": "wireless-earbuds",
+      "price": 4999,
+      "originalPrice": null,
+      "warranty": "18 months",
+      "shortDescription": "Affordable ANC earbuds with a case that becomes a phone stand.",
+      "description": "R50i NC adds real active noise cancelling (up to 42dB) to soundcore's best-selling budget line. The charging case flips open into a phone stand for watching videos on the go, BassUp powers the 10mm drivers, and you get up to 45 hours with the case.",
+      "specifications": [
+        {
+          "key": "Driver",
+          "value": "10mm, BassUp"
+        },
+        {
+          "key": "ANC",
+          "value": "Adaptive hybrid ANC up to 42dB, transparency mode"
+        },
+        {
+          "key": "Bluetooth",
+          "value": "5.4, multipoint"
+        },
+        {
+          "key": "Battery",
+          "value": "10H / 45H with case (ANC on 7H/30H)"
+        },
+        {
+          "key": "Fast charge",
+          "value": "10 min = 2H"
+        },
+        {
+          "key": "Case",
+          "value": "Doubles as a phone stand"
+        },
+        {
+          "key": "Water resistance",
+          "value": "IP54"
+        }
+      ],
+      "metaTitle": "Soundcore R50i NC Price in Nepal",
+      "metaDescription": "Buy Soundcore R50i NC in Nepal at 361 Gadgets. Affordable ANC earbuds with a case that becomes a phone stand.",
+      "specSource": "https://anker.ph/products/soundcore-r50i-nc-earbuds"
+    },
+    {
+      "name": "Soundcore P30i",
+      "line": "soundcore",
+      "model": "A3959 (P30i)",
+      "category": "wireless-earbuds",
+      "price": 4999,
+      "originalPrice": null,
+      "warranty": "18 months",
+      "shortDescription": "42dB adaptive ANC earbuds with a phone-stand case under Rs 5,000.",
+      "description": "P30i is an easy upgrade from basic earbuds: adaptive noise cancelling up to 42dB, transparency mode, BassUp bass and Bluetooth 5.4. The case doubles as a phone stand, and a 10-minute charge gives 2 hours of listening. IP54 dust and splash resistance.",
+      "specifications": [
+        {
+          "key": "Driver",
+          "value": "10mm, BassUp"
+        },
+        {
+          "key": "ANC",
+          "value": "Adaptive ANC up to 42dB, transparency mode"
+        },
+        {
+          "key": "Bluetooth",
+          "value": "5.4"
+        },
+        {
+          "key": "Battery",
+          "value": "10H / 45H with case"
+        },
+        {
+          "key": "Fast charge",
+          "value": "10 min = 2H"
+        },
+        {
+          "key": "Case",
+          "value": "Doubles as a phone stand"
+        },
+        {
+          "key": "Water resistance",
+          "value": "IP54"
+        },
+        {
+          "key": "Weight",
+          "value": "approx. 54g with case"
+        }
+      ],
+      "metaTitle": "Soundcore P30i Price in Nepal",
+      "metaDescription": "Buy Soundcore P30i in Nepal at 361 Gadgets. 42dB adaptive ANC earbuds with a phone-stand case under Rs 5,000.",
+      "specSource": "https://soundcore.com/au/products/soundcore-p30i"
+    },
+    {
+      "name": "Soundcore P20i",
+      "line": "soundcore",
+      "model": "A3949",
+      "category": "wireless-earbuds",
+      "price": 2999,
+      "originalPrice": 4499,
+      "warranty": "18 months",
+      "shortDescription": "Big-bass budget earbuds with 30-hour battery and app EQ.",
+      "description": "P20i is soundcore's popular entry earbud: 10mm drivers for punchy bass, 10 hours per charge (30 with the case), 22 EQ presets in the soundcore app and a lanyard case that clips to your bag. IPX5 water resistance for workouts and rain.",
+      "specifications": [
+        {
+          "key": "Driver",
+          "value": "10mm dynamic"
+        },
+        {
+          "key": "Bluetooth",
+          "value": "5.3"
+        },
+        {
+          "key": "Battery",
+          "value": "10H earbuds / 30H with case"
+        },
+        {
+          "key": "Fast charge",
+          "value": "10 min = 2H"
+        },
+        {
+          "key": "Mics",
+          "value": "2 with AI call noise reduction"
+        },
+        {
+          "key": "Water resistance",
+          "value": "IPX5"
+        },
+        {
+          "key": "Weight",
+          "value": "approx. 4.3g per earbud"
+        },
+        {
+          "key": "App",
+          "value": "soundcore app, 22 EQ presets"
+        }
+      ],
+      "metaTitle": "Soundcore P20i Price in Nepal",
+      "metaDescription": "Buy Soundcore P20i in Nepal at 361 Gadgets. Big-bass budget earbuds with 30-hour battery and app EQ.",
+      "specSource": "https://soundcore.com/products/p20i"
+    },
+    {
+      "name": "Soundcore K20i",
+      "line": "soundcore",
+      "model": "A3994",
+      "category": "wireless-earbuds",
+      "price": 2999,
+      "originalPrice": 5200,
+      "warranty": "18 months",
+      "shortDescription": "Lightweight semi-in-ear earbuds with 13mm drivers.",
+      "description": "K20i weighs only 3.3g per earbud and sits lightly in the ear without silicone tips, ideal if regular earbuds feel uncomfortable. 13mm drivers with BassUp, a low-latency game mode, AI call noise reduction and up to 36 hours with the case.",
+      "specifications": [
+        {
+          "key": "Design",
+          "value": "Semi-in-ear"
+        },
+        {
+          "key": "Driver",
+          "value": "13mm dynamic, BassUp"
+        },
+        {
+          "key": "Bluetooth",
+          "value": "5.3"
+        },
+        {
+          "key": "Battery",
+          "value": "6H / 36H with case"
+        },
+        {
+          "key": "Fast charge",
+          "value": "10 min = 2H"
+        },
+        {
+          "key": "Mics",
+          "value": "2 with AI ENC"
+        },
+        {
+          "key": "Game mode",
+          "value": "Low latency"
+        },
+        {
+          "key": "Water resistance",
+          "value": "IPX5"
+        },
+        {
+          "key": "Weight",
+          "value": "3.3g per earbud"
+        }
+      ],
+      "metaTitle": "Soundcore K20i Price in Nepal",
+      "metaDescription": "Buy Soundcore K20i in Nepal at 361 Gadgets. Lightweight semi-in-ear earbuds with 13mm drivers.",
+      "specSource": "https://soundcore.com/eu/products/a3994"
+    },
+    {
+      "name": "Soundcore Space 2",
+      "line": "soundcore",
+      "model": "D1402",
+      "category": "wireless-headphones",
+      "price": 25999,
+      "originalPrice": null,
+      "warranty": "18 months",
+      "shortDescription": "Comfortable ANC headphones with up to 70-hour battery.",
+      "description": "Space 2 is built for long days and long trips. Four-stage adaptive ANC focuses on low rumble like engines and generators, memory-foam cushions keep it comfortable for hours, and you get 50 hours with ANC on (70 off). LDAC Hi-Res wireless, multipoint and a 3.5mm jack.",
+      "specifications": [
+        {
+          "key": "Type",
+          "value": "Over-ear, closed-back"
+        },
+        {
+          "key": "Driver",
+          "value": "40mm double-layer diaphragm"
+        },
+        {
+          "key": "ANC",
+          "value": "4-stage adaptive ANC (low-frequency focus)"
+        },
+        {
+          "key": "Bluetooth",
+          "value": "6.0, multipoint"
+        },
+        {
+          "key": "Codecs",
+          "value": "SBC, AAC, LDAC (Hi-Res wireless)"
+        },
+        {
+          "key": "Battery",
+          "value": "ANC on 50H / ANC off 70H"
+        },
+        {
+          "key": "Fast charge",
+          "value": "5 min = 4H"
+        },
+        {
+          "key": "Wired",
+          "value": "3.5mm AUX, Hi-Res Audio"
+        },
+        {
+          "key": "Weight",
+          "value": "approx. 264g"
+        },
+        {
+          "key": "Extras",
+          "value": "Nap mode white noise"
+        }
+      ],
+      "metaTitle": "Soundcore Space 2 Price in Nepal",
+      "metaDescription": "Buy Soundcore Space 2 in Nepal at 361 Gadgets. Comfortable ANC headphones with up to 70-hour battery.",
+      "specSource": "https://soundcore.com/products/d1402-space-2-comfortable-noise-cancelling-headphones"
+    },
+    {
+      "name": "Soundcore Space Q45",
+      "line": "soundcore",
+      "model": "A3040",
+      "category": "wireless-headphones",
+      "price": 19999,
+      "originalPrice": 22000,
+      "warranty": "18 months",
+      "shortDescription": "Adaptive ANC headphones with LDAC and 50-hour battery.",
+      "description": "Space Q45 blocks up to 98% of noise with adaptive ANC and five manual levels, and its 40mm double-layer drivers support LDAC Hi-Res wireless. With 50 hours of ANC playtime and multipoint Bluetooth 5.3, it is a strong all-rounder for work, travel and study.",
+      "specifications": [
+        {
+          "key": "Type",
+          "value": "Over-ear"
+        },
+        {
+          "key": "Driver",
+          "value": "40mm double-layer diaphragm (silk + ceramic)"
+        },
+        {
+          "key": "ANC",
+          "value": "Adaptive ANC, up to 98% reduction, 5 levels"
+        },
+        {
+          "key": "Bluetooth",
+          "value": "5.3, multipoint"
+        },
+        {
+          "key": "Codecs",
+          "value": "SBC, AAC, LDAC"
+        },
+        {
+          "key": "Battery",
+          "value": "ANC on 50H / ANC off 65H"
+        },
+        {
+          "key": "Fast charge",
+          "value": "5 min = 4H"
+        },
+        {
+          "key": "Weight",
+          "value": "approx. 292g"
+        }
+      ],
+      "metaTitle": "Soundcore Space Q45 Price in Nepal",
+      "metaDescription": "Buy Soundcore Space Q45 in Nepal at 361 Gadgets. Adaptive ANC headphones with LDAC and 50-hour battery.",
+      "specSource": "https://soundcore.com/products/space-q45-a3040011"
+    },
+    {
+      "name": "Soundcore Space One",
+      "line": "soundcore",
+      "model": "A3035",
+      "category": "wireless-headphones",
+      "price": 16999,
+      "originalPrice": null,
+      "warranty": "18 months",
+      "shortDescription": "Popular adaptive ANC headphones with 2x stronger voice reduction.",
+      "description": "Space One is one of the best-value noise cancelling headphones around. Adaptive ANC cuts up to 98% of noise and is especially good at muting voices, while LDAC Hi-Res sound, 40 hours of ANC playtime and a soft, light headband make it easy to wear all day.",
+      "specifications": [
+        {
+          "key": "Type",
+          "value": "Over-ear"
+        },
+        {
+          "key": "Driver",
+          "value": "40mm dynamic"
+        },
+        {
+          "key": "ANC",
+          "value": "Adaptive ANC, up to 98% reduction, 2x stronger voice reduction"
+        },
+        {
+          "key": "Transparency",
+          "value": "5 levels"
+        },
+        {
+          "key": "Bluetooth",
+          "value": "5.3, multipoint"
+        },
+        {
+          "key": "Codecs",
+          "value": "SBC, AAC, LDAC"
+        },
+        {
+          "key": "Battery",
+          "value": "ANC on 40H / ANC off 55H"
+        },
+        {
+          "key": "Weight",
+          "value": "approx. 265g"
+        }
+      ],
+      "metaTitle": "Soundcore Space One Price in Nepal",
+      "metaDescription": "Buy Soundcore Space One in Nepal at 361 Gadgets. Popular adaptive ANC headphones with 2x stronger voice reduction.",
+      "specSource": "https://soundcore.com/products/space-one-a3035011"
+    },
+    {
+      "name": "Soundcore Q30",
+      "line": "soundcore",
+      "model": "A3028",
+      "category": "wireless-headphones",
+      "price": 13999,
+      "originalPrice": 15000,
+      "warranty": "18 months",
+      "shortDescription": "Classic hybrid ANC headphones with three noise modes.",
+      "description": "Q30 uses hybrid active noise cancelling with Transport, Outdoor and Indoor modes, so you can match it to a bus ride, a windy street or a busy office. 40mm silk diaphragm drivers, up to 60 hours of playback and a foldable design with Hi-Res audio over AUX.",
+      "specifications": [
+        {
+          "key": "Type",
+          "value": "Over-ear, foldable"
+        },
+        {
+          "key": "Driver",
+          "value": "40mm silk diaphragm"
+        },
+        {
+          "key": "ANC",
+          "value": "Hybrid ANC, 3 modes (Transport, Outdoor, Indoor)"
+        },
+        {
+          "key": "Codecs",
+          "value": "SBC, AAC"
+        },
+        {
+          "key": "Battery",
+          "value": "ANC on 40H / ANC off 60H"
+        },
+        {
+          "key": "Fast charge",
+          "value": "5 min = 4H"
+        },
+        {
+          "key": "Wired",
+          "value": "3.5mm AUX, Hi-Res Audio"
+        },
+        {
+          "key": "Weight",
+          "value": "approx. 260g"
+        }
+      ],
+      "metaTitle": "Soundcore Q30 Price in Nepal",
+      "metaDescription": "Buy Soundcore Q30 in Nepal at 361 Gadgets. Classic hybrid ANC headphones with three noise modes.",
+      "specSource": "https://soundcore.com/products/a3028011"
+    },
+    {
+      "name": "Soundcore Q20i",
+      "line": "soundcore",
+      "model": "A3004",
+      "category": "wireless-headphones",
+      "price": 9999,
+      "originalPrice": null,
+      "warranty": "18 months",
+      "shortDescription": "Hybrid ANC headphones with 60-hour battery under Rs 10,000.",
+      "description": "Q20i brings hybrid noise cancelling (4 mics) and BassUp bass to an affordable price. Get 40 hours with ANC on and 60 hours off, transparency mode for hearing announcements, dual-device connection and app EQ with 22 presets.",
+      "specifications": [
+        {
+          "key": "Type",
+          "value": "Over-ear, foldable"
+        },
+        {
+          "key": "Driver",
+          "value": "40mm dynamic, BassUp"
+        },
+        {
+          "key": "ANC",
+          "value": "Hybrid ANC (4 mics), up to 90% reduction, transparency mode"
+        },
+        {
+          "key": "Bluetooth",
+          "value": "5.0, dual connection"
+        },
+        {
+          "key": "Battery",
+          "value": "ANC on 40H / ANC off 60H"
+        },
+        {
+          "key": "Fast charge",
+          "value": "5 min = 4H"
+        },
+        {
+          "key": "Wired",
+          "value": "3.5mm AUX, Hi-Res Audio"
+        },
+        {
+          "key": "Weight",
+          "value": "246g"
+        }
+      ],
+      "metaTitle": "Soundcore Q20i Price in Nepal",
+      "metaDescription": "Buy Soundcore Q20i in Nepal at 361 Gadgets. Hybrid ANC headphones with 60-hour battery under Rs 10,000.",
+      "specSource": "https://soundcore.com/products/q20i-a3004z11"
+    },
+    {
+      "name": "Soundcore Q11i",
+      "line": "soundcore",
+      "model": "A3005",
+      "category": "wireless-headphones",
+      "price": 5999,
+      "originalPrice": null,
+      "warranty": "18 months",
+      "shortDescription": "Over-ear Bluetooth headphones with one-touch bass boost and 60H battery.",
+      "description": "Q11i keeps things simple: comfortable over-ear cups, 40mm drivers, a dedicated BassUp button for instant extra bass and a 60-hour battery. Multipoint Bluetooth 5.3, Hi-Res audio over AUX and replaceable ear cushions. No ANC.",
+      "specifications": [
+        {
+          "key": "Type",
+          "value": "Over-ear"
+        },
+        {
+          "key": "Driver",
+          "value": "40mm dynamic, BassUp button"
+        },
+        {
+          "key": "ANC",
+          "value": "None"
+        },
+        {
+          "key": "Bluetooth",
+          "value": "5.3, multipoint"
+        },
+        {
+          "key": "Battery",
+          "value": "60H"
+        },
+        {
+          "key": "Fast charge",
+          "value": "5 min = 4H"
+        },
+        {
+          "key": "Wired",
+          "value": "3.5mm AUX, Hi-Res Audio"
+        },
+        {
+          "key": "Ear cushions",
+          "value": "Detachable"
+        },
+        {
+          "key": "Weight",
+          "value": "approx. 240g"
+        }
+      ],
+      "metaTitle": "Soundcore Q11i Price in Nepal",
+      "metaDescription": "Buy Soundcore Q11i in Nepal at 361 Gadgets. Over-ear Bluetooth headphones with one-touch bass boost and 60H battery.",
+      "specSource": "https://soundcore.com/products/soundcore-q11i"
+    },
+    {
+      "name": "Soundcore H30i",
+      "line": "soundcore",
+      "model": "A3012",
+      "category": "wireless-headphones",
+      "price": 3999,
+      "originalPrice": null,
+      "warranty": "18 months",
+      "shortDescription": "Light on-ear Bluetooth headphones with 70-hour battery.",
+      "description": "H30i weighs only 183g and folds flat, making it an easy everyday headphone for students and commuters. 40mm drivers with Pure Bass, a huge 70-hour battery, 5-minute fast charging and Bluetooth 5.3 multipoint. App EQ supported.",
+      "specifications": [
+        {
+          "key": "Type",
+          "value": "On-ear, foldable"
+        },
+        {
+          "key": "Driver",
+          "value": "40mm dynamic, Pure Bass"
+        },
+        {
+          "key": "Bluetooth",
+          "value": "5.3, multipoint"
+        },
+        {
+          "key": "Battery",
+          "value": "70H"
+        },
+        {
+          "key": "Fast charge",
+          "value": "5 min = 4H"
+        },
+        {
+          "key": "App",
+          "value": "soundcore app EQ"
+        },
+        {
+          "key": "Weight",
+          "value": "183g"
+        }
+      ],
+      "metaTitle": "Soundcore H30i Price in Nepal",
+      "metaDescription": "Buy Soundcore H30i in Nepal at 361 Gadgets. Light on-ear Bluetooth headphones with 70-hour battery.",
+      "specSource": "https://service.soundcore.com/article-description/Technical-specifications-of-soundcore-H30i"
+    },
+    {
+      "name": "Soundcore Strike 1",
+      "line": "soundcore",
+      "model": "A3811",
+      "category": "gaming-headsets",
+      "price": 9499,
+      "originalPrice": 9999,
+      "warranty": "18 months",
+      "shortDescription": "Wired gaming headset with 52mm drivers and cooling gel cushions.",
+      "description": "Strike 1 uses large 52mm drivers tuned to bring out footsteps and gunfire in FPS games. Cooling gel-infused memory foam keeps long sessions comfortable, and the detachable noise-isolating mic keeps team chat clear. 3.5mm wired, works with PC, PS4/PS5, Xbox, Switch and phones.",
+      "specifications": [
+        {
+          "key": "Type",
+          "value": "Wired over-ear gaming headset"
+        },
+        {
+          "key": "Driver",
+          "value": "52mm dynamic"
+        },
+        {
+          "key": "Microphone",
+          "value": "Detachable noise-isolating boom mic (IPX5)"
+        },
+        {
+          "key": "Connection",
+          "value": "3.5mm jack (splitter included)"
+        },
+        {
+          "key": "Compatibility",
+          "value": "PC, PS4, Xbox, Mac, Switch, mobile"
+        },
+        {
+          "key": "Ear cushions",
+          "value": "Cooling gel-infused memory foam"
+        },
+        {
+          "key": "Extras",
+          "value": "Volume limiter"
+        },
+        {
+          "key": "Weight",
+          "value": "approx. 390g"
+        }
+      ],
+      "metaTitle": "Soundcore Strike 1 Price in Nepal",
+      "metaDescription": "Buy Soundcore Strike 1 in Nepal at 361 Gadgets. Wired gaming headset with 52mm drivers and cooling gel cushions.",
+      "specSource": "https://ankerjapan.com/products/a3811"
+    },
+    {
+      "name": "Space One Pro Travel Case",
+      "line": "soundcore",
+      "model": "A3062 case",
+      "category": null,
+      "price": 2999,
+      "originalPrice": null,
+      "warranty": "18 months",
+      "shortDescription": "Magnetic hard-shell travel case for soundcore Space One Pro.",
+      "description": "A protective case made to fit the foldable soundcore Space One Pro. Stiff PU leather protects against scratches and bumps, the magnetic button opens with one touch, and it weighs only about 100g. Headphones not included.",
+      "specifications": [
+        {
+          "key": "Fits",
+          "value": "soundcore Space One Pro headphones"
+        },
+        {
+          "key": "Material",
+          "value": "Stiff PU leather inside and out"
+        },
+        {
+          "key": "Closure",
+          "value": "Magnetic metal button"
+        },
+        {
+          "key": "Dimensions",
+          "value": "141.9 x 94.5 x 109mm"
+        },
+        {
+          "key": "Weight",
+          "value": "approx. 100g"
+        },
+        {
+          "key": "Note",
+          "value": "Headphones not included; not for water exposure"
+        }
+      ],
+      "metaTitle": "Space One Pro Travel Case Price in Nepal",
+      "metaDescription": "Buy Space One Pro Travel Case in Nepal at 361 Gadgets. Magnetic hard-shell travel case for soundcore Space One Pro.",
+      "specSource": "https://soundcore.com/products/a3062z11-97-travel-case"
+    },
+    {
+      "name": "Soundcore Rave Party 2",
+      "line": "soundcore",
+      "model": "A3399",
+      "category": "bluetooth-speakers",
+      "price": 29999,
+      "originalPrice": null,
+      "warranty": "18 months",
+      "shortDescription": "120W party speaker with light show, mic input and PartyCast 2.0.",
+      "description": "Rave Party 2 is built for house parties, picnics and events. 120W stereo sound with BassUp, a light show synced to your music, a mic input for karaoke and PartyCast 2.0 to link more soundcore speakers. 16 hours of playtime and IPX4 splash resistance.",
+      "specifications": [
+        {
+          "key": "Output",
+          "value": "120W stereo"
+        },
+        {
+          "key": "Battery",
+          "value": "16H"
+        },
+        {
+          "key": "Bluetooth",
+          "value": "5.3"
+        },
+        {
+          "key": "Water resistance",
+          "value": "IPX4"
+        },
+        {
+          "key": "Lights",
+          "value": "Music-synced light show"
+        },
+        {
+          "key": "Inputs",
+          "value": "Mic input, AUX"
+        },
+        {
+          "key": "Multi-speaker",
+          "value": "PartyCast 2.0"
+        },
+        {
+          "key": "Extras",
+          "value": "BassUp, custom EQ, power bank output"
+        },
+        {
+          "key": "Weight",
+          "value": "approx. 5.3kg"
+        }
+      ],
+      "metaTitle": "Soundcore Rave Party 2 Price in Nepal",
+      "metaDescription": "Buy Soundcore Rave Party 2 in Nepal at 361 Gadgets. 120W party speaker with light show, mic input and PartyCast 2.0.",
+      "specSource": "https://content.abt.com/documents/156107/anker-speaker-RAVEPARTY2-owners-manual.pdf"
+    },
+    {
+      "name": "Soundcore Rave Neo 2",
+      "line": "soundcore",
+      "model": "A33A1",
+      "category": "bluetooth-speakers",
+      "price": 20999,
+      "originalPrice": null,
+      "warranty": "18 months",
+      "shortDescription": "80W waterproof party speaker that floats.",
+      "description": "Rave Neo 2 pushes 80W of stereo sound up to 101dB with BassUp, plus an LED light show. It is IPX7 waterproof and floats, so pool parties and rainy evenings are no problem. 18 hours of playtime, a built-in handle and PartyCast to add more speakers.",
+      "specifications": [
+        {
+          "key": "Output",
+          "value": "80W stereo, up to 101dB"
+        },
+        {
+          "key": "Battery",
+          "value": "18H"
+        },
+        {
+          "key": "Bluetooth",
+          "value": "5.3"
+        },
+        {
+          "key": "Water resistance",
+          "value": "IPX7 (floats)"
+        },
+        {
+          "key": "Lights",
+          "value": "LED light show"
+        },
+        {
+          "key": "Multi-speaker",
+          "value": "PartyCast"
+        },
+        {
+          "key": "Extras",
+          "value": "BassUp, Indoor/Outdoor modes, built-in handle"
+        }
+      ],
+      "metaTitle": "Soundcore Rave Neo 2 Price in Nepal",
+      "metaDescription": "Buy Soundcore Rave Neo 2 in Nepal at 361 Gadgets. 80W waterproof party speaker that floats.",
+      "specSource": "https://ru.soundcore.com A33A1 manual"
+    },
+    {
+      "name": "Soundcore Boom 2",
+      "line": "soundcore",
+      "model": "A3138",
+      "category": "bluetooth-speakers",
+      "price": 17999,
+      "originalPrice": null,
+      "warranty": "18 months",
+      "shortDescription": "80W outdoor speaker with subwoofer, RGB lights and power bank.",
+      "description": "Boom 2 has a dedicated subwoofer and BassUp 2.0 for deep bass you can feel outdoors. It is IPX7 waterproof and floats, runs up to 24 hours, has RGB lights, a carry handle and a built-in power bank to charge your phone on trips.",
+      "specifications": [
+        {
+          "key": "Output",
+          "value": "80W (BassUp 2.0), racetrack subwoofer"
+        },
+        {
+          "key": "Battery",
+          "value": "24H"
+        },
+        {
+          "key": "Bluetooth",
+          "value": "5.3"
+        },
+        {
+          "key": "Water resistance",
+          "value": "IPX7, floatable"
+        },
+        {
+          "key": "Lights",
+          "value": "RGB lights"
+        },
+        {
+          "key": "Multi-speaker",
+          "value": "PartyCast 2.0"
+        },
+        {
+          "key": "Extras",
+          "value": "Built-in power bank, carrying handle, custom EQ"
+        }
+      ],
+      "metaTitle": "Soundcore Boom 2 Price in Nepal",
+      "metaDescription": "Buy Soundcore Boom 2 in Nepal at 361 Gadgets. 80W outdoor speaker with subwoofer, RGB lights and power bank.",
+      "specSource": "https://soundcore.com/products/boom2-bluetooth-speaker-for-bass"
+    },
+    {
+      "name": "Soundcore Glow",
+      "line": "soundcore",
+      "model": "A3166",
+      "category": "bluetooth-speakers",
+      "price": 16999,
+      "originalPrice": null,
+      "warranty": "18 months",
+      "shortDescription": "30W 360-degree speaker with a synced light show.",
+      "description": "Glow fills a room from every direction with 30W 360-degree sound from a 2.5-inch driver and two passive radiators. Lights pulse in time with the music, IP67 protection makes it safe outdoors, and you get up to 18 hours of playtime.",
+      "specifications": [
+        {
+          "key": "Output",
+          "value": "30W 360-degree sound, 2.5\" driver + 2 passive radiators"
+        },
+        {
+          "key": "Battery",
+          "value": "18H"
+        },
+        {
+          "key": "Water resistance",
+          "value": "IP67"
+        },
+        {
+          "key": "Lights",
+          "value": "Synchronized light show"
+        },
+        {
+          "key": "Multi-speaker",
+          "value": "PartyCast 2.0"
+        },
+        {
+          "key": "Extras",
+          "value": "BassUp, custom EQ"
+        },
+        {
+          "key": "Weight",
+          "value": "approx. 800g"
+        }
+      ],
+      "metaTitle": "Soundcore Glow Price in Nepal",
+      "metaDescription": "Buy Soundcore Glow in Nepal at 361 Gadgets. 30W 360-degree speaker with a synced light show.",
+      "specSource": "https://soundcore.com/products/glow-a3166011"
+    },
+    {
+      "name": "Soundcore Boom Go 3i",
+      "line": "soundcore",
+      "model": "D5103",
+      "category": "bluetooth-speakers",
+      "price": 14999,
+      "originalPrice": null,
+      "warranty": "18 months",
+      "shortDescription": "Palm-size 15W rugged speaker with IP68 and power bank.",
+      "description": "Boom Go 3i is small enough to clip to a backpack but loud at up to 92dB. IP68 dust and waterproof, drop-tested from 1m, with up to 24 hours of playtime, music-synced lights and a 4,800mAh battery that can top up your phone.",
+      "specifications": [
+        {
+          "key": "Output",
+          "value": "15W, up to 92dB, BassUp 2.0"
+        },
+        {
+          "key": "Battery",
+          "value": "Up to 24H (40H in Eco Mode)"
+        },
+        {
+          "key": "Bluetooth",
+          "value": "6.0"
+        },
+        {
+          "key": "Water resistance",
+          "value": "IP68, 1m drop-tested"
+        },
+        {
+          "key": "Lights",
+          "value": "Music-synced light modes"
+        },
+        {
+          "key": "Power bank",
+          "value": "4,800mAh, charges your phone"
+        },
+        {
+          "key": "Extras",
+          "value": "2-in-1 mount strap, battery display"
+        },
+        {
+          "key": "Weight",
+          "value": "approx. 380g"
+        },
+        {
+          "key": "Dimensions",
+          "value": "106 x 102 x 45.5mm"
+        }
+      ],
+      "metaTitle": "Soundcore Boom Go 3i Price in Nepal",
+      "metaDescription": "Buy Soundcore Boom Go 3i in Nepal at 361 Gadgets. Palm-size 15W rugged speaker with IP68 and power bank.",
+      "specSource": "https://soundcore.com/products/d5103-boom-go-3i-portable-speaker-for-powerful-sound"
+    },
+    {
+      "name": "Soundcore Boom 3i",
+      "line": "soundcore",
+      "model": "D5100",
+      "category": "bluetooth-speakers",
+      "price": 12499,
+      "originalPrice": null,
+      "warranty": "18 months",
+      "shortDescription": "50W rugged speaker that floats upright in water.",
+      "description": "Boom 3i is soundcore's toughest speaker: IP68, saltwater resistant and built to float upright while playing. 50W with BassUp 2.0 and bass down to 56Hz, 16 hours of playtime, a voice amplifier and an emergency alarm for treks and camping.",
+      "specifications": [
+        {
+          "key": "Output",
+          "value": "50W, BassUp 2.0, bass down to 56Hz"
+        },
+        {
+          "key": "Battery",
+          "value": "16H"
+        },
+        {
+          "key": "Bluetooth",
+          "value": "5.3"
+        },
+        {
+          "key": "Water resistance",
+          "value": "IP68, floats upright, saltwater-resistant"
+        },
+        {
+          "key": "Extras",
+          "value": "Voice amplifier, emergency alarm, Buzz Clean, detachable strap"
+        },
+        {
+          "key": "Weight",
+          "value": "approx. 770g"
+        },
+        {
+          "key": "Dimensions",
+          "value": "210 x 85 x 78mm"
+        }
+      ],
+      "metaTitle": "Soundcore Boom 3i Price in Nepal",
+      "metaDescription": "Buy Soundcore Boom 3i in Nepal at 361 Gadgets. 50W rugged speaker that floats upright in water.",
+      "specSource": "https://soundcore.com/uk/products/d5100-boom-3i-waterproof-bluetooth-speaker"
+    },
+    {
+      "name": "Soundcore Select 3",
+      "line": "soundcore",
+      "model": "A3172",
+      "category": "bluetooth-speakers",
+      "price": 7999,
+      "originalPrice": null,
+      "warranty": "18 months",
+      "shortDescription": "16W stereo portable speaker with BassUp and IP67.",
+      "description": "Select 3 is a compact stereo speaker for rooms, rooftops and picnics. Two 8W drivers with BassUp, up to 20 hours of playtime, IP67 dust and water protection and PartyCast support.",
+      "specifications": [
+        {
+          "key": "Output",
+          "value": "16W (2 x 8W) stereo, BassUp"
+        },
+        {
+          "key": "Battery",
+          "value": "Up to 20H"
+        },
+        {
+          "key": "Bluetooth",
+          "value": "5.0"
+        },
+        {
+          "key": "Water resistance",
+          "value": "IP67"
+        },
+        {
+          "key": "Multi-speaker",
+          "value": "PartyCast"
+        },
+        {
+          "key": "Weight",
+          "value": "approx. 570g"
+        },
+        {
+          "key": "Dimensions",
+          "value": "184 x 63 x 53mm"
+        }
+      ],
+      "metaTitle": "Soundcore Select 3 Price in Nepal",
+      "metaDescription": "Buy Soundcore Select 3 in Nepal at 361 Gadgets. 16W stereo portable speaker with BassUp and IP67.",
+      "specSource": "https://costco.anker.com/products/soundcore-select-3",
+      "note": "Anker Nepal lists 8W/12H/light show which looks like Glow Mini copy - verify on box"
+    },
+    {
+      "name": "Soundcore Mini 3 Pro",
+      "line": "soundcore",
+      "model": "A3127",
+      "category": "bluetooth-speakers",
+      "price": 6199,
+      "originalPrice": null,
+      "warranty": "18 months",
+      "shortDescription": "Pocket speaker with BassUp, RGB lights and IPX7.",
+      "description": "Mini 3 Pro is a small cylinder speaker that hangs from its loop and still delivers 6W with BassUp. Up to 15 hours of playtime, IPX7 waterproofing, RGB lighting, PartyCast and app EQ. Charges over USB-C.",
+      "specifications": [
+        {
+          "key": "Output",
+          "value": "6W, BassUp"
+        },
+        {
+          "key": "Battery",
+          "value": "15H"
+        },
+        {
+          "key": "Bluetooth",
+          "value": "5.0"
+        },
+        {
+          "key": "Water resistance",
+          "value": "IPX7"
+        },
+        {
+          "key": "Lights",
+          "value": "RGB light show"
+        },
+        {
+          "key": "Multi-speaker",
+          "value": "PartyCast"
+        },
+        {
+          "key": "Charging",
+          "value": "USB-C"
+        },
+        {
+          "key": "App",
+          "value": "soundcore app EQ"
+        },
+        {
+          "key": "Weight",
+          "value": "approx. 250g"
+        }
+      ],
+      "metaTitle": "Soundcore Mini 3 Pro Price in Nepal",
+      "metaDescription": "Buy Soundcore Mini 3 Pro in Nepal at 361 Gadgets. Pocket speaker with BassUp, RGB lights and IPX7.",
+      "specSource": "https://anker.com.sg/products/...mini-3-pro...a3127"
+    },
+    {
+      "name": "Soundcore Select 4 Go",
+      "line": "soundcore",
+      "model": "A31X1",
+      "category": "bluetooth-speakers",
+      "price": 4499,
+      "originalPrice": 8000,
+      "warranty": "18 months",
+      "shortDescription": "Ultra-portable 5W speaker with 20-hour battery that floats.",
+      "description": "Select 4 Go is soundcore's smallest speaker: light, strap-equipped and IP67 dust and waterproof, so it even floats. 5W of clear sound, 20 hours of playtime and TWS pairing to make a stereo pair.",
+      "specifications": [
+        {
+          "key": "Output",
+          "value": "5W"
+        },
+        {
+          "key": "Battery",
+          "value": "20H"
+        },
+        {
+          "key": "Bluetooth",
+          "value": "5.4"
+        },
+        {
+          "key": "Water resistance",
+          "value": "IP67, floats"
+        },
+        {
+          "key": "Stereo pairing",
+          "value": "TWS"
+        },
+        {
+          "key": "Extras",
+          "value": "Carry strap"
+        },
+        {
+          "key": "Weight",
+          "value": "approx. 265g"
+        }
+      ],
+      "metaTitle": "Soundcore Select 4 Go Price in Nepal",
+      "metaDescription": "Buy Soundcore Select 4 Go in Nepal at 361 Gadgets. Ultra-portable 5W speaker with 20-hour battery that floats.",
+      "specSource": "https://soundcore.com/au/products/a31x1"
+    },
+    {
+      "name": "Soundcore Pyro Mini",
+      "line": "soundcore",
+      "model": "A31A0",
+      "category": "bluetooth-speakers",
+      "price": 4299,
+      "originalPrice": 5999,
+      "warranty": "18 months",
+      "shortDescription": "Compact 6W speaker with lights, AUX and memory card slot.",
+      "description": "Pyro Mini is a budget speaker with a 57mm driver, 12 light effects and 10 hours of playtime. Play music over Bluetooth 5.3, AUX or a microSD/TF card, and pair two for stereo. Not waterproof.",
+      "specifications": [
+        {
+          "key": "Output",
+          "value": "6W, 57mm driver"
+        },
+        {
+          "key": "Battery",
+          "value": "10H"
+        },
+        {
+          "key": "Bluetooth",
+          "value": "5.3"
+        },
+        {
+          "key": "Stereo pairing",
+          "value": "TWS"
+        },
+        {
+          "key": "Inputs",
+          "value": "AUX, TF/microSD card"
+        },
+        {
+          "key": "Lights",
+          "value": "12 light effects"
+        },
+        {
+          "key": "Water resistance",
+          "value": "Not waterproof"
+        },
+        {
+          "key": "Dimensions",
+          "value": "125 x 83 x 86mm"
+        }
+      ],
+      "metaTitle": "Soundcore Pyro Mini Price in Nepal",
+      "metaDescription": "Buy Soundcore Pyro Mini in Nepal at 361 Gadgets. Compact 6W speaker with lights, AUX and memory card slot.",
+      "specSource": "https://service.soundcore.com/article-description/soundcore-Pyro-Mini-FAQ"
+    },
+    {
+      "name": "Anker MagGo Power Bank 10K Slim",
+      "line": "anker",
+      "model": "A1664",
+      "category": "power-banks",
+      "price": 15999,
+      "originalPrice": null,
+      "warranty": "18 months",
+      "shortDescription": "Ultra-slim Qi2 magnetic power bank, 10,000mAh, 15W wireless.",
+      "description": "At just 14.7mm thick, this is Anker's thinnest MagGo power bank. It snaps onto MagSafe iPhones and charges at up to 15W wirelessly with Qi2 certification, or 30W over USB-C for any phone. ActiveShield keeps the surface cool.",
+      "specifications": [
+        {
+          "key": "Capacity",
+          "value": "10,000mAh"
+        },
+        {
+          "key": "Wireless output",
+          "value": "Qi2 certified 15W magnetic"
+        },
+        {
+          "key": "USB-C",
+          "value": "30W in/out"
+        },
+        {
+          "key": "Compatibility",
+          "value": "MagSafe iPhone 12-17 series, AirPods with wireless case"
+        },
+        {
+          "key": "Safety",
+          "value": "ActiveShield, surface kept under 40C"
+        },
+        {
+          "key": "Thickness",
+          "value": "14.7mm"
+        },
+        {
+          "key": "Dimensions",
+          "value": "104 x 70.6 x 14.7mm"
+        },
+        {
+          "key": "Weight",
+          "value": "approx. 216g"
+        }
+      ],
+      "metaTitle": "Anker MagGo Power Bank 10K Slim Price in Nepal",
+      "metaDescription": "Buy Anker MagGo Power Bank 10K Slim in Nepal at 361 Gadgets. Ultra-slim Qi2 magnetic power bank, 10,000mAh, 15W wireless.",
+      "specSource": "https://anker.com/products/a1664-maggo-10000mah-power-bank"
+    },
+    {
+      "name": "Anker Power Bank 20K 87W Built-In USB-C Cable",
+      "line": "anker",
+      "model": "A1383",
+      "category": "power-banks",
+      "price": 12999,
+      "originalPrice": null,
+      "warranty": "18 months",
+      "shortDescription": "20,000mAh, 87W power bank with built-in USB-C cable - charges laptops.",
+      "description": "Enough power to charge a laptop: 87W shared across three devices and up to 65W from the built-in USB-C cable or USB-C port, so a MacBook Air reaches about 50% in 30 minutes. Recharges in about 1.5 hours with a 65W charger. Airline approved.",
+      "specifications": [
+        {
+          "key": "Capacity",
+          "value": "20,000mAh"
+        },
+        {
+          "key": "Total output",
+          "value": "87W across 3 devices"
+        },
+        {
+          "key": "Built-in USB-C cable",
+          "value": "65W max"
+        },
+        {
+          "key": "USB-C port",
+          "value": "65W max (in/out)"
+        },
+        {
+          "key": "USB-A port",
+          "value": "22.5W max"
+        },
+        {
+          "key": "Input",
+          "value": "Up to 65W, full recharge approx. 1.5H"
+        },
+        {
+          "key": "Cable durability",
+          "value": "10,000+ bends"
+        },
+        {
+          "key": "Flight",
+          "value": "Airline approved"
+        },
+        {
+          "key": "Dimensions",
+          "value": "157.5 x 73.5 x 26mm"
+        },
+        {
+          "key": "Weight",
+          "value": "approx. 431g"
+        }
+      ],
+      "metaTitle": "Anker Power Bank 20K 87W Built-In USB-C Cable Price in Nepal",
+      "metaDescription": "Buy Anker Power Bank 20K 87W Built-In USB-C Cable in Nepal at 361 Gadgets. 20,000mAh, 87W power bank with built-in USB-C cable - charges laptops.",
+      "specSource": "https://service.anker.com/product-description/a085g00000GjEw8AAF"
+    },
+    {
+      "name": "Anker Nano Power Bank 10K 45W Retractable",
+      "line": "anker",
+      "model": "A1638",
+      "category": "power-banks",
+      "price": 9999,
+      "originalPrice": null,
+      "warranty": "18 months",
+      "shortDescription": "10,000mAh, 45W power bank with a retractable USB-C cable.",
+      "description": "A pull-out 70cm USB-C cable means you never forget your cable. 45W output fast-charges phones and tablets, a smart display shows remaining battery, and pass-through lets you charge the bank and your phone together. 16% smaller than standard 10K banks.",
+      "specifications": [
+        {
+          "key": "Capacity",
+          "value": "10,000mAh"
+        },
+        {
+          "key": "Max output",
+          "value": "45W (single USB-C)"
+        },
+        {
+          "key": "Input",
+          "value": "30W max, full recharge approx. 2H"
+        },
+        {
+          "key": "Built-in cable",
+          "value": "70cm retractable USB-C, 20,000-bend tested"
+        },
+        {
+          "key": "Ports",
+          "value": "Retractable USB-C cable + USB-C port + USB-A port"
+        },
+        {
+          "key": "Display",
+          "value": "Smart display"
+        },
+        {
+          "key": "Extras",
+          "value": "Pass-through charging, flight approved"
+        },
+        {
+          "key": "Dimensions",
+          "value": "81 x 50 x 36mm"
+        },
+        {
+          "key": "Weight",
+          "value": "approx. 230g"
+        }
+      ],
+      "metaTitle": "Anker Nano Power Bank 10K 45W Retractable Price in Nepal",
+      "metaDescription": "Buy Anker Nano Power Bank 10K 45W Retractable in Nepal at 361 Gadgets. 10,000mAh, 45W power bank with a retractable USB-C cable.",
+      "specSource": "https://anker.com/products/a1638-10k-45w-power-bank"
+    },
+    {
+      "name": "Anker Zolo Power Bank 10K 35W Dual USB-C Cables",
+      "line": "anker",
+      "model": "A110L",
+      "category": "power-banks",
+      "price": 7499,
+      "originalPrice": null,
+      "warranty": "18 months",
+      "shortDescription": "10,000mAh, 35W power bank with two built-in USB-C cables.",
+      "description": "Two braided USB-C cables built in, plus a USB-C and USB-A port, so you can charge four devices at once. 35W output gives fast charging for iPhone and Samsung, and the cables are tested to 10,000 bends.",
+      "specifications": [
+        {
+          "key": "Capacity",
+          "value": "10,000mAh"
+        },
+        {
+          "key": "Max output",
+          "value": "35W (USB-C cables and port)"
+        },
+        {
+          "key": "USB-A",
+          "value": "22.5W"
+        },
+        {
+          "key": "Input",
+          "value": "20W"
+        },
+        {
+          "key": "Ports",
+          "value": "2 built-in USB-C cables + USB-C port + USB-A port (4 devices)"
+        },
+        {
+          "key": "Cable durability",
+          "value": "10,000+ bends, braided"
+        },
+        {
+          "key": "Dimensions",
+          "value": "110 x 65.5 x 25mm"
+        },
+        {
+          "key": "Weight",
+          "value": "approx. 221g"
+        }
+      ],
+      "metaTitle": "Anker Zolo 10K 35W Power Bank Price in Nepal",
+      "metaDescription": "Buy Anker Zolo Power Bank 10K 35W Dual USB-C Cables in Nepal at 361 Gadgets. 10,000mAh, 35W power bank with two built-in USB-C cables.",
+      "specSource": "https://anker.com/uk/products/a110l012"
+    },
+    {
+      "name": "Anker Zolo Power Bank 10K Built-In USB-C and Lightning",
+      "line": "anker",
+      "model": "A1680",
+      "category": "power-banks",
+      "price": 7499,
+      "originalPrice": 8999,
+      "warranty": "18 months",
+      "shortDescription": "10,000mAh power bank with built-in USB-C and Lightning cables.",
+      "description": "Made for mixed households with iPhones and Android phones: built-in USB-C (30W) and Lightning cables, plus extra USB-C and USB-A ports. A digital display shows the exact battery level.",
+      "specifications": [
+        {
+          "key": "Capacity",
+          "value": "10,000mAh"
+        },
+        {
+          "key": "USB-C output",
+          "value": "30W max"
+        },
+        {
+          "key": "Lightning cable output",
+          "value": "27W max"
+        },
+        {
+          "key": "USB-A",
+          "value": "22.5W max"
+        },
+        {
+          "key": "Multi-device",
+          "value": "15W total when charging several"
+        },
+        {
+          "key": "Ports",
+          "value": "Built-in USB-C + Lightning cables, USB-C port, USB-A port"
+        },
+        {
+          "key": "Display",
+          "value": "Digital battery display"
+        },
+        {
+          "key": "Dimensions",
+          "value": "110 x 65.5 x 25mm"
+        },
+        {
+          "key": "Weight",
+          "value": "approx. 221g"
+        }
+      ],
+      "metaTitle": "Anker Zolo 10K Lightning Power Bank Price in Nepal",
+      "metaDescription": "Buy Anker Zolo Power Bank 10K Built-In USB-C and Lightning in Nepal at 361 Gadgets. 10,000mAh power bank with built-in USB-C and Lightning cables.",
+      "specSource": "https://anker.com/uk/products/a1680-anker-zolo-power-bank-10k-built-in-usb-c-and-lightning-cable"
+    },
+    {
+      "name": "Anker Zolo Power Bank 5K 15W",
+      "line": "anker",
+      "model": "A110K",
+      "category": "power-banks",
+      "price": 4999,
+      "originalPrice": null,
+      "warranty": "18 months",
+      "shortDescription": "Compact 5,000mAh LiFePO4 power bank with carry strap.",
+      "description": "A small, safer power bank using lithium iron phosphate (LiFePO4) cells. 15W USB-C and USB-A output, a percentage display and a built-in strap to carry it by hand or hang it on a bag.",
+      "specifications": [
+        {
+          "key": "Capacity",
+          "value": "5,000mAh"
+        },
+        {
+          "key": "Battery cells",
+          "value": "LiFePO4 (lithium iron phosphate)"
+        },
+        {
+          "key": "Output",
+          "value": "15W (USB-C or USB-A, 15W combined)"
+        },
+        {
+          "key": "Input",
+          "value": "15W USB-C"
+        },
+        {
+          "key": "Ports",
+          "value": "1 USB-C, 1 USB-A"
+        },
+        {
+          "key": "Display",
+          "value": "Battery percentage display"
+        },
+        {
+          "key": "Extras",
+          "value": "Built-in carry strap, CB/IEC certified"
+        }
+      ],
+      "metaTitle": "Anker Zolo Power Bank 5K 15W Price in Nepal",
+      "metaDescription": "Buy Anker Zolo Power Bank 5K 15W in Nepal at 361 Gadgets. Compact 5,000mAh LiFePO4 power bank with carry strap.",
+      "specSource": "https://anker.com/eu-en/products/a110k-anker-zolo-power-bank-5k-15w"
+    },
+    {
+      "name": "Anker Nano Power Bank 22.5W Built-In USB-C Connector",
+      "line": "anker",
+      "model": "A1653",
+      "category": "power-banks",
+      "price": 3499,
+      "originalPrice": 4999,
+      "warranty": "18 months",
+      "shortDescription": "Cable-free 5,000mAh power bank that plugs straight into your phone.",
+      "description": "A tiny 100g power bank with a foldable USB-C connector that plugs straight into your phone, no cable needed. 22.5W fast charging, works with most cases up to 4.9mm thick, and recharges through its own USB-C port.",
+      "specifications": [
+        {
+          "key": "Capacity",
+          "value": "5,000mAh"
+        },
+        {
+          "key": "Output",
+          "value": "22.5W max (built-in foldable USB-C connector)"
+        },
+        {
+          "key": "Ports",
+          "value": "Foldable USB-C connector + USB-C port (in/out)"
+        },
+        {
+          "key": "Case fit",
+          "value": "Phone cases up to 4.9mm thick"
+        },
+        {
+          "key": "Safety",
+          "value": "ActiveShield 2.0"
+        },
+        {
+          "key": "Material",
+          "value": "75% recycled plastic exterior"
+        },
+        {
+          "key": "Dimensions",
+          "value": "77 x 36.8 x 25mm"
+        },
+        {
+          "key": "Weight",
+          "value": "approx. 100g"
+        }
+      ],
+      "metaTitle": "Anker Nano 5K 22.5W Power Bank Price in Nepal",
+      "metaDescription": "Buy Anker Nano Power Bank 22.5W Built-In USB-C Connector in Nepal at 361 Gadgets. Cable-free 5,000mAh power bank that plugs straight into your phone.",
+      "specSource": "https://anker.com/products/a1653-usb-c-portable-charger-5000mah"
+    },
+    {
+      "name": "Anker Prime Charger 250W 6 Ports",
+      "line": "anker",
+      "model": "A2345",
+      "category": "phone-chargers",
+      "price": 28999,
+      "originalPrice": 34000,
+      "warranty": "18 months",
+      "shortDescription": "250W 6-port GaNPrime desktop charging station with LCD and dial.",
+      "description": "Power a whole desk from one charger: 4 USB-C and 2 USB-A ports with 250W total and up to 140W from a single port for a 16-inch MacBook Pro. A 2.26-inch LCD shows live power, and a control dial lets you prioritise devices.",
+      "specifications": [
+        {
+          "key": "Total output",
+          "value": "250W"
+        },
+        {
+          "key": "Ports",
+          "value": "4 USB-C + 2 USB-A"
+        },
+        {
+          "key": "Max single port",
+          "value": "140W USB-C"
+        },
+        {
+          "key": "Display",
+          "value": "2.26\" LCD with control dial"
+        },
+        {
+          "key": "Technology",
+          "value": "GaNPrime, ActiveShield"
+        },
+        {
+          "key": "Input",
+          "value": "100-240V"
+        },
+        {
+          "key": "Dimensions",
+          "value": "106.2 x 40.2 x 92.5mm"
+        },
+        {
+          "key": "Weight",
+          "value": "approx. 640g"
+        },
+        {
+          "key": "Type",
+          "value": "Desktop charger with power cord"
+        }
+      ],
+      "metaTitle": "Anker Prime Charger 250W 6 Ports Price in Nepal",
+      "metaDescription": "Buy Anker Prime Charger 250W 6 Ports in Nepal at 361 Gadgets. 250W 6-port GaNPrime desktop charging station with LCD and dial.",
+      "specSource": "https://anker.com/products/a2345-anker-prime-charger-250w-6-ports-ganprime"
+    },
+    {
+      "name": "Anker Prime Charger 160W 3 Ports Smart Display",
+      "line": "anker",
+      "model": "A2687",
+      "category": "phone-chargers",
+      "price": 17999,
+      "originalPrice": 22999,
+      "warranty": "18 months",
+      "shortDescription": "AirPods-size 160W GaN charger with smart display.",
+      "description": "Three USB-C ports with 160W total and up to 140W from one port, in a charger about the size of an AirPods case. The smart display and touch control show power per port, so one charger handles laptop, tablet and phone.",
+      "specifications": [
+        {
+          "key": "Total output",
+          "value": "160W"
+        },
+        {
+          "key": "Ports",
+          "value": "3 USB-C"
+        },
+        {
+          "key": "Max single port",
+          "value": "140W"
+        },
+        {
+          "key": "Display",
+          "value": "Smart display with touch control"
+        },
+        {
+          "key": "Protocols",
+          "value": "PD 3.1, PPS, QC, Anker protocol"
+        },
+        {
+          "key": "Input",
+          "value": "100-240V, 2.0A"
+        },
+        {
+          "key": "Dimensions",
+          "value": "65 x 52 x 35mm"
+        },
+        {
+          "key": "Weight",
+          "value": "220g"
+        }
+      ],
+      "metaTitle": "Anker Prime 160W Charger Price in Nepal",
+      "metaDescription": "Buy Anker Prime Charger 160W 3 Ports Smart Display in Nepal at 361 Gadgets. AirPods-size 160W GaN charger with smart display.",
+      "specSource": "https://anker.com/products/a2687-anker-prime-charger-160w-3-ports-gan"
+    },
+    {
+      "name": "Anker Charger 140W 4-Port PD 3.1",
+      "line": "anker",
+      "model": "A2697",
+      "category": "phone-chargers",
+      "price": 11999,
+      "originalPrice": null,
+      "warranty": "18 months",
+      "shortDescription": "140W 4-port laptop charger with colour display and 240W cable.",
+      "description": "Charge four devices at once with 3 USB-C and 1 USB-A port. Either top USB-C port can deliver 140W for a MacBook Pro, the colour display shows charging status and temperature, and a 5ft 240W cable is included.",
+      "specifications": [
+        {
+          "key": "Total output",
+          "value": "140W"
+        },
+        {
+          "key": "Ports",
+          "value": "3 USB-C + 1 USB-A"
+        },
+        {
+          "key": "Max single port",
+          "value": "140W (USB-C1/C2)"
+        },
+        {
+          "key": "Display",
+          "value": "HD colour display, rotatable"
+        },
+        {
+          "key": "Safety",
+          "value": "ActiveShield 2.0"
+        },
+        {
+          "key": "Input",
+          "value": "100-240V, 2.6A"
+        },
+        {
+          "key": "In the box",
+          "value": "5ft 240W USB-C to USB-C cable"
+        },
+        {
+          "key": "Dimensions",
+          "value": "69 x 69 x 36mm"
+        },
+        {
+          "key": "Weight",
+          "value": "approx. 275g (charger)"
+        }
+      ],
+      "metaTitle": "Anker Charger 140W 4-Port PD 3.1 Price in Nepal",
+      "metaDescription": "Buy Anker Charger 140W 4-Port PD 3.1 in Nepal at 361 Gadgets. 140W 4-port laptop charger with colour display and 240W cable.",
+      "specSource": "https://service.anker.com/article-description/Specification-of-Anker-140W-Charger-A2697"
+    },
+    {
+      "name": "Anker Charger 100W 3 Ports Smart Display",
+      "line": "anker",
+      "model": "B121B",
+      "category": "phone-chargers",
+      "price": 9999,
+      "originalPrice": null,
+      "warranty": "18 months",
+      "shortDescription": "100W 3-port GaN charger with smart display and foldable plug.",
+      "description": "Two USB-C and one USB-A port with 100W from any USB-C port, in a travel-size body with a foldable plug. The display shows real-time charging details, and a low-current mode charges earbuds and watches safely.",
+      "specifications": [
+        {
+          "key": "Total output",
+          "value": "100W"
+        },
+        {
+          "key": "Ports",
+          "value": "2 USB-C + 1 USB-A"
+        },
+        {
+          "key": "Max single port",
+          "value": "100W USB-C"
+        },
+        {
+          "key": "Display",
+          "value": "Smart display (status, temperature, port power)"
+        },
+        {
+          "key": "Low-current mode",
+          "value": "95W + 5W for earbuds and wearables"
+        },
+        {
+          "key": "Plug",
+          "value": "Foldable"
+        },
+        {
+          "key": "Dimensions",
+          "value": "69 x 55 x 34mm"
+        },
+        {
+          "key": "Weight",
+          "value": "approx. 212g"
+        }
+      ],
+      "metaTitle": "Anker Charger 100W 3 Ports Smart Display Price in Nepal",
+      "metaDescription": "Buy Anker Charger 100W 3 Ports Smart Display in Nepal at 361 Gadgets. 100W 3-port GaN charger with smart display and foldable plug.",
+      "specSource": "https://anker.com/products/a121b-100w-3-ports-gan-charger"
+    },
+    {
+      "name": "Anker Zolo Charger 70W 4-Port",
+      "line": "anker",
+      "model": "A121C",
+      "category": "phone-chargers",
+      "price": 6999,
+      "originalPrice": 7999,
+      "warranty": "18 months",
+      "shortDescription": "70W 4-port charger for laptop, phone and more.",
+      "description": "One compact charger for four devices: three USB-C ports (70W from one port) and a USB-A port. Enough for a laptop and phone at the same time, with GaN efficiency and a foldable plug.",
+      "specifications": [
+        {
+          "key": "Total output",
+          "value": "70W"
+        },
+        {
+          "key": "Ports",
+          "value": "3 USB-C + 1 USB-A"
+        },
+        {
+          "key": "Max single port",
+          "value": "70W (USB-C), 22.5W (USB-A)"
+        },
+        {
+          "key": "Multi-port",
+          "value": "67.5W (2 ports), 64.5W (3-4 ports)"
+        },
+        {
+          "key": "Protocol",
+          "value": "PD 3.0, GaN"
+        },
+        {
+          "key": "Plug",
+          "value": "Foldable"
+        },
+        {
+          "key": "Dimensions",
+          "value": "49 x 49 x 47mm"
+        },
+        {
+          "key": "Weight",
+          "value": "approx. 139g"
+        }
+      ],
+      "metaTitle": "Anker Zolo Charger 70W 4-Port Price in Nepal",
+      "metaDescription": "Buy Anker Zolo Charger 70W 4-Port in Nepal at 361 Gadgets. 70W 4-port charger for laptop, phone and more.",
+      "specSource": "https://anker.com/uk/products/a121c"
+    },
+    {
+      "name": "Anker 735 Charger GaNPrime 65W",
+      "line": "anker",
+      "model": "A2668",
+      "category": "phone-chargers",
+      "price": 4499,
+      "originalPrice": null,
+      "warranty": "18 months",
+      "shortDescription": "65W 3-port GaNPrime charger for laptop, tablet and phone.",
+      "description": "A popular all-rounder: 65W from a single USB-C port for laptops, or share power across 2 USB-C and 1 USB-A ports with PowerIQ 4.0. Foldable plug, ActiveShield 2.0 temperature monitoring and only 132g.",
+      "specifications": [
+        {
+          "key": "Total output",
+          "value": "65W"
+        },
+        {
+          "key": "Ports",
+          "value": "2 USB-C + 1 USB-A"
+        },
+        {
+          "key": "Max single port",
+          "value": "65W USB-C, 22.5W USB-A"
+        },
+        {
+          "key": "Technology",
+          "value": "GaNPrime, PowerIQ 4.0, ActiveShield 2.0"
+        },
+        {
+          "key": "Plug",
+          "value": "Foldable"
+        },
+        {
+          "key": "Input",
+          "value": "100-240V"
+        },
+        {
+          "key": "Dimensions",
+          "value": "66 x 38 x 29mm"
+        },
+        {
+          "key": "Weight",
+          "value": "132g"
+        }
+      ],
+      "metaTitle": "Anker 735 Charger GaNPrime 65W Price in Nepal",
+      "metaDescription": "Buy Anker 735 Charger GaNPrime 65W in Nepal at 361 Gadgets. 65W 3-port GaNPrime charger for laptop, tablet and phone.",
+      "specSource": "https://anker.com/au/products/a2668"
+    },
+    {
+      "name": "Anker Nano Charger 45W Smart Display 180 Foldable",
+      "line": "anker",
+      "model": "A121D",
+      "category": "phone-chargers",
+      "price": 6499,
+      "originalPrice": null,
+      "warranty": "18 months",
+      "shortDescription": "Tiny 45W USB-C charger with a rotating smart display.",
+      "description": "A 75g 45W charger with a small display that rotates to face you and shows charging status. It recognises iPhones and offers a battery-care mode, and the prongs fold to 90 or 180 degrees.",
+      "specifications": [
+        {
+          "key": "Output",
+          "value": "45W max (5V/3A, 9V/3A, 15V/3A, 20V/2.25A)"
+        },
+        {
+          "key": "Ports",
+          "value": "1 USB-C"
+        },
+        {
+          "key": "Display",
+          "value": "Rotating smart display"
+        },
+        {
+          "key": "Plug",
+          "value": "Folds 90 and 180 degrees"
+        },
+        {
+          "key": "Extras",
+          "value": "iPhone recognition with battery care mode"
+        },
+        {
+          "key": "Input",
+          "value": "100-240V"
+        },
+        {
+          "key": "Dimensions",
+          "value": "34 x 35.5 x 40mm"
+        },
+        {
+          "key": "Weight",
+          "value": "75g"
+        }
+      ],
+      "metaTitle": "Anker Nano 45W Smart Display Charger Price in Nepal",
+      "metaDescription": "Buy Anker Nano Charger 45W Smart Display 180 Foldable in Nepal at 361 Gadgets. Tiny 45W USB-C charger with a rotating smart display.",
+      "specSource": "https://anker.com/products/a121d-45w-usb-c-fast-charger-foldable-plug-compact"
+    },
+    {
+      "name": "Anker Nano Charger 45W",
+      "line": "anker",
+      "model": "A2692",
+      "category": "phone-chargers",
+      "price": 4999,
+      "originalPrice": null,
+      "warranty": "18 months",
+      "shortDescription": "Compact 45W USB-C charger with Samsung Super Fast Charging.",
+      "description": "A 60g GaN charger with PPS for Samsung Super Fast Charging, plus fast charging for iPhone, iPad and small laptops. Foldable plug and ActiveShield overheating protection.",
+      "specifications": [
+        {
+          "key": "Output",
+          "value": "45W max, PPS (Samsung Super Fast Charging)"
+        },
+        {
+          "key": "Ports",
+          "value": "1 USB-C"
+        },
+        {
+          "key": "Technology",
+          "value": "GaN, ActiveShield"
+        },
+        {
+          "key": "Plug",
+          "value": "Foldable"
+        },
+        {
+          "key": "Dimensions",
+          "value": "33 x 32 x 36.9mm"
+        },
+        {
+          "key": "Weight",
+          "value": "60g"
+        },
+        {
+          "key": "Note",
+          "value": "Samsung S22-S24 need a 5A cable for Super Fast Charging"
+        }
+      ],
+      "metaTitle": "Anker Nano Charger 45W Price in Nepal",
+      "metaDescription": "Buy Anker Nano Charger 45W in Nepal at 361 Gadgets. Compact 45W USB-C charger with Samsung Super Fast Charging.",
+      "specSource": "https://anker.com/products/a2692-45w-usb-c-fast-charger"
+    },
+    {
+      "name": "Anker 30W Charger",
+      "line": "anker",
+      "model": "A2698",
+      "category": "phone-chargers",
+      "price": 3999,
+      "originalPrice": 4499,
+      "warranty": "18 months",
+      "shortDescription": "30W GaN USB-C charger for iPhone, Samsung and MacBook Air.",
+      "description": "A 49g 30W charger with PD 3.0 and PPS. Fast-charges iPhones and Samsung phones and is powerful enough for an iPad or MacBook Air.",
+      "specifications": [
+        {
+          "key": "Output",
+          "value": "30W max (5V/3A, 9V/3A, 12V/2.5A, 15V/2A, 20V/1.5A)"
+        },
+        {
+          "key": "Ports",
+          "value": "1 USB-C"
+        },
+        {
+          "key": "Protocols",
+          "value": "PD 3.0, PPS"
+        },
+        {
+          "key": "Technology",
+          "value": "GaN II"
+        },
+        {
+          "key": "Dimensions",
+          "value": "31 x 32 x 36mm"
+        },
+        {
+          "key": "Weight",
+          "value": "approx. 49g"
+        },
+        {
+          "key": "Compatibility",
+          "value": "iPhone, Samsung, iPad, MacBook Air"
+        }
+      ],
+      "metaTitle": "Anker 30W Charger Price in Nepal",
+      "metaDescription": "Buy Anker 30W Charger in Nepal at 361 Gadgets. 30W GaN USB-C charger for iPhone, Samsung and MacBook Air.",
+      "specSource": "https://anker.com.sg/products/anker-zolo-30w-compact-usb-c-gan-ii-charger-...-a2698"
+    },
+    {
+      "name": "Anker 25W USB-C Charger",
+      "line": "anker",
+      "model": "A2656",
+      "category": "phone-chargers",
+      "price": 3499,
+      "originalPrice": 3999,
+      "warranty": "18 months",
+      "shortDescription": "25W PPS charger for Samsung Super Fast Charging.",
+      "description": "A compact 25W USB-C charger with PPS, ideal for Samsung Super Fast Charging and also works with iPhone. Two-prong folding plug. Cable not included.",
+      "specifications": [
+        {
+          "key": "Output",
+          "value": "25W max, PPS 5-11V/2.75A"
+        },
+        {
+          "key": "Ports",
+          "value": "1 USB-C"
+        },
+        {
+          "key": "Samsung",
+          "value": "Super Fast Charging supported"
+        },
+        {
+          "key": "Plug",
+          "value": "Two-prong folding"
+        },
+        {
+          "key": "Dimensions",
+          "value": "31 x 31 x 36mm"
+        },
+        {
+          "key": "Weight",
+          "value": "approx. 50g"
+        },
+        {
+          "key": "In the box",
+          "value": "Charger only (no cable)"
+        }
+      ],
+      "metaTitle": "Anker 25W USB-C Charger Price in Nepal",
+      "metaDescription": "Buy Anker 25W USB-C Charger in Nepal at 361 Gadgets. 25W PPS charger for Samsung Super Fast Charging.",
+      "specSource": "https://anker.com.sg/products/anker-25w-usb-c-foldable-ultra-compact-pps-charger-a2656"
+    },
+    {
+      "name": "Anker Zolo Charger 20W",
+      "line": "anker",
+      "model": "A2699",
+      "category": "phone-chargers",
+      "price": 3299,
+      "originalPrice": null,
+      "warranty": "18 months",
+      "shortDescription": "20W USB-C fast charger for iPhone, Samsung and Pixel.",
+      "description": "A small 20W PD charger that fast-charges an iPhone to about 50% in 30 minutes, and works with Samsung, Pixel and AirPods.",
+      "specifications": [
+        {
+          "key": "Output",
+          "value": "20W max (5V/3A, 9V/2.22A)"
+        },
+        {
+          "key": "Ports",
+          "value": "1 USB-C"
+        },
+        {
+          "key": "Protocols",
+          "value": "PD 3.0, PowerIQ"
+        },
+        {
+          "key": "Technology",
+          "value": "GaN"
+        },
+        {
+          "key": "Compatibility",
+          "value": "iPhone, Samsung, Pixel, AirPods"
+        },
+        {
+          "key": "Dimensions",
+          "value": "32 x 31.5 x 36mm"
+        },
+        {
+          "key": "Weight",
+          "value": "approx. 50g"
+        }
+      ],
+      "metaTitle": "Anker Zolo Charger 20W Price in Nepal",
+      "metaDescription": "Buy Anker Zolo Charger 20W in Nepal at 361 Gadgets. 20W USB-C fast charger for iPhone, Samsung and Pixel.",
+      "specSource": "https://service.anker.com/product-description/a08J1000000YeTgIAK"
+    },
+    {
+      "name": "Anker PowerPort PD+ 2",
+      "line": "anker",
+      "model": "A2626",
+      "category": "phone-chargers",
+      "price": 5299,
+      "originalPrice": 5999,
+      "warranty": "18 months",
+      "shortDescription": "Dual-port charger: 18W USB-C PD plus USB-A.",
+      "description": "Charge two devices at once with an 18W USB-C Power Delivery port and a USB-A port with PowerIQ 2.0, in a pocket-friendly body.",
+      "specifications": [
+        {
+          "key": "Total output",
+          "value": "30W (18W USB-C PD + 12W USB-A PowerIQ 2.0)"
+        },
+        {
+          "key": "USB-C",
+          "value": "5V/3A, 9V/2A (18W)"
+        },
+        {
+          "key": "USB-A",
+          "value": "Quick Charge compatible, up to 12V/1.25A"
+        },
+        {
+          "key": "Dimensions",
+          "value": "63 x 62 x 29mm"
+        },
+        {
+          "key": "Weight",
+          "value": "107g"
+        }
+      ],
+      "metaTitle": "Anker PowerPort PD+ 2 Price in Nepal",
+      "metaDescription": "Buy Anker PowerPort PD+ 2 in Nepal at 361 Gadgets. Dual-port charger: 18W USB-C PD plus USB-A.",
+      "specSource": "https://ankerjapan.com/products/a2626nd1"
+    },
+    {
+      "name": "Anker 533 Magnetic Wireless Charger 3-in-1 Stand",
+      "line": "anker",
+      "model": "B2597 (Y1811)",
+      "category": "wireless-chargers",
+      "price": 8609,
+      "originalPrice": 9999,
+      "warranty": "18 months",
+      "shortDescription": "Magnetic 3-in-1 stand for iPhone, AirPods and Apple Watch.",
+      "description": "Charge iPhone, AirPods and Apple Watch together on one tidy stand. The magnetic phone mount works in portrait or landscape and tilts up to 40 degrees. A 20W charger and 5ft USB-C cable are included.",
+      "specifications": [
+        {
+          "key": "Charges",
+          "value": "iPhone + AirPods + Apple Watch at once"
+        },
+        {
+          "key": "Phone",
+          "value": "Magnetic, portrait or landscape, adjustable up to 40 degrees"
+        },
+        {
+          "key": "Safety",
+          "value": "MultiProtect, foreign object detection"
+        },
+        {
+          "key": "In the box",
+          "value": "20W PD charger + 5ft USB-C cable"
+        },
+        {
+          "key": "Compatibility",
+          "value": "MagSafe iPhone 12 and later, AirPods 2/3/Pro, Apple Watch"
+        }
+      ],
+      "metaTitle": "Anker 533 3-in-1 Wireless Charger Price in Nepal",
+      "metaDescription": "Buy Anker 533 Magnetic Wireless Charger 3-in-1 Stand in Nepal at 361 Gadgets. Magnetic 3-in-1 stand for iPhone, AirPods and Apple Watch.",
+      "specSource": "https://service.anker.com/product-description/a085g000004x2BhAAI"
+    },
+    {
+      "name": "Anker 623 Magnetic Wireless Charger MagGo 2-in-1",
+      "line": "anker",
+      "model": "B2568",
+      "category": "wireless-chargers",
+      "price": 8999,
+      "originalPrice": 10400,
+      "warranty": "18 months",
+      "shortDescription": "Compact 2-in-1 magnetic charger for iPhone and earbuds.",
+      "description": "A small cylinder charger with a magnetic phone pad that flips up to 60 degrees and a base pad for earbuds. Includes a 20W USB-C charger and 5ft cable. For iPhone 12 and later.",
+      "specifications": [
+        {
+          "key": "Charges",
+          "value": "iPhone + earbuds at once"
+        },
+        {
+          "key": "Wireless output",
+          "value": "7.5W magnetic for iPhone, 5W for earbuds"
+        },
+        {
+          "key": "Input",
+          "value": "9V/3A, 12V/2A, 15V/2A"
+        },
+        {
+          "key": "Design",
+          "value": "Phone pad flips up to 60 degrees, LED indicator"
+        },
+        {
+          "key": "In the box",
+          "value": "20W USB-C charger + 5ft USB-C cable"
+        },
+        {
+          "key": "Size",
+          "value": "approx. 80mm tall, 60mm diameter"
+        },
+        {
+          "key": "Compatibility",
+          "value": "iPhone 12 and later"
+        }
+      ],
+      "metaTitle": "Anker 623 MagGo 2-in-1 Charger Price in Nepal",
+      "metaDescription": "Buy Anker 623 Magnetic Wireless Charger MagGo 2-in-1 in Nepal at 361 Gadgets. Compact 2-in-1 magnetic charger for iPhone and earbuds.",
+      "specSource": "https://service.anker.com/product-description/a085g000004x2BeAAI"
+    },
+    {
+      "name": "Anker PowerDrive 2 Alloy",
+      "line": "anker",
+      "model": "A2727",
+      "category": "car-chargers",
+      "price": 2799,
+      "originalPrice": 3499,
+      "warranty": "18 months",
+      "shortDescription": "Mini 24W dual USB-A car charger in aluminium alloy.",
+      "description": "A flush-fit car charger that charges two phones at once with 24W total. The alloy body resists scratches and a blue LED makes it easy to find at night. Works in 12V and 24V sockets.",
+      "specifications": [
+        {
+          "key": "Output",
+          "value": "24W total (2 x USB-A PowerIQ, 2.4A each)"
+        },
+        {
+          "key": "Input",
+          "value": "12-24V DC (car and truck)"
+        },
+        {
+          "key": "Body",
+          "value": "Aluminium alloy, blue LED"
+        },
+        {
+          "key": "Quick Charge",
+          "value": "Not supported"
+        },
+        {
+          "key": "Safety",
+          "value": "MultiProtect"
+        }
+      ],
+      "metaTitle": "Anker PowerDrive 2 Alloy Price in Nepal",
+      "metaDescription": "Buy Anker PowerDrive 2 Alloy in Nepal at 361 Gadgets. Mini 24W dual USB-A car charger in aluminium alloy.",
+      "specSource": "https://anker.com/ae/products/a2727"
+    },
+    {
+      "name": "Anker PowerExtend USB 2 mini",
+      "line": "anker",
+      "model": "A9123",
+      "category": null,
+      "price": 3333,
+      "originalPrice": 4499,
+      "warranty": "18 months",
+      "shortDescription": "Mini power strip with 2 AC outlets and 2 USB ports.",
+      "description": "A palm-size power strip with two AC outlets and two USB-A ports for desks, bedside tables and travel. 5ft cord and multi-point safety design. No surge protection.",
+      "specifications": [
+        {
+          "key": "AC outlets",
+          "value": "2"
+        },
+        {
+          "key": "USB ports",
+          "value": "2 x USB-A PowerIQ (12W shared)"
+        },
+        {
+          "key": "Cord",
+          "value": "5ft (1.5m)"
+        },
+        {
+          "key": "Rating",
+          "value": "Check local voltage, US-style sockets"
+        },
+        {
+          "key": "Safety",
+          "value": "7-point safety system, fire-retardant casing, safety shutters"
+        },
+        {
+          "key": "Surge protection",
+          "value": "No"
+        },
+        {
+          "key": "Size",
+          "value": "84 x 46mm"
+        }
+      ],
+      "metaTitle": "Anker PowerExtend USB 2 mini Price in Nepal",
+      "metaDescription": "Buy Anker PowerExtend USB 2 mini in Nepal at 361 Gadgets. Mini power strip with 2 AC outlets and 2 USB ports.",
+      "specSource": "https://anker.com/products/a9123",
+      "note": "US plug/sockets - confirm Nepal-compatible variant with supplier"
+    },
+    {
+      "name": "Anker Prime USB-C to USB-C Cable 240W Upcycled-Braided",
+      "line": "anker",
+      "model": "A88E2",
+      "category": "charging-cables",
+      "price": 4499,
+      "originalPrice": null,
+      "warranty": "18 months",
+      "shortDescription": "240W braided USB-C cable rated for 300,000 bends.",
+      "description": "Anker's toughest USB-C cable: 240W charging for any laptop including a 16-inch MacBook Pro, tested to 300,000 bends and extreme temperatures, with an outer braid made from recycled material. Charging and USB 2.0 data only.",
+      "specifications": [
+        {
+          "key": "Power",
+          "value": "240W (USB PD 3.1 EPR)"
+        },
+        {
+          "key": "Data",
+          "value": "USB 2.0, 480Mbps"
+        },
+        {
+          "key": "Video",
+          "value": "Not supported"
+        },
+        {
+          "key": "Lengths",
+          "value": "0.9m (3ft) / 1.8m (6ft)"
+        },
+        {
+          "key": "Durability",
+          "value": "300,000+ bend tested"
+        },
+        {
+          "key": "Temperature",
+          "value": "-40C to 80C"
+        },
+        {
+          "key": "Material",
+          "value": "Outer braid from 100% recycled material"
+        },
+        {
+          "key": "In the box",
+          "value": "Cord organizer"
+        }
+      ],
+      "metaTitle": "Anker Prime 240W USB-C Cable Price in Nepal",
+      "metaDescription": "Buy Anker Prime USB-C to USB-C Cable 240W Upcycled-Braided in Nepal at 361 Gadgets. 240W braided USB-C cable rated for 300,000 bends.",
+      "specSource": "https://anker.com/products/a88e2-anker-prime-usb-c-cable-3-ft-240w-upcycled-braided"
+    },
+    {
+      "name": "Anker Zolo USB-C to USB-C Cable 240W Braided",
+      "line": "anker",
+      "model": "A8060",
+      "category": "charging-cables",
+      "price": 1999,
+      "originalPrice": 2499,
+      "warranty": "18 months",
+      "shortDescription": "240W braided 6ft USB-C cable with a slim connector.",
+      "description": "A 6ft braided USB-C cable rated for 240W, enough for laptops, tablets and phones. Dirt-resistant finish, slim 5.8mm connector that fits most cases and 10,000+ bend durability.",
+      "specifications": [
+        {
+          "key": "Power",
+          "value": "240W"
+        },
+        {
+          "key": "Data",
+          "value": "USB 2.0, 480Mbps"
+        },
+        {
+          "key": "Length",
+          "value": "1.8m (6ft)"
+        },
+        {
+          "key": "Build",
+          "value": "Braided, dirt-resistant unibody, 5.8mm slim connector"
+        },
+        {
+          "key": "Durability",
+          "value": "10,000+ bends"
+        }
+      ],
+      "metaTitle": "Anker Zolo USB-C to USB-C Cable 240W Braided Price in Nepal",
+      "metaDescription": "Buy Anker Zolo USB-C to USB-C Cable 240W Braided in Nepal at 361 Gadgets. 240W braided 6ft USB-C cable with a slim connector.",
+      "specSource": "https://anker.com/ca/products/a8060"
+    },
+    {
+      "name": "Anker 322 USB-C to Lightning Cable 3ft Braided",
+      "line": "anker",
+      "model": "A81B5",
+      "category": "charging-cables",
+      "price": 3499,
+      "originalPrice": null,
+      "warranty": "18 months",
+      "shortDescription": "MFi-certified braided USB-C to Lightning cable for iPhone fast charging.",
+      "description": "Apple MFi certified, so it works reliably with every Lightning iPhone and iPad. Use it with a 20W+ USB-C charger to fast-charge an iPhone to about 50% in 30 minutes. Nylon braided and rated for 12,000+ bends.",
+      "specifications": [
+        {
+          "key": "Power",
+          "value": "Up to 60W input, iPhone fast charging (with 20W+ PD charger)"
+        },
+        {
+          "key": "Data",
+          "value": "480Mbps"
+        },
+        {
+          "key": "Certification",
+          "value": "Apple MFi"
+        },
+        {
+          "key": "Length",
+          "value": "0.9m (3ft)"
+        },
+        {
+          "key": "Build",
+          "value": "Nylon braided, 12,000+ bend lifespan"
+        }
+      ],
+      "metaTitle": "Anker 322 USB-C to Lightning Cable Price in Nepal",
+      "metaDescription": "Buy Anker 322 USB-C to Lightning Cable 3ft Braided in Nepal at 361 Gadgets. MFi-certified braided USB-C to Lightning cable for iPhone fast charging.",
+      "specSource": "https://anker.ph/products/anker-322-usb-c-to-lightning-nylon-braided-cable-3ft"
+    },
+    {
+      "name": "Anker USB-C to USB-C Cable Braided",
+      "line": "anker",
+      "model": "A81F5 / A81F6 (Anker 322)",
+      "category": "charging-cables",
+      "price": 1199,
+      "originalPrice": null,
+      "warranty": "18 months",
+      "shortDescription": "60W braided USB-C cable for phones, tablets and laptops.",
+      "description": "An everyday braided USB-C cable with 60W Power Delivery, enough for phones, iPads and many laptops. Available in 3ft and 6ft, rated for 12,000+ bends.",
+      "specifications": [
+        {
+          "key": "Power",
+          "value": "60W USB PD"
+        },
+        {
+          "key": "Data",
+          "value": "USB 2.0, 480Mbps"
+        },
+        {
+          "key": "Lengths",
+          "value": "0.9m (3ft) / 1.8m (6ft)"
+        },
+        {
+          "key": "Build",
+          "value": "Nylon braided, 12,000+ bend lifespan"
+        }
+      ],
+      "metaTitle": "Anker USB-C to USB-C Cable Braided Price in Nepal",
+      "metaDescription": "Buy Anker USB-C to USB-C Cable Braided in Nepal at 361 Gadgets. 60W braided USB-C cable for phones, tablets and laptops.",
+      "specSource": "https://anker.com/eu-en/products/anker-322-usb-c-to-usb-c-cable-3ft-braided"
+    },
+    {
+      "name": "Anker 8K HDMI Cable 6.6ft",
+      "line": "anker",
+      "model": "A8743",
+      "category": null,
+      "price": 1999,
+      "originalPrice": 2499,
+      "warranty": "18 months",
+      "shortDescription": "Certified Ultra High Speed HDMI 2.1 cable: 8K@60Hz, 4K@120Hz.",
+      "description": "A 48Gbps HDMI 2.1 cable for PS5, Xbox Series X, gaming PCs and new TVs. Supports 8K@60Hz, 4K@120Hz, Dynamic HDR and eARC with Dolby Atmos.",
+      "specifications": [
+        {
+          "key": "Standard",
+          "value": "HDMI 2.1, Ultra High Speed certified"
+        },
+        {
+          "key": "Bandwidth",
+          "value": "48Gbps"
+        },
+        {
+          "key": "Resolution",
+          "value": "8K@60Hz, 4K@120Hz"
+        },
+        {
+          "key": "Features",
+          "value": "Dynamic HDR, eARC, Dolby Atmos"
+        },
+        {
+          "key": "Length",
+          "value": "2m (6.6ft)"
+        },
+        {
+          "key": "Durability",
+          "value": "10,000 plug cycles, 10,000 bends"
+        }
+      ],
+      "metaTitle": "Anker 8K HDMI Cable 6.6ft Price in Nepal",
+      "metaDescription": "Buy Anker 8K HDMI Cable 6.6ft in Nepal at 361 Gadgets. Certified Ultra High Speed HDMI 2.1 cable: 8K@60Hz, 4K@120Hz.",
+      "specSource": "https://anker.com/uk/products/a8743-anker-8k-60hz-hdmi-cable"
+    },
+    {
+      "name": "Anker Prime Charging Docking Station 14-in-1 Dual Display 160W",
+      "line": "anker",
+      "model": "A83B6",
+      "category": "usb-hubs",
+      "price": 29999,
+      "originalPrice": null,
+      "warranty": "18 months",
+      "shortDescription": "14-in-1 dock with dual HDMI, 160W charging and a smart display.",
+      "description": "Turn a laptop into a full desk setup: dual HDMI monitors, Ethernet, audio and plenty of 10Gbps USB ports, plus 160W of charging across three 100W USB-C ports. A small display shows power and connection status.",
+      "specifications": [
+        {
+          "key": "Total charging",
+          "value": "160W"
+        },
+        {
+          "key": "Charging ports",
+          "value": "3 USB-C at 100W max each + 1 USB-A 12W"
+        },
+        {
+          "key": "Ports",
+          "value": "14-in-1: USB-C, USB-A, 2 x HDMI, Ethernet, 3.5mm audio"
+        },
+        {
+          "key": "Data",
+          "value": "Up to 10Gbps"
+        },
+        {
+          "key": "Display",
+          "value": "Dual HDMI, up to dual 4K (depends on laptop)"
+        },
+        {
+          "key": "Smart display",
+          "value": "Shows power, connection status and alerts"
+        },
+        {
+          "key": "In the box",
+          "value": "3.3ft 100W 10Gbps USB-C upstream cable"
+        },
+        {
+          "key": "Weight",
+          "value": "approx. 888g"
+        }
+      ],
+      "metaTitle": "Anker Prime 14-in-1 160W Dock Price in Nepal",
+      "metaDescription": "Buy Anker Prime Charging Docking Station 14-in-1 Dual Display 160W in Nepal at 361 Gadgets. 14-in-1 dock with dual HDMI, 160W charging and a smart display.",
+      "specSource": "https://anker.com/products/a83b6-anker-prime-charging-docking-station-14-in-1-dual-display-160w"
+    },
+    {
+      "name": "Anker 332 USB-C Hub 5-in-1",
+      "line": "anker",
+      "model": "A8355",
+      "category": "usb-hubs",
+      "price": 5499,
+      "originalPrice": null,
+      "warranty": "18 months",
+      "shortDescription": "5-in-1 USB-C hub with 4K HDMI and 100W pass-through.",
+      "description": "Add HDMI (4K@30Hz), two USB-A and one USB-C data port to a MacBook or USB-C laptop, while passing up to 85W of power through to keep it charged.",
+      "specifications": [
+        {
+          "key": "Ports",
+          "value": "1 HDMI, 2 USB-A 5Gbps, 1 USB-C 5Gbps data, 1 USB-C PD in"
+        },
+        {
+          "key": "HDMI",
+          "value": "4K@30Hz (HDMI 1.4)"
+        },
+        {
+          "key": "Power pass-through",
+          "value": "100W in, up to 85W to laptop"
+        },
+        {
+          "key": "Dimensions",
+          "value": "90 x 52 x 15mm"
+        },
+        {
+          "key": "Weight",
+          "value": "approx. 77g"
+        }
+      ],
+      "metaTitle": "Anker 332 USB-C Hub 5-in-1 Price in Nepal",
+      "metaDescription": "Buy Anker 332 USB-C Hub 5-in-1 in Nepal at 361 Gadgets. 5-in-1 USB-C hub with 4K HDMI and 100W pass-through.",
+      "specSource": "https://service.anker.com/product-description/a085g0000050NPVAA2/anker-332-usbc-hub-5in1"
+    },
+    {
+      "name": "Anker 535 USB-C Hub 5-in-1 for iMac",
+      "line": "anker",
+      "model": "A8353",
+      "category": "usb-hubs",
+      "price": 4999,
+      "originalPrice": 9499,
+      "warranty": "18 months",
+      "shortDescription": "Front-facing 5-in-1 hub that clips under your iMac.",
+      "description": "Brings USB-A, USB-C and SD/microSD slots to the front of your iMac. 10Gbps USB ports and UHS-II card readers up to 312MB/s. For USB-C iMacs from 2017 onwards.",
+      "specifications": [
+        {
+          "key": "Ports",
+          "value": "2 USB-A 10Gbps, 1 USB-C 10Gbps, SD + microSD (UHS-II)"
+        },
+        {
+          "key": "Card speed",
+          "value": "Up to 312MB/s"
+        },
+        {
+          "key": "Mounting",
+          "value": "Clamps under iMac, ports face front"
+        },
+        {
+          "key": "Compatibility",
+          "value": "USB-C/Thunderbolt 3 iMacs 2017-2021 (not Thunderbolt 2)"
+        }
+      ],
+      "metaTitle": "Anker 535 USB-C Hub 5-in-1 for iMac Price in Nepal",
+      "metaDescription": "Buy Anker 535 USB-C Hub 5-in-1 for iMac in Nepal at 361 Gadgets. Front-facing 5-in-1 hub that clips under your iMac.",
+      "specSource": "https://service.anker.com/product-description/a085g000004zRHYAA2"
+    },
+    {
+      "name": "eufy Baby Monitor E20",
+      "line": "eufy",
+      "model": "E8352",
+      "category": null,
+      "price": 29999,
+      "originalPrice": 39999,
+      "warranty": "18 months",
+      "shortDescription": "2K baby monitor with 5\" parent screen that works with or without Wi-Fi.",
+      "description": "Watch your baby on the 5-inch parent unit or from your phone anywhere. The 2K camera pans 330 degrees and tilts 60 degrees with clear night vision, and a 5,000mAh battery means it keeps working during load-shedding. Cry and temperature alerts, 24/7 recording to microSD.",
+      "specifications": [
+        {
+          "key": "Camera",
+          "value": "2K (4MP)"
+        },
+        {
+          "key": "Parent unit",
+          "value": "5\" 720p display"
+        },
+        {
+          "key": "Pan / tilt",
+          "value": "330 degree pan, 60 degree tilt, 4x digital zoom"
+        },
+        {
+          "key": "Connection",
+          "value": "Hybrid: works with or without Wi-Fi (app + local parent unit)"
+        },
+        {
+          "key": "Camera battery",
+          "value": "5,000mAh built-in, plug-in or battery"
+        },
+        {
+          "key": "Night vision",
+          "value": "Yes"
+        },
+        {
+          "key": "Audio",
+          "value": "Active noise reduction (20dB), two-way talk"
+        },
+        {
+          "key": "Alerts",
+          "value": "Cry, temperature and loud-noise alerts"
+        },
+        {
+          "key": "Recording",
+          "value": "24/7 to microSD (not included)"
+        },
+        {
+          "key": "Security",
+          "value": "Privacy switch, RSA-1024 + AES-128 encryption"
+        },
+        {
+          "key": "Sharing",
+          "value": "Up to 5 family members"
+        }
+      ],
+      "metaTitle": "eufy Baby Monitor E20 Price in Nepal",
+      "metaDescription": "Buy eufy Baby Monitor E20 in Nepal at 361 Gadgets. 2K baby monitor with 5\" parent screen that works with or without Wi-Fi.",
+      "specSource": "https://eufy.com/products/e8352121"
+    },
+    {
+      "name": "eufyCam E330 Professional",
+      "line": "eufy",
+      "model": "T8600 (add-on)",
+      "category": null,
+      "price": 13499,
+      "originalPrice": 15000,
+      "warranty": "18 months",
+      "shortDescription": "4K plug-in outdoor security camera with 24/7 recording (needs HomeBase 3).",
+      "description": "A 4K outdoor camera with colour night vision, IP67 weatherproofing and facial recognition that tells family from strangers. Plug-in power allows 24/7 recording to a HomeBase 3 (required, sold separately) with no monthly fee.",
+      "specifications": [
+        {
+          "key": "Resolution",
+          "value": "4K (3840 x 2160)"
+        },
+        {
+          "key": "Night vision",
+          "value": "Colour and infrared, up to 9m"
+        },
+        {
+          "key": "Power",
+          "value": "Plug-in, 5m cable, 24/7 recording"
+        },
+        {
+          "key": "AI",
+          "value": "BionicMind facial recognition, cross-camera tracking"
+        },
+        {
+          "key": "Weatherproof",
+          "value": "IP67"
+        },
+        {
+          "key": "Wi-Fi range",
+          "value": "Up to 25m to HomeBase 3"
+        },
+        {
+          "key": "Requires",
+          "value": "HomeBase 3 (sold separately) - storage expandable to 16TB"
+        },
+        {
+          "key": "Subscription",
+          "value": "No monthly fee"
+        }
+      ],
+      "metaTitle": "eufyCam E330 Professional Price in Nepal",
+      "metaDescription": "Buy eufyCam E330 Professional in Nepal at 361 Gadgets. 4K plug-in outdoor security camera with 24/7 recording (needs HomeBase 3).",
+      "specSource": "https://eufy.com/products/e8601121",
+      "note": "Add-on camera: will not work without HomeBase 3"
+    },
+    {
+      "name": "eufy Smart Scale P3",
+      "line": "eufy",
+      "model": "T9150",
+      "category": null,
+      "price": 12999,
+      "originalPrice": null,
+      "warranty": "18 months",
+      "shortDescription": "Wi-Fi smart scale with 16 body measurements and colour screen.",
+      "description": "Track 16 body measurements including body fat, BMI and heart rate on a colour display, with results synced over Wi-Fi or Bluetooth to the EufyLife app and a 3D body model to follow your progress.",
+      "specifications": [
+        {
+          "key": "Measurements",
+          "value": "16 incl. weight, body fat, BMI, heart rate"
+        },
+        {
+          "key": "Connectivity",
+          "value": "Wi-Fi + Bluetooth"
+        },
+        {
+          "key": "Display",
+          "value": "Colour TFT display, customisable"
+        },
+        {
+          "key": "App",
+          "value": "EufyLife, 3D body model"
+        },
+        {
+          "key": "Max weight",
+          "value": "200kg"
+        },
+        {
+          "key": "Power",
+          "value": "4 x AAA (included)"
+        },
+        {
+          "key": "Dimensions",
+          "value": "325 x 325 x 26mm"
+        },
+        {
+          "key": "Weight",
+          "value": "approx. 1.7kg"
+        }
+      ],
+      "metaTitle": "eufy Smart Scale P3 Price in Nepal",
+      "metaDescription": "Buy eufy Smart Scale P3 in Nepal at 361 Gadgets. Wi-Fi smart scale with 16 body measurements and colour screen.",
+      "specSource": "https://eufy.com/products/t9150111"
+    },
+    {
+      "name": "eufy Indoor Cam C220",
+      "line": "eufy",
+      "model": "T8W11",
+      "category": null,
+      "price": 8999,
+      "originalPrice": null,
+      "warranty": "18 months",
+      "shortDescription": "2K indoor pan-tilt camera with AI human tracking.",
+      "description": "A 2K indoor camera that pans 360 degrees to cover a whole room and follows people with on-device AI. Stores to microSD (up to 128GB) with no monthly fee, has privacy mode and two-way audio. 2.4GHz Wi-Fi, plug-in.",
+      "specifications": [
+        {
+          "key": "Resolution",
+          "value": "2K"
+        },
+        {
+          "key": "Pan / tilt",
+          "value": "360 degree pan, 75 degree tilt, 4x digital zoom"
+        },
+        {
+          "key": "AI",
+          "value": "On-device human and motion detection with tracking"
+        },
+        {
+          "key": "Night vision",
+          "value": "Yes"
+        },
+        {
+          "key": "Storage",
+          "value": "microSD up to 128GB, no monthly fee"
+        },
+        {
+          "key": "Wi-Fi",
+          "value": "2.4GHz only"
+        },
+        {
+          "key": "Power",
+          "value": "Wired 5V/1A (plug-in)"
+        },
+        {
+          "key": "Extras",
+          "value": "Privacy mode, two-way audio, Alexa and Google Assistant"
+        }
+      ],
+      "metaTitle": "eufy Indoor Cam C220 Price in Nepal",
+      "metaDescription": "Buy eufy Indoor Cam C220 in Nepal at 361 Gadgets. 2K indoor pan-tilt camera with AI human tracking.",
+      "specSource": "https://eufy.com/products/t8w11121"
+    },
+    {
+      "name": "eufy Smart Scale A1",
+      "line": "eufy",
+      "model": "T9120",
+      "category": null,
+      "price": 4999,
+      "originalPrice": 5999,
+      "warranty": "18 months",
+      "shortDescription": "Compact Bluetooth smart scale with 12 body measurements.",
+      "description": "A compact bathroom scale that tracks 12 measurements including weight, body fat and muscle mass, syncs automatically by Bluetooth and supports up to 16 family profiles.",
+      "specifications": [
+        {
+          "key": "Measurements",
+          "value": "12 incl. weight, body fat, BMI, muscle and bone mass"
+        },
+        {
+          "key": "Connectivity",
+          "value": "Bluetooth, auto-sync"
+        },
+        {
+          "key": "Profiles",
+          "value": "Up to 16 users"
+        },
+        {
+          "key": "Max weight",
+          "value": "Up to 180kg (check box)"
+        },
+        {
+          "key": "Power",
+          "value": "3 x AAA (included)"
+        },
+        {
+          "key": "Dimensions",
+          "value": "260 x 260 x 25mm"
+        }
+      ],
+      "metaTitle": "eufy Smart Scale A1 Price in Nepal",
+      "metaDescription": "Buy eufy Smart Scale A1 in Nepal at 361 Gadgets. Compact Bluetooth smart scale with 12 body measurements.",
+      "specSource": "https://eufy.com/sg-en/products/t9120"
+    },
+    {
+      "name": "Nebula Mars 3 Air",
+      "line": "soundcore",
+      "model": "D2325",
+      "category": null,
+      "price": 134999,
+      "originalPrice": 149999,
+      "warranty": "18 months",
+      "shortDescription": "Portable 1080p Google TV projector with built-in battery and Netflix.",
+      "description": "A 1080p projector with 400 ANSI lumens, Google TV and official Netflix built in. The battery runs about 2.5 hours of video, auto focus and keystone set it up in seconds, and dual 8W Dolby speakers mean no extra speaker is needed.",
+      "specifications": [
+        {
+          "key": "Brightness",
+          "value": "400 ANSI lumens"
+        },
+        {
+          "key": "Resolution",
+          "value": "Native 1080p, HDR10"
+        },
+        {
+          "key": "Screen size",
+          "value": "Up to 150\""
+        },
+        {
+          "key": "OS",
+          "value": "Google TV with official Netflix"
+        },
+        {
+          "key": "Audio",
+          "value": "2 x 8W Dolby Audio"
+        },
+        {
+          "key": "Battery",
+          "value": "Built-in, approx. 2.5H video / 8H as speaker"
+        },
+        {
+          "key": "Setup",
+          "value": "Auto focus, auto keystone, obstacle avoidance"
+        },
+        {
+          "key": "Weight",
+          "value": "1.7kg"
+        }
+      ],
+      "metaTitle": "Nebula Mars 3 Air Price in Nepal",
+      "metaDescription": "Buy Nebula Mars 3 Air in Nepal at 361 Gadgets. Portable 1080p Google TV projector with built-in battery and Netflix.",
+      "specSource": "https://seenebula.com/products/d2333111"
+    },
+    {
+      "name": "Soundcore Nebula P1i",
+      "line": "soundcore",
+      "model": "D2200",
+      "category": null,
+      "price": 89999,
+      "originalPrice": 95000,
+      "warranty": "18 months",
+      "shortDescription": "1080p Google TV projector with flip-out Dolby speakers.",
+      "description": "A smart 1080p projector with 380 ANSI lumens, Google TV and two 10W Dolby Audio speakers that rotate to point the sound where you want. Automatic focus, keystone and screen fit make setup quick. Mains powered (no battery).",
+      "specifications": [
+        {
+          "key": "Brightness",
+          "value": "380 ANSI lumens (TUV certified)"
+        },
+        {
+          "key": "Resolution",
+          "value": "Native 1080p"
+        },
+        {
+          "key": "OS",
+          "value": "Google TV (Netflix, YouTube, Prime Video)"
+        },
+        {
+          "key": "Audio",
+          "value": "2 x 10W Dolby Audio, flip-out speakers (90 degree / 200 degree)"
+        },
+        {
+          "key": "Setup",
+          "value": "IEA 3.0 auto focus, keystone, obstacle avoidance, screen fit"
+        },
+        {
+          "key": "Battery",
+          "value": "None (mains powered)"
+        },
+        {
+          "key": "Weight",
+          "value": "approx. 3.3kg"
+        }
+      ],
+      "metaTitle": "Soundcore Nebula P1i Price in Nepal",
+      "metaDescription": "Buy Soundcore Nebula P1i in Nepal at 361 Gadgets. 1080p Google TV projector with flip-out Dolby speakers.",
+      "specSource": "https://rtings.com/projector/reviews/anker/nebula-p1i"
+    }
+  ]
+}
