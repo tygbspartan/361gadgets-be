@@ -637,5 +637,212 @@
     "displayOrder": 4,
     "isActive": true,
     "description": null
+  },
+  {
+    "slug": "smart-home",
+    "name": "Smart Home",
+    "parent": null,
+    "level": 1,
+    "displayOrder": 6,
+    "isActive": true,
+    "description": "Security cameras, baby monitors and smart scales"
+  },
+  {
+    "slug": "home-security",
+    "name": "Home Security",
+    "parent": "smart-home",
+    "level": 2,
+    "displayOrder": 0,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "security-cameras",
+    "name": "Security Cameras",
+    "parent": "home-security",
+    "level": 3,
+    "displayOrder": 0,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "baby-monitors",
+    "name": "Baby Monitors",
+    "parent": "home-security",
+    "level": 3,
+    "displayOrder": 1,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "smart-health",
+    "name": "Smart Health",
+    "parent": "smart-home",
+    "level": 2,
+    "displayOrder": 1,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "smart-scales",
+    "name": "Smart Scales",
+    "parent": "smart-health",
+    "level": 3,
+    "displayOrder": 0,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "cameras",
+    "name": "Cameras",
+    "parent": null,
+    "level": 1,
+    "displayOrder": 7,
+    "isActive": true,
+    "description": "Action cameras, 360 cameras and camera accessories"
+  },
+  {
+    "slug": "action-360-cameras",
+    "name": "Action & 360 Cameras",
+    "parent": "cameras",
+    "level": 2,
+    "displayOrder": 0,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "action-cameras",
+    "name": "Action Cameras",
+    "parent": "action-360-cameras",
+    "level": 3,
+    "displayOrder": 0,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "360-cameras",
+    "name": "360 Cameras",
+    "parent": "action-360-cameras",
+    "level": 3,
+    "displayOrder": 1,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "action-camera-accessories",
+    "name": "Action Camera Accessories",
+    "parent": "action-360-cameras",
+    "level": 3,
+    "displayOrder": 2,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "home-entertainment",
+    "name": "Home Entertainment",
+    "parent": null,
+    "level": 1,
+    "displayOrder": 8,
+    "isActive": true,
+    "description": "Projectors for movies, sports and gaming at home"
+  },
+  {
+    "slug": "projectors",
+    "name": "Projectors",
+    "parent": "home-entertainment",
+    "level": 2,
+    "displayOrder": 0,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "portable-projectors",
+    "name": "Portable Projectors",
+    "parent": "projectors",
+    "level": 3,
+    "displayOrder": 0,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "pc-components",
+    "name": "PC Components",
+    "parent": "laptops-computers",
+    "level": 2,
+    "displayOrder": 4,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "pc-cooling",
+    "name": "PC Cooling",
+    "parent": "pc-components",
+    "level": 3,
+    "displayOrder": 0,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "power-strips",
+    "name": "Power Strips",
+    "parent": "chargers-power-banks",
+    "level": 3,
+    "displayOrder": 5,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "headphone-accessories",
+    "name": "Headphone Accessories",
+    "parent": "headphones",
+    "level": 3,
+    "displayOrder": 2,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "computer-speakers",
+    "name": "Computer Speakers",
+    "parent": "speakers",
+    "level": 3,
+    "displayOrder": 2,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "laptop-cooling-pads",
+    "name": "Laptop Cooling Pads",
+    "parent": "computer-accessories",
+    "level": 3,
+    "displayOrder": 6,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "cables-adapters",
+    "name": "Cables & Adapters",
+    "parent": "computer-accessories",
+    "level": 3,
+    "displayOrder": 7,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "desk-accessories",
+    "name": "Desk Accessories",
+    "parent": "computer-accessories",
+    "level": 3,
+    "displayOrder": 8,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "gaming-microphones",
+    "name": "Gaming Microphones",
+    "parent": "gaming-accessories",
+    "level": 3,
+    "displayOrder": 5,
+    "isActive": true,
+    "description": null
   }
 ]
