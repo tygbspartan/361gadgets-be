@@ -1,0 +1,3493 @@
+{
+  "_readme": "Redragon catalogue (84 products) researched on 2026-11-27 from Redragon's official pages (redragon.com, redragonshop.com) and, where Redragon has no page, retailer listings or the Redragon Nepal listing (see specSource; 'note' = check before selling). Loaded by scripts/seed-redragon-products.ts. price/originalPrice start at the Redragon Nepal shop price; change them to yours. warranty is added as a spec row and an FAQ.",
+  "products": [
+    {
+      "name": "Redragon K552WLR Kumara Mechanical Keyboard (Red Switch, Rainbow LED)",
+      "model": "K552WLR-R",
+      "category": "gaming-keyboards",
+      "price": 5999,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "Compact TKL mechanical keyboard with smooth red switches and rainbow lighting.",
+      "description": "The K552WLR keeps the classic Kumara tenkeyless layout, so your mouse gets more room on the desk. Hot-swappable linear red switches feel smooth and quiet enough for late-night gaming, and the metal top plate keeps it solid while you type.",
+      "specifications": [
+        {
+          "key": "Layout",
+          "value": "TKL, 87 keys"
+        },
+        {
+          "key": "Switches",
+          "value": "Red linear (hot-swappable)"
+        },
+        {
+          "key": "Backlight",
+          "value": "Rainbow LED"
+        },
+        {
+          "key": "Connection",
+          "value": "USB wired"
+        },
+        {
+          "key": "Build",
+          "value": "Metal top plate + ABS"
+        },
+        {
+          "key": "Anti-ghosting",
+          "value": "Yes"
+        },
+        {
+          "key": "Weight",
+          "value": "691 g"
+        }
+      ],
+      "metaTitle": "Redragon K552WLR Kumara Mechanical Keyboard Price in Nepal",
+      "metaDescription": "Buy Redragon K552WLR Kumara Mechanical Keyboard (Red Switch, Rainbow LED) in Nepal at 361 Gadgets. Compact TKL mechanical keyboard with smooth red switches and…",
+      "specSource": "https://redragon.com/products/redragon-k552wlr-r-tkl-mechanical-gaming-keyboard"
+    },
+    {
+      "name": "Redragon K552WGL-RGB Kumara Mechanical Gaming Keyboard",
+      "model": "K552WGL-RGB",
+      "category": "gaming-keyboards",
+      "price": 5999,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "Budget TKL mechanical keyboard with clicky blue switches and RGB lighting.",
+      "description": "A wired 87-key keyboard with tactile, clicky blue switches for gamers who like to hear every press. RGB lighting with 18 modes, full anti-ghosting, 12 media keys and a splash-proof metal and ABS body make it a strong first mechanical keyboard.",
+      "specifications": [
+        {
+          "key": "Layout",
+          "value": "TKL, 87 keys"
+        },
+        {
+          "key": "Switches",
+          "value": "Outemu Blue (clicky), 50 gf"
+        },
+        {
+          "key": "Backlight",
+          "value": "RGB, 18 modes"
+        },
+        {
+          "key": "Connection",
+          "value": "USB wired, gold-plated connector"
+        },
+        {
+          "key": "Anti-ghosting",
+          "value": "N-key rollover"
+        },
+        {
+          "key": "Multimedia keys",
+          "value": "12"
+        },
+        {
+          "key": "Build",
+          "value": "Metal + ABS, splash-proof"
+        },
+        {
+          "key": "Dimensions",
+          "value": "354 x 123.5 x 37 mm"
+        },
+        {
+          "key": "Weight",
+          "value": "870 g"
+        }
+      ],
+      "metaTitle": "Redragon K552WGL-RGB Kumara Keyboard Price in Nepal",
+      "metaDescription": "Buy Redragon K552WGL-RGB Kumara Mechanical Gaming Keyboard in Nepal at 361 Gadgets. Budget TKL mechanical keyboard with clicky blue switches and RGB lighting.",
+      "specSource": "https://redragon.com/products/redragon-k552wgl-rgb-tkl-mechanical-gaming-keyboard"
+    },
+    {
+      "name": "Redragon M711 Cobra RGB Wired Gaming Mouse",
+      "model": "M711",
+      "category": "gaming-mouse",
+      "price": 3399,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "Popular RGB gaming mouse with a PixArt sensor and 7 programmable buttons.",
+      "description": "The Cobra M711 is one of Redragon's most popular mice: a comfortable right-handed shape, a PixArt PMW3325 sensor up to 10,000 DPI and seven buttons you can program for games or work. RGB lighting and software for macros complete the package.",
+      "specifications": [
+        {
+          "key": "Sensor",
+          "value": "PixArt PMW3325 optical"
+        },
+        {
+          "key": "DPI",
+          "value": "100 - 10,000 (5 presets)"
+        },
+        {
+          "key": "Buttons",
+          "value": "7 programmable"
+        },
+        {
+          "key": "Lighting",
+          "value": "RGB"
+        },
+        {
+          "key": "Connection",
+          "value": "USB wired"
+        },
+        {
+          "key": "Software",
+          "value": "Macro and lighting software"
+        }
+      ],
+      "metaTitle": "Redragon M711 Cobra RGB Wired Gaming Mouse Price in Nepal",
+      "metaDescription": "Buy Redragon M711 Cobra RGB Wired Gaming Mouse in Nepal at 361 Gadgets. Popular RGB gaming mouse with a PixArt sensor and 7 programmable buttons.",
+      "specSource": "https://redragonshop.com/products/cobra-m711"
+    },
+    {
+      "name": "Redragon M916 King Lit Tri-Mode Wireless Mouse (Black)",
+      "model": "M916 LIT",
+      "category": "gaming-mouse",
+      "price": 2599,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "Ultra-light 49 g mouse with Bluetooth, 2.4 GHz wireless and wired modes.",
+      "description": "The K1NG M916 LIT weighs just 49 g, so it is easy to flick and lift during fast games. Use it on the 2.4 GHz receiver for gaming, switch to Bluetooth for a laptop or tablet, or plug in the USB-C cable to charge and play.",
+      "specifications": [
+        {
+          "key": "Connection",
+          "value": "Bluetooth, 2.4 GHz wireless, USB-C wired"
+        },
+        {
+          "key": "Polling rate",
+          "value": "1000 Hz"
+        },
+        {
+          "key": "Weight",
+          "value": "49 g"
+        },
+        {
+          "key": "Buttons",
+          "value": "5 programmable"
+        },
+        {
+          "key": "Backlight",
+          "value": "None"
+        },
+        {
+          "key": "In the box",
+          "value": "Mouse, USB-C cable, receiver, adapter"
+        }
+      ],
+      "metaTitle": "Redragon M916 King Lit Wireless Mouse Price in Nepal",
+      "metaDescription": "Buy Redragon M916 King Lit Tri-Mode Wireless Mouse (Black) in Nepal at 361 Gadgets. Ultra-light 49 g mouse with Bluetooth, 2.4 GHz wireless and wired modes.",
+      "specSource": "https://redragonshop.com/products/k1ng-m916-lit-1k-hz",
+      "note": "Sensor and max DPI inconsistent on official page (PAW8925, 8000 vs 26000 DPI) - left out"
+    },
+    {
+      "name": "Redragon M998-STD Lightweight Wireless Gaming Mouse",
+      "model": "M998-STD",
+      "category": "gaming-mouse",
+      "price": 4799,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "Lightweight tri-mode wireless mouse with a magnetic RGB charging dock.",
+      "description": "The M998 combines a 61 g shell with Bluetooth, 2.4 GHz and wired modes, a PixArt sensor and up to 24,000 DPI. Drop it on the magnetic charging dock when you're done, so it is always ready for the next match.",
+      "specifications": [
+        {
+          "key": "Sensor",
+          "value": "PixArt 3311"
+        },
+        {
+          "key": "DPI",
+          "value": "50 - 24,000 (5 presets)"
+        },
+        {
+          "key": "Connection",
+          "value": "Bluetooth, 2.4 GHz wireless, wired"
+        },
+        {
+          "key": "Polling rate",
+          "value": "1000 Hz"
+        },
+        {
+          "key": "Weight",
+          "value": "61 g"
+        },
+        {
+          "key": "Buttons",
+          "value": "5 programmable"
+        },
+        {
+          "key": "Battery",
+          "value": "400 mAh"
+        },
+        {
+          "key": "Charging",
+          "value": "Magnetic RGB charging dock"
+        },
+        {
+          "key": "Dimensions",
+          "value": "124 x 68 x 43 mm"
+        }
+      ],
+      "metaTitle": "Redragon M998-STD Lightweight Wireless Mouse Price in Nepal",
+      "metaDescription": "Buy Redragon M998-STD Lightweight Wireless Gaming Mouse in Nepal at 361 Gadgets. Lightweight tri-mode wireless mouse with a magnetic RGB charging dock.",
+      "specSource": "https://redragonshop.com/products/ebony-m998-std"
+    },
+    {
+      "name": "Redragon K673 Pro UCAL 75% Tri-Mode Mechanical Keyboard (Red Switch)",
+      "model": "K673 PRO",
+      "category": "gaming-keyboards",
+      "price": 10199,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "75% gasket-mount wireless keyboard with a control knob and linear red switches.",
+      "description": "The UCAL K673 PRO packs a gasket mount and five layers of sound dampening into a compact 75% layout, for a softer, quieter typing feel. It connects over USB-C, Bluetooth or 2.4 GHz wireless, has hot-swappable switches and a knob for volume and lighting.",
+      "specifications": [
+        {
+          "key": "Layout",
+          "value": "75%, 81 keys"
+        },
+        {
+          "key": "Switches",
+          "value": "Linear Red, hot-swappable (3/5-pin)"
+        },
+        {
+          "key": "Connection",
+          "value": "USB-C wired, Bluetooth 5.0, 2.4 GHz wireless"
+        },
+        {
+          "key": "Structure",
+          "value": "Gasket mount, 5 layers of sound dampening"
+        },
+        {
+          "key": "Control knob",
+          "value": "Volume and backlight"
+        },
+        {
+          "key": "Backlight",
+          "value": "RGB"
+        },
+        {
+          "key": "Dimensions",
+          "value": "335 x 104 mm"
+        },
+        {
+          "key": "Weight",
+          "value": "1.24 kg"
+        }
+      ],
+      "metaTitle": "Redragon K673 Pro UCAL 75% Keyboard Price in Nepal",
+      "metaDescription": "Buy Redragon K673 Pro UCAL 75% Tri-Mode Mechanical Keyboard (Red Switch) in Nepal at 361 Gadgets. 75% gasket-mount wireless keyboard with a control knob and…",
+      "specSource": "https://redragonshop.com/products/ucal-k673-pro-75-keyboard",
+      "note": "Battery 3000 vs 4000 mAh conflicting - left out"
+    },
+    {
+      "name": "Redragon K725SP-RGB-PRO Mechanical Gaming Keyboard",
+      "model": "K725SP-RGB-PRO",
+      "category": "gaming-keyboards",
+      "price": 13499,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "96% wireless mechanical keyboard with an OLED screen and control knob.",
+      "description": "The K725SP-RGB-PRO gives you almost a full-size keyboard, number pad included, in a smaller footprint. Pre-lubed linear switches, a gasket mount, PBT keycaps, a smart OLED screen and three connection modes make it a premium all-rounder.",
+      "specifications": [
+        {
+          "key": "Layout",
+          "value": "96% compact"
+        },
+        {
+          "key": "Switches",
+          "value": "Pre-lubed linear, hot-swappable"
+        },
+        {
+          "key": "Connection",
+          "value": "USB wired, 2.4 GHz wireless, Bluetooth"
+        },
+        {
+          "key": "Structure",
+          "value": "Gasket mount"
+        },
+        {
+          "key": "Display",
+          "value": "Smart OLED screen with control knob"
+        },
+        {
+          "key": "Backlight",
+          "value": "RGB, 16 modes"
+        },
+        {
+          "key": "Keycaps",
+          "value": "PBT"
+        },
+        {
+          "key": "Battery",
+          "value": "4000 mAh"
+        }
+      ],
+      "metaTitle": "Redragon K725SP-RGB-PRO Mechanical Keyboard Price in Nepal",
+      "metaDescription": "Buy Redragon K725SP-RGB-PRO Mechanical Gaming Keyboard in Nepal at 361 Gadgets. 96% wireless mechanical keyboard with an OLED screen and control knob.",
+      "specSource": "https://redragon.com/products/redragon-k725sp-rgb-pro-mechanical-keyboard"
+    },
+    {
+      "name": "Redragon GS811 Lynch RGB Bluetooth Desktop Speaker",
+      "model": "GS811",
+      "category": "computer-speakers",
+      "price": 9699,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "Wood-finish 2.0 desktop speakers with RGB lighting, Bluetooth and AUX.",
+      "description": "The GS811 Lynch is a pair of compact 2.0 desktop speakers with a classic wood finish and RGB lighting. Connect your PC over AUX or your phone over Bluetooth for music, movies and games at your desk.",
+      "specifications": [
+        {
+          "key": "Channels",
+          "value": "2.0 stereo"
+        },
+        {
+          "key": "Output",
+          "value": "7W x 2"
+        },
+        {
+          "key": "Connection",
+          "value": "Bluetooth, 3.5 mm AUX"
+        },
+        {
+          "key": "Power",
+          "value": "DC powered"
+        },
+        {
+          "key": "Lighting",
+          "value": "RGB"
+        },
+        {
+          "key": "Finish",
+          "value": "Wood"
+        }
+      ],
+      "metaTitle": "Redragon GS811 Lynch Bluetooth Speaker Price in Nepal",
+      "metaDescription": "Buy Redragon GS811 Lynch RGB Bluetooth Desktop Speaker in Nepal at 361 Gadgets. Wood-finish 2.0 desktop speakers with RGB lighting, Bluetooth and AUX.",
+      "specSource": "redragonepal listing (no official page found)",
+      "note": "Model not on Redragon's global site; specs only from Redragon Nepal listing - verify on box"
+    },
+    {
+      "name": "Redragon GCP512 Windseeker Laptop Cooling Pad",
+      "model": "GCP512",
+      "category": "laptop-cooling-pads",
+      "price": 9999,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "RGB laptop cooling pad with a large 150 mm fan for 15-17 inch laptops.",
+      "description": "The Windseeker GCP512 cools gaming laptops with a big 150 mm fan and three speed settings, and lifts your screen with four height levels. A built-in phone holder and RGB lighting make it useful and good-looking on any desk.",
+      "specifications": [
+        {
+          "key": "Fan",
+          "value": "150 mm, 1800-2400 rpm, 3 speeds"
+        },
+        {
+          "key": "Laptop size",
+          "value": "15 - 17 inch"
+        },
+        {
+          "key": "Height",
+          "value": "4 adjustable levels"
+        },
+        {
+          "key": "Lighting",
+          "value": "RGB"
+        },
+        {
+          "key": "Extras",
+          "value": "Built-in phone holder"
+        },
+        {
+          "key": "Power",
+          "value": "5V USB"
+        },
+        {
+          "key": "Build",
+          "value": "Metal + plastic"
+        },
+        {
+          "key": "Weight",
+          "value": "1.38 kg"
+        }
+      ],
+      "metaTitle": "Redragon GCP512 Windseeker Laptop Cooling Pad Price in Nepal",
+      "metaDescription": "Buy Redragon GCP512 Windseeker Laptop Cooling Pad in Nepal at 361 Gadgets. RGB laptop cooling pad with a large 150 mm fan for 15-17 inch laptops.",
+      "specSource": "https://redragonshop.com/products/windseeker-gcp512-laptop-cooling-pad"
+    },
+    {
+      "name": "Redragon H901 Scylla Gaming Headset",
+      "model": "H901",
+      "category": "gaming-headsets",
+      "price": 2499,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "Lightweight wired gaming headset with 40 mm drivers and an adjustable mic.",
+      "description": "The Scylla H901 is a simple, comfortable headset that works with almost anything: PC, PS4, Xbox One, Switch and phones over 3.5 mm. 40 mm drivers, closed ear cups and a flexible noise-cancelling mic cover everyday gaming and voice chat.",
+      "specifications": [
+        {
+          "key": "Driver",
+          "value": "40 mm neodymium"
+        },
+        {
+          "key": "Sensitivity",
+          "value": "113 dB"
+        },
+        {
+          "key": "Frequency response",
+          "value": "20 Hz - 20 kHz"
+        },
+        {
+          "key": "Microphone",
+          "value": "Adjustable omnidirectional, noise cancelling"
+        },
+        {
+          "key": "Connection",
+          "value": "3.5 mm (stereo adapter included)"
+        },
+        {
+          "key": "Cable",
+          "value": "1.8 m with in-line volume"
+        },
+        {
+          "key": "Works with",
+          "value": "PC, PS4, Xbox One, Nintendo Switch, phones"
+        }
+      ],
+      "metaTitle": "Redragon H901 Scylla Gaming Headset Price in Nepal",
+      "metaDescription": "Buy Redragon H901 Scylla Gaming Headset in Nepal at 361 Gadgets. Lightweight wired gaming headset with 40 mm drivers and an adjustable mic.",
+      "specSource": "https://www.productindetail.com/ps/redragon-scylla-h901-gaming-headset"
+    },
+    {
+      "name": "Redragon H601-1 Talos Gaming Headset",
+      "model": "H601",
+      "category": "gaming-headsets",
+      "price": 3999,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "USB gaming headset with 7.1 virtual surround and 40 mm drivers.",
+      "description": "The Talos H601 plugs into USB and gives you 7.1 virtual surround sound without any extra software. 40 mm drivers, a noise-cancelling mic and a braided 2 m cable make it a solid PC headset for gaming and calls.",
+      "specifications": [
+        {
+          "key": "Driver",
+          "value": "40 mm"
+        },
+        {
+          "key": "Sound",
+          "value": "7.1 virtual surround"
+        },
+        {
+          "key": "Connection",
+          "value": "USB"
+        },
+        {
+          "key": "Cable",
+          "value": "2 m braided"
+        },
+        {
+          "key": "Microphone",
+          "value": "Noise cancelling"
+        },
+        {
+          "key": "Setup",
+          "value": "Plug and play, no driver needed"
+        }
+      ],
+      "metaTitle": "Redragon H601-1 Talos Gaming Headset Price in Nepal",
+      "metaDescription": "Buy Redragon H601-1 Talos Gaming Headset in Nepal at 361 Gadgets. USB gaming headset with 7.1 virtual surround and 40 mm drivers.",
+      "specSource": "https://www.games2egypt.com/Product/40262/redragon-h601-talos-gaming-headset-black",
+      "note": "No official spec sheet; retailer data, connection listed both USB and 3.5mm - verify"
+    },
+    {
+      "name": "Redragon H390 Paris RGB Wired Gaming Headset",
+      "model": "H390",
+      "category": "gaming-headsets",
+      "price": 3899,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "RGB gaming headset with 50 mm drivers and 7.1 virtual surround.",
+      "description": "The Paris H390 uses large 50 mm drivers for full sound and 7.1 virtual surround to help you hear where footsteps come from. RGB lighting and in-line controls for volume, mic and lights round it out.",
+      "specifications": [
+        {
+          "key": "Driver",
+          "value": "50 mm dynamic"
+        },
+        {
+          "key": "Sound",
+          "value": "7.1 virtual surround"
+        },
+        {
+          "key": "Frequency response",
+          "value": "20 Hz - 20 kHz"
+        },
+        {
+          "key": "Impedance",
+          "value": "32 ohm"
+        },
+        {
+          "key": "Sensitivity",
+          "value": "116 dB ±3 dB"
+        },
+        {
+          "key": "Microphone",
+          "value": "Built-in, -42 dB sensitivity"
+        },
+        {
+          "key": "Lighting",
+          "value": "RGB"
+        },
+        {
+          "key": "Controls",
+          "value": "In-line volume, mic and lighting"
+        },
+        {
+          "key": "Connection",
+          "value": "USB wired"
+        }
+      ],
+      "metaTitle": "Redragon H390 Paris RGB Wired Gaming Headset Price in Nepal",
+      "metaDescription": "Buy Redragon H390 Paris RGB Wired Gaming Headset in Nepal at 361 Gadgets. RGB gaming headset with 50 mm drivers and 7.1 virtual surround.",
+      "specSource": "https://www.gigahertz.com.ph/products/redragon-h390-paris-rgb-surround-sound-gaming-headset"
+    },
+    {
+      "name": "Redragon H376 Aurora Wired Gaming Headset",
+      "model": "H376",
+      "category": "gaming-headsets",
+      "price": 4399,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "USB gaming headset with 7.1 surround, 3 EQ modes and a light 240 g build.",
+      "description": "The Aurora H376 is a light 240 g USB headset with 40 mm drivers, 7.1 virtual surround and three EQ modes you switch on the in-line remote. It works with PC, PS4/PS5 and Nintendo Switch.",
+      "specifications": [
+        {
+          "key": "Driver",
+          "value": "40 mm dynamic"
+        },
+        {
+          "key": "Sound",
+          "value": "7.1 virtual surround, 3 EQ modes"
+        },
+        {
+          "key": "Frequency response",
+          "value": "20 Hz - 20 kHz"
+        },
+        {
+          "key": "Impedance",
+          "value": "32 ohm"
+        },
+        {
+          "key": "Sensitivity",
+          "value": "99 ±3 dB"
+        },
+        {
+          "key": "Microphone",
+          "value": "Fixed, with quick mute"
+        },
+        {
+          "key": "Controls",
+          "value": "In-line volume and mute"
+        },
+        {
+          "key": "Cable",
+          "value": "2.1 m USB"
+        },
+        {
+          "key": "Weight",
+          "value": "240 g"
+        },
+        {
+          "key": "Works with",
+          "value": "PC, PS4/PS5, Nintendo Switch"
+        }
+      ],
+      "metaTitle": "Redragon H376 Aurora Wired Gaming Headset Price in Nepal",
+      "metaDescription": "Buy Redragon H376 Aurora Wired Gaming Headset in Nepal at 361 Gadgets. USB gaming headset with 7.1 surround, 3 EQ modes and a light 240 g build.",
+      "specSource": "https://redragonshop.com/products/aurora-h376"
+    },
+    {
+      "name": "Redragon GB-94 Travel Laptop Backpack",
+      "model": "GB-94",
+      "category": "laptop-bags",
+      "price": 5499,
+      "originalPrice": 5999,
+      "warranty": "1 year",
+      "shortDescription": "Travel laptop backpack for laptops up to 17 inches.",
+      "description": "The GB-94 is a water-resistant backpack sized for laptops up to 17 inches, with padded straps and a breathable mesh back for long days of college, office or travel. At about 400 g it adds very little weight.",
+      "specifications": [
+        {
+          "key": "Laptop size",
+          "value": "Up to 17 inch"
+        },
+        {
+          "key": "Material",
+          "value": "Water-resistant polyester"
+        },
+        {
+          "key": "Back",
+          "value": "Breathable air mesh, padded straps"
+        },
+        {
+          "key": "Dimensions",
+          "value": "31 x 13 x 45 cm"
+        },
+        {
+          "key": "Weight",
+          "value": "400 g"
+        }
+      ],
+      "metaTitle": "Redragon GB-94 Travel Laptop Backpack Price in Nepal",
+      "metaDescription": "Buy Redragon GB-94 Travel Laptop Backpack in Nepal at 361 Gadgets. Travel laptop backpack for laptops up to 17 inches.",
+      "specSource": "https://redragonshop.com/products/gb-94-travel-laptop-backpack"
+    },
+    {
+      "name": "Redragon GB-93 Travel Laptop Backpack",
+      "model": "GB-93",
+      "category": "laptop-bags",
+      "price": 4999,
+      "originalPrice": 5599,
+      "warranty": "1 year",
+      "shortDescription": "Padded travel backpack for laptops up to 18 inches.",
+      "description": "The GB-93 carries laptops up to 18 inches in a padded compartment, making it a good everyday bag for gaming laptops. It is built for daily travel to college or the office rather than heavy trekking loads.",
+      "specifications": [
+        {
+          "key": "Laptop size",
+          "value": "Up to 18 inch"
+        },
+        {
+          "key": "Laptop compartment",
+          "value": "Padded"
+        },
+        {
+          "key": "Use",
+          "value": "Daily travel, school and office"
+        }
+      ],
+      "metaTitle": "Redragon GB-93 Travel Laptop Backpack Price in Nepal",
+      "metaDescription": "Buy Redragon GB-93 Travel Laptop Backpack in Nepal at 361 Gadgets. Padded travel backpack for laptops up to 18 inches.",
+      "specSource": "https://redragonshop.com/products/gb-93-travel-laptop-backpack"
+    },
+    {
+      "name": "Redragon E300 Bomber Elite Wired Gaming Earphones with Dual Mic",
+      "model": "E300",
+      "category": "wired-earphones",
+      "price": 2499,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "Wired gaming earphones with two microphones for mobile and PC gaming.",
+      "description": "The Bomber Elite E300 gives mobile gamers a clear voice with both an in-line mic and a detachable boom mic. 10 mm drivers, in-line controls and a standard 3.5 mm jack work with phones, PCs and consoles.",
+      "specifications": [
+        {
+          "key": "Driver",
+          "value": "10 mm"
+        },
+        {
+          "key": "Microphone",
+          "value": "Dual: in-line mic + detachable boom mic"
+        },
+        {
+          "key": "Connection",
+          "value": "3.5 mm jack"
+        },
+        {
+          "key": "Frequency response",
+          "value": "20 Hz - 20 kHz"
+        },
+        {
+          "key": "Controls",
+          "value": "In-line volume and play/answer"
+        },
+        {
+          "key": "Cable",
+          "value": "1.5 m"
+        },
+        {
+          "key": "Weight",
+          "value": "17.4 g"
+        },
+        {
+          "key": "Works with",
+          "value": "Phones, PC, consoles with a 3.5 mm jack"
+        }
+      ],
+      "metaTitle": "Redragon E300 Bomber Elite Wired Earphones Price in Nepal",
+      "metaDescription": "Buy Redragon E300 Bomber Elite Wired Gaming Earphones with Dual Mic in Nepal at 361 Gadgets. Wired gaming earphones with two microphones for mobile and PC…",
+      "specSource": "https://gadgetsinnepal.com.np/redragon-bomber-elite-e300-price-nepal"
+    },
+    {
+      "name": "Redragon M907 Inspirit 14400 DPI Gaming Mouse",
+      "model": "M907",
+      "category": "gaming-mouse",
+      "price": 2699,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "RGB gaming mouse with up to 14,400 DPI and 8 programmable buttons.",
+      "description": "The Inspirit M907 lets you set DPI anywhere from 100 to 14,400 and switch between five colour-coded presets on the fly. Eight programmable buttons and macro software help in MMOs and everyday work.",
+      "specifications": [
+        {
+          "key": "DPI",
+          "value": "100 - 14,400 (5 presets)"
+        },
+        {
+          "key": "Buttons",
+          "value": "8 programmable"
+        },
+        {
+          "key": "Lighting",
+          "value": "RGB breathing"
+        },
+        {
+          "key": "Connection",
+          "value": "USB wired"
+        },
+        {
+          "key": "Software",
+          "value": "Macros, button mapping, lighting"
+        },
+        {
+          "key": "Works with",
+          "value": "Windows and macOS"
+        }
+      ],
+      "metaTitle": "Redragon M907 Inspirit 14400 DPI Gaming Mouse Price in Nepal",
+      "metaDescription": "Buy Redragon M907 Inspirit 14400 DPI Gaming Mouse in Nepal at 361 Gadgets. RGB gaming mouse with up to 14,400 DPI and 8 programmable buttons.",
+      "specSource": "redragonepal listing (no official page found)",
+      "note": "Specs only from Redragon Nepal listing"
+    },
+    {
+      "name": "Redragon GS511 Yorick Wireless RGB Desktop Speakers",
+      "model": "GS511",
+      "category": "computer-speakers",
+      "price": 4499,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "Bluetooth RGB desktop speakers that join together into a soundbar.",
+      "description": "The Yorick GS511 is two speakers you can split on either side of a monitor or snap together as a soundbar under a TV. It plays over Bluetooth 5.3 or USB and runs on USB power, so there is no adapter to plug in.",
+      "specifications": [
+        {
+          "key": "Channels",
+          "value": "2.0 stereo, 2 inch full-range drivers"
+        },
+        {
+          "key": "Connection",
+          "value": "Bluetooth 5.3, USB audio"
+        },
+        {
+          "key": "Power",
+          "value": "USB powered, 2W x 2"
+        },
+        {
+          "key": "Lighting",
+          "value": "RGB"
+        },
+        {
+          "key": "Controls",
+          "value": "Volume knob with power switch"
+        },
+        {
+          "key": "Design",
+          "value": "Two units: use split on a desk or joined as a soundbar"
+        },
+        {
+          "key": "Dimensions",
+          "value": "405 x 93 x 70 mm"
+        }
+      ],
+      "metaTitle": "Redragon GS511 Yorick Wireless Speakers Price in Nepal",
+      "metaDescription": "Buy Redragon GS511 Yorick Wireless RGB Desktop Speakers in Nepal at 361 Gadgets. Bluetooth RGB desktop speakers that join together into a soundbar.",
+      "specSource": "https://redragonshop.com/products/yorick-gs511"
+    },
+    {
+      "name": "Redragon GS510 Waltz RGB Desktop Speakers",
+      "model": "GS510",
+      "category": "computer-speakers",
+      "price": 3399,
+      "originalPrice": 4499,
+      "warranty": "1 year",
+      "shortDescription": "USB-powered RGB desktop speakers with a headset jack built in.",
+      "description": "The Waltz GS510 is an affordable 2.0 speaker set for PCs and laptops, powered by USB and connected over 3.5 mm. Touch-controlled RGB lighting and handy headset and mic jacks make it ideal for a gaming desk.",
+      "specifications": [
+        {
+          "key": "Channels",
+          "value": "2.0 stereo, enhanced bass"
+        },
+        {
+          "key": "Power",
+          "value": "USB powered, 2.5W x 2"
+        },
+        {
+          "key": "Connection",
+          "value": "3.5 mm AUX"
+        },
+        {
+          "key": "Extras",
+          "value": "3.5 mm headset and mic jacks on the speaker"
+        },
+        {
+          "key": "Lighting",
+          "value": "RGB, 4 modes, touch control"
+        },
+        {
+          "key": "Controls",
+          "value": "Volume knob with power switch"
+        },
+        {
+          "key": "Works with",
+          "value": "PC, laptop, TV, phone"
+        }
+      ],
+      "metaTitle": "Redragon GS510 Waltz RGB Desktop Speakers Price in Nepal",
+      "metaDescription": "Buy Redragon GS510 Waltz RGB Desktop Speakers in Nepal at 361 Gadgets. USB-powered RGB desktop speakers with a headset jack built in.",
+      "specSource": "https://redragonshop.com/products/waltz-gs510"
+    },
+    {
+      "name": "Redragon HA313 Scepter Pro RGB Headphone Stand with 4 USB Ports",
+      "model": "HA313",
+      "category": "headphone-accessories",
+      "price": 3749,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "RGB headphone stand with 4 USB ports.",
+      "description": "The Scepter Pro HA313 keeps your headset safe and tidy on the desk and adds four USB 2.0 ports at the same time. RGB lighting with 10 modes and a non-slip base make it a neat upgrade for any setup.",
+      "specifications": [
+        {
+          "key": "USB ports",
+          "value": "4 x USB 2.0"
+        },
+        {
+          "key": "Lighting",
+          "value": "RGB, 10 modes"
+        },
+        {
+          "key": "Base",
+          "value": "Non-slip rubber"
+        },
+        {
+          "key": "Power",
+          "value": "USB-C"
+        }
+      ],
+      "metaTitle": "Redragon HA313 Scepter Pro Headphone Stand Price in Nepal",
+      "metaDescription": "Buy Redragon HA313 Scepter Pro RGB Headphone Stand with 4 USB Ports in Nepal at 361 Gadgets. RGB headphone stand with 4 USB ports.",
+      "specSource": "redragonepal listing (no official page found)",
+      "note": "Specs only from Redragon Nepal listing"
+    },
+    {
+      "name": "Redragon H888 Luce Wireless Multi-Mode Gaming Headset (White)",
+      "model": "H888",
+      "category": "gaming-headsets",
+      "price": 7199,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "Light tri-mode wireless headset with 2.4 GHz, Bluetooth 5.3 and 3.5 mm wired.",
+      "description": "The H888 Luce weighs only 168 g and connects the way you need: low-latency 2.4 GHz for gaming, Bluetooth 5.3 for your phone, or a 3.5 mm cable. 7.1 virtual surround, a detachable mic and 20+ hours of battery make it a great all-day headset.",
+      "specifications": [
+        {
+          "key": "Connection",
+          "value": "2.4 GHz wireless, Bluetooth 5.3, 3.5 mm wired"
+        },
+        {
+          "key": "Receiver",
+          "value": "USB-A and USB-C"
+        },
+        {
+          "key": "Driver",
+          "value": "40 mm"
+        },
+        {
+          "key": "Sound",
+          "value": "7.1 virtual surround"
+        },
+        {
+          "key": "Frequency response",
+          "value": "20 Hz - 20 kHz"
+        },
+        {
+          "key": "Microphone",
+          "value": "Detachable boom + hidden built-in mic"
+        },
+        {
+          "key": "Battery",
+          "value": "500 mAh, 20-25 hours"
+        },
+        {
+          "key": "Charging",
+          "value": "About 2 hours"
+        },
+        {
+          "key": "Weight",
+          "value": "168 g"
+        },
+        {
+          "key": "Works with",
+          "value": "PC, Mac, PlayStation, Switch, phones; Xbox via 3.5 mm"
+        }
+      ],
+      "metaTitle": "Redragon H888 Luce Wireless Headset Price in Nepal",
+      "metaDescription": "Buy Redragon H888 Luce Wireless Multi-Mode Gaming Headset (White) in Nepal at 361 Gadgets. Light tri-mode wireless headset with 2.4 GHz, Bluetooth 5.3 and 3.5…",
+      "specSource": "https://redragon.com/products/redragon-h888w-tri-mode-gaming-headset"
+    },
+    {
+      "name": "Redragon H260 Hylas RGB Gaming Headset (Black)",
+      "model": "H260",
+      "category": "gaming-headsets",
+      "price": 4199,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "RGB wired headset with large 50 mm drivers for PC and consoles.",
+      "description": "The Hylas H260 is an affordable headset with big 50 mm drivers, memory foam ear pads and RGB lighting. It plugs into PC, PS4, Xbox One and Switch with a 3.5 mm jack.",
+      "specifications": [
+        {
+          "key": "Driver",
+          "value": "50 mm"
+        },
+        {
+          "key": "Sound",
+          "value": "Stereo"
+        },
+        {
+          "key": "Impedance",
+          "value": "21 ohm"
+        },
+        {
+          "key": "Sensitivity",
+          "value": "110 ±3 dB"
+        },
+        {
+          "key": "Microphone",
+          "value": "Fixed, noise cancelling"
+        },
+        {
+          "key": "Lighting",
+          "value": "RGB"
+        },
+        {
+          "key": "Connection",
+          "value": "3.5 mm gold-plated"
+        },
+        {
+          "key": "Cable",
+          "value": "2.1 m"
+        },
+        {
+          "key": "Weight",
+          "value": "295 g"
+        },
+        {
+          "key": "Works with",
+          "value": "PC, PS4, Xbox One, Nintendo Switch"
+        }
+      ],
+      "metaTitle": "Redragon H260 Hylas RGB Gaming Headset Price in Nepal",
+      "metaDescription": "Buy Redragon H260 Hylas RGB Gaming Headset (Black) in Nepal at 361 Gadgets. RGB wired headset with large 50 mm drivers for PC and consoles.",
+      "specSource": "https://redragonshop.com/products/hylas-h260"
+    },
+    {
+      "name": "Redragon K724SP-PRO Behemoth 75% Tri-Mode Mechanical Keyboard",
+      "model": "K724 PRO",
+      "category": "gaming-keyboards",
+      "price": 13999,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "75% gasket keyboard with a TFT info screen, knob and three connection modes.",
+      "description": "The Behemoth K724 PRO is a 75% keyboard with a small TFT screen, a rotary knob and wired, Bluetooth and 2.4 GHz modes. A gasket mount with five dampening layers, PBT keycaps and hot-swappable switches give it a premium feel and sound.",
+      "specifications": [
+        {
+          "key": "Layout",
+          "value": "75%, 81 keys"
+        },
+        {
+          "key": "Switches",
+          "value": "Linear, hot-swappable (3/5-pin)"
+        },
+        {
+          "key": "Connection",
+          "value": "USB-C wired, Bluetooth 5.0, 2.4 GHz wireless"
+        },
+        {
+          "key": "Display",
+          "value": "1.14 inch TFT info screen"
+        },
+        {
+          "key": "Control knob",
+          "value": "Media and backlight"
+        },
+        {
+          "key": "Structure",
+          "value": "Gasket mount, 5 dampening layers"
+        },
+        {
+          "key": "Keycaps",
+          "value": "OEM-profile PBT"
+        },
+        {
+          "key": "Backlight",
+          "value": "RGB, 18 presets + 10 music modes"
+        },
+        {
+          "key": "Dimensions",
+          "value": "335 x 141 x 37 mm"
+        },
+        {
+          "key": "Weight",
+          "value": "1.19 kg"
+        }
+      ],
+      "metaTitle": "Redragon K724SP-PRO Behemoth 75% Keyboard Price in Nepal",
+      "metaDescription": "Buy Redragon K724SP-PRO Behemoth 75% Tri-Mode Mechanical Keyboard in Nepal at 361 Gadgets. 75% gasket keyboard with a TFT info screen, knob and three…",
+      "specSource": "https://redragonshop.com/products/behemoth-k724-pro"
+    },
+    {
+      "name": "Redragon K688GB-RGB-PRO Bragi Multi-Mode Mechanical Keyboard",
+      "model": "K688GB-RGB-PRO",
+      "category": "gaming-keyboards",
+      "price": 10199,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "98-key tri-mode gasket keyboard with hot-swappable linear switches.",
+      "description": "The Bragi K688 PRO keeps the number pad in a compact 98-key layout, with wired, Bluetooth and 2.4 GHz modes. A gasket mount, five-layer sound padding and a control knob make it great for both work and gaming.",
+      "specifications": [
+        {
+          "key": "Layout",
+          "value": "98 keys (compact full size)"
+        },
+        {
+          "key": "Switches",
+          "value": "Pre-lubed linear, hot-swappable, 40 gf"
+        },
+        {
+          "key": "Connection",
+          "value": "USB-C wired, 2.4 GHz wireless, Bluetooth"
+        },
+        {
+          "key": "Structure",
+          "value": "Gasket mount, 5-layer sound padding"
+        },
+        {
+          "key": "Control knob",
+          "value": "Volume, mute and RGB"
+        },
+        {
+          "key": "Backlight",
+          "value": "RGB, 16 modes"
+        },
+        {
+          "key": "Battery life",
+          "value": "Up to 200 h (lights off), 30 h (lights on)"
+        },
+        {
+          "key": "Dimensions",
+          "value": "390 x 144 x 40 mm"
+        },
+        {
+          "key": "Weight",
+          "value": "906 g"
+        }
+      ],
+      "metaTitle": "Redragon K688GB-RGB-PRO Bragi Keyboard Price in Nepal",
+      "metaDescription": "Buy Redragon K688GB-RGB-PRO Bragi Multi-Mode Mechanical Keyboard in Nepal at 361 Gadgets. 98-key tri-mode gasket keyboard with hot-swappable linear switches.",
+      "specSource": "https://redragon.com/products/redragon-k688gb-rgb-pro-mechanical-keyboard"
+    },
+    {
+      "name": "Redragon K617 Fizz 60% Wired RGB Gaming Keyboard",
+      "model": "K617",
+      "category": "gaming-keyboards",
+      "price": 5099,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "Compact 60% wired RGB keyboard with hot-swappable red switches.",
+      "description": "The Fizz K617 is a tiny 61-key keyboard that frees up desk space for wide mouse movements. Hot-swappable linear red switches, RGB lighting and a detachable USB-C cable make it a favourite for FPS players.",
+      "specifications": [
+        {
+          "key": "Layout",
+          "value": "60%, 61 keys"
+        },
+        {
+          "key": "Switches",
+          "value": "Red linear, hot-swappable (3/5-pin)"
+        },
+        {
+          "key": "Backlight",
+          "value": "RGB, 20 presets"
+        },
+        {
+          "key": "Connection",
+          "value": "Detachable USB-C cable"
+        },
+        {
+          "key": "Dimensions",
+          "value": "292 x 99 x 36 mm"
+        },
+        {
+          "key": "Weight",
+          "value": "430 g"
+        }
+      ],
+      "metaTitle": "Redragon K617 Fizz 60% Wired RGB Keyboard Price in Nepal",
+      "metaDescription": "Buy Redragon K617 Fizz 60% Wired RGB Gaming Keyboard in Nepal at 361 Gadgets. Compact 60% wired RGB keyboard with hot-swappable red switches.",
+      "specSource": "https://redragonshop.com/products/fizz-k617-60-red-inner-mechanical-keyboard"
+    },
+    {
+      "name": "Redragon K616 Fizz Pro RGB Mechanical Gaming Keyboard",
+      "model": "K616 PRO",
+      "category": "gaming-keyboards",
+      "price": 6699,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "60% tri-mode RGB keyboard with hot-swappable red switches.",
+      "description": "The Fizz Pro K616 takes the compact 60% layout wireless, with USB-C, 2.4 GHz and Bluetooth modes. Light 40 g red switches, RGB lighting and software support suit fast-paced FPS gaming.",
+      "specifications": [
+        {
+          "key": "Layout",
+          "value": "60%, 61 keys"
+        },
+        {
+          "key": "Switches",
+          "value": "Red linear, hot-swappable, 40 gf"
+        },
+        {
+          "key": "Connection",
+          "value": "USB-C wired, 2.4 GHz wireless, Bluetooth 5.0"
+        },
+        {
+          "key": "Backlight",
+          "value": "RGB, 20 presets"
+        },
+        {
+          "key": "Software",
+          "value": "Customisable"
+        },
+        {
+          "key": "Dimensions",
+          "value": "310 x 135 x 40 mm"
+        },
+        {
+          "key": "Weight",
+          "value": "430 g"
+        }
+      ],
+      "metaTitle": "Redragon K616 Fizz Pro Mechanical Keyboard Price in Nepal",
+      "metaDescription": "Buy Redragon K616 Fizz Pro RGB Mechanical Gaming Keyboard in Nepal at 361 Gadgets. 60% tri-mode RGB keyboard with hot-swappable red switches.",
+      "specSource": "redragonepal listing (no official page found)",
+      "note": "K616 not on Redragon global store; specs from Redragon Nepal listing"
+    },
+    {
+      "name": "Redragon K552RGB-2 Kumara Wired Mechanical Keyboard",
+      "model": "K552RGB-2",
+      "category": "gaming-keyboards",
+      "price": 6999,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "Classic Kumara TKL mechanical keyboard with red switches and RGB.",
+      "description": "The K552RGB-2 is the well-known Kumara layout with 87 keys, a metal and ABS body and linear red switches. Full anti-ghosting and 12 media keys make it a reliable, great-value mechanical keyboard.",
+      "specifications": [
+        {
+          "key": "Layout",
+          "value": "TKL, 87 keys"
+        },
+        {
+          "key": "Switches",
+          "value": "Outemu Red linear, 40 gf"
+        },
+        {
+          "key": "Backlight",
+          "value": "RGB, 19 effects"
+        },
+        {
+          "key": "Connection",
+          "value": "USB wired, 1.8 m, gold-plated"
+        },
+        {
+          "key": "Anti-ghosting",
+          "value": "100%"
+        },
+        {
+          "key": "Multimedia keys",
+          "value": "12"
+        },
+        {
+          "key": "Build",
+          "value": "Metal + ABS"
+        },
+        {
+          "key": "Dimensions",
+          "value": "354 x 123 x 37 mm"
+        },
+        {
+          "key": "Weight",
+          "value": "880 g"
+        }
+      ],
+      "metaTitle": "Redragon K552RGB-2 Kumara Mechanical Keyboard Price in Nepal",
+      "metaDescription": "Buy Redragon K552RGB-2 Kumara Wired Mechanical Keyboard in Nepal at 361 Gadgets. Classic Kumara TKL mechanical keyboard with red switches and RGB.",
+      "specSource": "https://redragonshop.com/products/redragon-kumara-k552"
+    },
+    {
+      "name": "Redragon K530 Draconic Pro 60% Tri-Mode Mechanical Keyboard (Blue Switch)",
+      "model": "K530 PRO",
+      "category": "gaming-keyboards",
+      "price": 7799,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "60% tri-mode mechanical keyboard with clicky blue switches.",
+      "description": "The Draconic Pro K530 is a compact 61-key keyboard with Bluetooth, 2.4 GHz and wired modes, so it moves easily between PC, laptop and tablet. Hot-swappable blue switches give a crisp, clicky feel, with per-key RGB lighting.",
+      "specifications": [
+        {
+          "key": "Layout",
+          "value": "60%, 61 keys"
+        },
+        {
+          "key": "Switches",
+          "value": "Outemu Blue (clicky), hot-swappable"
+        },
+        {
+          "key": "Connection",
+          "value": "Bluetooth 5.0, 2.4 GHz wireless, USB-C wired"
+        },
+        {
+          "key": "Battery",
+          "value": "1600 mAh"
+        },
+        {
+          "key": "Backlight",
+          "value": "Per-key RGB"
+        },
+        {
+          "key": "Cable",
+          "value": "1.8 m detachable USB-C"
+        },
+        {
+          "key": "Dimensions",
+          "value": "292 x 102 x 36 mm"
+        },
+        {
+          "key": "Weight",
+          "value": "800 g"
+        }
+      ],
+      "metaTitle": "Redragon K530 Pro Keyboard Blue Switch Price in Nepal",
+      "metaDescription": "Buy Redragon K530 Draconic Pro 60% Tri-Mode Mechanical Keyboard (Blue Switch) in Nepal at 361 Gadgets. 60% tri-mode mechanical keyboard with clicky blue…",
+      "specSource": "https://redragonshop.com/products/draconic-k530-white"
+    },
+    {
+      "name": "Redragon M607 Griffin 7200 DPI Gaming Mouse",
+      "model": "M607",
+      "category": "gaming-mouse",
+      "price": 2749,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "RGB gaming mouse up to 7,200 DPI with 7 programmable buttons.",
+      "description": "The Griffin M607 is an easy, affordable gaming mouse with five DPI steps up to 7,200, seven programmable buttons and RGB lighting. A braided cable and Teflon feet keep tracking smooth.",
+      "specifications": [
+        {
+          "key": "DPI",
+          "value": "Up to 7200 (800/1200/1600/2400/7200)"
+        },
+        {
+          "key": "Buttons",
+          "value": "8 (7 programmable)"
+        },
+        {
+          "key": "Lighting",
+          "value": "RGB, 7 modes, DPI colour indicator"
+        },
+        {
+          "key": "Acceleration",
+          "value": "10G"
+        },
+        {
+          "key": "Feet",
+          "value": "Teflon"
+        },
+        {
+          "key": "Cable",
+          "value": "1.8 m braided with ferrite filter"
+        },
+        {
+          "key": "Connection",
+          "value": "USB wired"
+        }
+      ],
+      "metaTitle": "Redragon M607 Griffin 7200 DPI Gaming Mouse Price in Nepal",
+      "metaDescription": "Buy Redragon M607 Griffin 7200 DPI Gaming Mouse in Nepal at 361 Gadgets. RGB gaming mouse up to 7,200 DPI with 7 programmable buttons.",
+      "specSource": "redragonepal listing (no official page found)",
+      "note": "M607 not on Redragon global store; specs from Redragon Nepal listing"
+    },
+    {
+      "name": "Redragon M601 Centrophorus 2 RGB Wired Gaming Mouse",
+      "model": "M601-RGB",
+      "category": "gaming-mouse",
+      "price": 2549,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "RGB gaming mouse with adjustable weights and 6 programmable buttons.",
+      "description": "The Centrophorus M601 lets you add or remove weights to get the feel you like, with six programmable buttons and RGB lighting. Its ergonomic shape is comfortable for long sessions.",
+      "specifications": [
+        {
+          "key": "DPI",
+          "value": "Up to 7200"
+        },
+        {
+          "key": "Buttons",
+          "value": "6 programmable"
+        },
+        {
+          "key": "Weight tuning",
+          "value": "Adjustable weights"
+        },
+        {
+          "key": "Lighting",
+          "value": "RGB"
+        },
+        {
+          "key": "Feet",
+          "value": "Teflon"
+        },
+        {
+          "key": "Connection",
+          "value": "USB wired"
+        }
+      ],
+      "metaTitle": "Redragon M601 Centrophorus 2 RGB Wired Mouse Price in Nepal",
+      "metaDescription": "Buy Redragon M601 Centrophorus 2 RGB Wired Gaming Mouse in Nepal at 361 Gadgets. RGB gaming mouse with adjustable weights and 6 programmable buttons.",
+      "specSource": "https://www.redragonzone.com/detail.html?id=109",
+      "note": "DPI from Redragon Nepal title (7200); older M601-3 was 3200 DPI - verify on box"
+    },
+    {
+      "name": "Redragon M806 Bullseye Wired RGB Gaming Mouse",
+      "model": "M806",
+      "category": "gaming-mouse",
+      "price": 3299,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "Wired RGB mouse with a PixArt 3327 sensor and 7 programmable buttons.",
+      "description": "The Bullseye M806 has a natural, ergonomic shape, a PixArt 3327 sensor and five onboard DPI levels up to 6,200. Huano switches rated for 20 million clicks and a braided cable make it built to last.",
+      "specifications": [
+        {
+          "key": "Sensor",
+          "value": "PixArt PAW3327"
+        },
+        {
+          "key": "DPI",
+          "value": "200 - 12,400 (5 presets: 500/1000/2000/3000/6200)"
+        },
+        {
+          "key": "Buttons",
+          "value": "7 programmable"
+        },
+        {
+          "key": "Switches",
+          "value": "Huano, 20 million clicks"
+        },
+        {
+          "key": "Lighting",
+          "value": "RGB, 5 modes"
+        },
+        {
+          "key": "Cable",
+          "value": "1.8 m braided"
+        },
+        {
+          "key": "Weight",
+          "value": "100 g"
+        },
+        {
+          "key": "Dimensions",
+          "value": "120.5 x 100 x 49.5 mm"
+        }
+      ],
+      "metaTitle": "Redragon M806 Bullseye Wired RGB Gaming Mouse Price in Nepal",
+      "metaDescription": "Buy Redragon M806 Bullseye Wired RGB Gaming Mouse in Nepal at 361 Gadgets. Wired RGB mouse with a PixArt 3327 sensor and 7 programmable buttons.",
+      "specSource": "https://redragonshop.com/products/bullseye-m806"
+    },
+    {
+      "name": "Redragon M908 Impact MMO Wired RGB Gaming Mouse",
+      "model": "M908",
+      "category": "gaming-mouse",
+      "price": 4599,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "MMO gaming mouse with 12 side buttons and adjustable weights.",
+      "description": "The Impact M908 is made for MMO and MOBA games, with 12 programmable side buttons and 18 programmable buttons in total. A PixArt sensor up to 12,400 DPI, tuning weights and five onboard profiles let you set it up for every game.",
+      "specifications": [
+        {
+          "key": "Sensor",
+          "value": "PixArt PAW3327"
+        },
+        {
+          "key": "DPI",
+          "value": "Up to 12,400 (5 presets: 500-6200)"
+        },
+        {
+          "key": "Buttons",
+          "value": "18 programmable (12 MMO side buttons)"
+        },
+        {
+          "key": "Polling rate",
+          "value": "1000 Hz"
+        },
+        {
+          "key": "Weight",
+          "value": "177 g, with 8 x 2.4 g tuning weights"
+        },
+        {
+          "key": "Lighting",
+          "value": "RGB (can be turned off)"
+        },
+        {
+          "key": "Memory",
+          "value": "5 onboard profiles"
+        },
+        {
+          "key": "Cable",
+          "value": "1.8 m braided"
+        },
+        {
+          "key": "Switches",
+          "value": "20 million clicks"
+        }
+      ],
+      "metaTitle": "Redragon M908 Impact MMO Wired RGB Mouse Price in Nepal",
+      "metaDescription": "Buy Redragon M908 Impact MMO Wired RGB Gaming Mouse in Nepal at 361 Gadgets. MMO gaming mouse with 12 side buttons and adjustable weights.",
+      "specSource": "https://redragonshop.com/products/impact-m908"
+    },
+    {
+      "name": "Redragon GS560 Adiemus RGB Soundbar",
+      "model": "GS560",
+      "category": "soundbars",
+      "price": 5349,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "USB-powered RGB desktop soundbar with audio-sync lighting.",
+      "description": "The Adiemus GS560 sits neatly under your monitor and adds fuller sound to your PC or laptop. It runs on USB power with a 3.5 mm cable, and its RGB light bar can pulse along with your music.",
+      "specifications": [
+        {
+          "key": "Channels",
+          "value": "2.0 stereo"
+        },
+        {
+          "key": "Output",
+          "value": "4W x 2"
+        },
+        {
+          "key": "Power",
+          "value": "USB powered"
+        },
+        {
+          "key": "Connection",
+          "value": "3.5 mm AUX"
+        },
+        {
+          "key": "Lighting",
+          "value": "RGB light bar, audio-sync, touch control"
+        },
+        {
+          "key": "Controls",
+          "value": "Volume knob with power switch"
+        },
+        {
+          "key": "Dimensions",
+          "value": "401 x 69 x 71 mm"
+        }
+      ],
+      "metaTitle": "Redragon GS560 Adiemus RGB Soundbar Price in Nepal",
+      "metaDescription": "Buy Redragon GS560 Adiemus RGB Soundbar in Nepal at 361 Gadgets. USB-powered RGB desktop soundbar with audio-sync lighting.",
+      "specSource": "https://redragonshop.com/products/adiemus-gs560"
+    },
+    {
+      "name": "Redragon GS815 Janna Multi-Mode Soundbar",
+      "model": "GS815",
+      "category": "soundbars",
+      "price": 20999,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "60W soundbar with dual subwoofers, Bluetooth, HDMI and optical inputs.",
+      "description": "The Janna GS815 is a powerful soundbar for your TV or PC, with 60W of output and built-in dual subwoofers for deeper bass. Connect over Bluetooth, HDMI, optical, coaxial or AUX, and mount it on the wall with the included brackets.",
+      "specifications": [
+        {
+          "key": "Output",
+          "value": "60W"
+        },
+        {
+          "key": "Drivers",
+          "value": "4 x 52 mm (15W) + 2 x 59 mm (10W)"
+        },
+        {
+          "key": "Bass",
+          "value": "Built-in dual subwoofers"
+        },
+        {
+          "key": "Connection",
+          "value": "Bluetooth 5.0, HDMI, optical, coaxial, AUX"
+        },
+        {
+          "key": "Controls",
+          "value": "Buttons + remote control"
+        },
+        {
+          "key": "Mounting",
+          "value": "Wall brackets included"
+        },
+        {
+          "key": "Use",
+          "value": "PC and TV"
+        }
+      ],
+      "metaTitle": "Redragon GS815 Janna Multi-Mode Soundbar Price in Nepal",
+      "metaDescription": "Buy Redragon GS815 Janna Multi-Mode Soundbar in Nepal at 361 Gadgets. 60W soundbar with dual subwoofers, Bluetooth, HDMI and optical inputs.",
+      "specSource": "https://ahw.store/products/redragon-gs815-jana-soundbar-speaker",
+      "note": "No official page; retailer specs agree on 60W"
+    },
+    {
+      "name": "Redragon P032 Flick XL Gaming Mouse Pad",
+      "model": "P032",
+      "category": "mouse-pads",
+      "price": 3299,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "Extra-large 900 x 400 mm gaming mouse pad with stitched edges.",
+      "description": "The Flick XL covers your keyboard and mouse area in one 900 x 400 mm pad. A smooth cloth surface, stitched edges and a non-slip rubber base keep it fast, tidy and in place.",
+      "specifications": [
+        {
+          "key": "Size",
+          "value": "900 x 400 mm"
+        },
+        {
+          "key": "Thickness",
+          "value": "4 mm"
+        },
+        {
+          "key": "Surface",
+          "value": "Fine-weave cloth, water resistant"
+        },
+        {
+          "key": "Edges",
+          "value": "Stitched"
+        },
+        {
+          "key": "Base",
+          "value": "Non-slip textured rubber"
+        }
+      ],
+      "metaTitle": "Redragon P032 Flick XL Gaming Mouse Pad Price in Nepal",
+      "metaDescription": "Buy Redragon P032 Flick XL Gaming Mouse Pad in Nepal at 361 Gadgets. Extra-large 900 x 400 mm gaming mouse pad with stitched edges.",
+      "specSource": "redragonepal listing (no official page found)"
+    },
+    {
+      "name": "Redragon Darkflame Hall Effect Gaming Controller (Black)",
+      "model": "G820",
+      "category": "game-controllers",
+      "price": 7799,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "Hall effect gaming controller with turbo, back buttons and adjustable triggers.",
+      "description": "The Darkflame controller uses Hall effect sticks that don't wear out or drift like regular sticks. Back macro buttons, a turbo function, adjustable triggers and LED-lit buttons make it a strong choice for PC gaming.",
+      "specifications": [
+        {
+          "key": "Sticks",
+          "value": "Hall effect analog"
+        },
+        {
+          "key": "Connection",
+          "value": "USB-C wired, Bluetooth 5.3"
+        },
+        {
+          "key": "Triggers",
+          "value": "Adjustable"
+        },
+        {
+          "key": "Extras",
+          "value": "Turbo, back macro buttons, LED lit buttons, 3.5 mm headphone jack"
+        }
+      ],
+      "metaTitle": "Redragon Darkflame Hall Effect Controller Price in Nepal",
+      "metaDescription": "Buy Redragon Darkflame Hall Effect Gaming Controller (Black) in Nepal at 361 Gadgets. Hall effect gaming controller with turbo, back buttons and adjustable…",
+      "specSource": "https://manuals.plus/asin/B0FQYJ66RL",
+      "note": "Little official data; verify on box"
+    },
+    {
+      "name": "Redragon G821 Tophis Wireless RGB Gamepad (Black)",
+      "model": "G821",
+      "category": "game-controllers",
+      "price": 4049,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "Wireless RGB gamepad with Hall effect sticks for PC, Switch and Android.",
+      "description": "The Tophis G821 connects over 2.4 GHz wireless or USB and works with PC, PS3, Nintendo Switch and Android. Hall effect sticks, adjustable vibration and turbo, and a 1000 mAh battery make it a great-value controller.",
+      "specifications": [
+        {
+          "key": "Connection",
+          "value": "2.4 GHz wireless, USB wired"
+        },
+        {
+          "key": "Sticks",
+          "value": "Hall effect"
+        },
+        {
+          "key": "Battery",
+          "value": "1000 mAh, 8-20 hours"
+        },
+        {
+          "key": "Vibration",
+          "value": "Adjustable motors"
+        },
+        {
+          "key": "Extras",
+          "value": "Turbo, button mapping via app"
+        },
+        {
+          "key": "Lighting",
+          "value": "RGB"
+        },
+        {
+          "key": "Works with",
+          "value": "PC, PS3, Nintendo Switch, Android"
+        },
+        {
+          "key": "Dimensions",
+          "value": "156 x 104 x 60 mm"
+        },
+        {
+          "key": "Weight",
+          "value": "201 g"
+        }
+      ],
+      "metaTitle": "Redragon G821 Tophis Wireless RGB Gamepad Price in Nepal",
+      "metaDescription": "Buy Redragon G821 Tophis Wireless RGB Gamepad (Black) in Nepal at 361 Gadgets. Wireless RGB gamepad with Hall effect sticks for PC, Switch and Android.",
+      "specSource": "https://dangerfield.com.au/products/g821-tophis-w-less-gamingpad"
+    },
+    {
+      "name": "Redragon G711 Forge Wireless Motion-Control RGB Gamepad (Black)",
+      "model": "G711",
+      "category": "game-controllers",
+      "price": 6699,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "Wireless RGB gamepad with motion control and 4 programmable back buttons.",
+      "description": "The Forge G711 adds a 6-axis gyroscope for motion aiming, plus four programmable back buttons and analog triggers. Adjustable sticks and RGB lighting finish off a feature-packed wireless controller.",
+      "specifications": [
+        {
+          "key": "Connection",
+          "value": "Wireless"
+        },
+        {
+          "key": "Motion control",
+          "value": "6-axis gyroscope"
+        },
+        {
+          "key": "Buttons",
+          "value": "4 programmable back buttons (M1-M4)"
+        },
+        {
+          "key": "Triggers",
+          "value": "Analog, adjustable"
+        },
+        {
+          "key": "Lighting",
+          "value": "RGB"
+        }
+      ],
+      "metaTitle": "Redragon G711 Forge Wireless Gamepad Price in Nepal",
+      "metaDescription": "Buy Redragon G711 Forge Wireless Motion-Control RGB Gamepad (Black) in Nepal at 361 Gadgets. Wireless RGB gamepad with motion control and 4 programmable back…",
+      "specSource": "redragonepal listing (no official page found)"
+    },
+    {
+      "name": "Redragon G713 Ephemera Hall Effect USB Gaming Controller",
+      "model": "G713",
+      "category": "game-controllers",
+      "price": 3599,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "Wired USB controller with Hall effect sticks, turbo and dual vibration.",
+      "description": "The Ephemera G713 is a wired PC controller with Hall effect sticks for long-lasting, drift-free control. Dual vibration motors, a turbo function and support for both X-Input and Direct-Input games make it easy to use.",
+      "specifications": [
+        {
+          "key": "Sticks",
+          "value": "Hall effect analog"
+        },
+        {
+          "key": "Connection",
+          "value": "USB wired"
+        },
+        {
+          "key": "Vibration",
+          "value": "Dual motors"
+        },
+        {
+          "key": "Extras",
+          "value": "Turbo function, textured grips"
+        },
+        {
+          "key": "Compatibility",
+          "value": "X-Input and Direct-Input (PC)"
+        },
+        {
+          "key": "Dimensions",
+          "value": "156 x 104 x 63 mm"
+        },
+        {
+          "key": "Weight",
+          "value": "245 g"
+        }
+      ],
+      "metaTitle": "Redragon G713 Ephemera Hall Effect Controller Price in Nepal",
+      "metaDescription": "Buy Redragon G713 Ephemera Hall Effect USB Gaming Controller in Nepal at 361 Gadgets. Wired USB controller with Hall effect sticks, turbo and dual vibration.",
+      "specSource": "redragonepal listing (no official page found)"
+    },
+    {
+      "name": "Redragon GM-307 Solara Gaming Microphone",
+      "model": "GM-307",
+      "category": "gaming-microphones",
+      "price": 15499,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "Dynamic USB-C and XLR gaming microphone with RGB lighting.",
+      "description": "The Solara GM-307 is a dynamic microphone for streaming, gaming and podcasts that works over USB-C or XLR. A gain dial, one-touch mute and a headphone jack for live monitoring keep you in control.",
+      "specifications": [
+        {
+          "key": "Connection",
+          "value": "USB-C and XLR"
+        },
+        {
+          "key": "Type",
+          "value": "Dynamic (moving coil)"
+        },
+        {
+          "key": "Controls",
+          "value": "Gain dial, one-touch mute"
+        },
+        {
+          "key": "Monitoring",
+          "value": "3.5 mm headphone jack"
+        },
+        {
+          "key": "Lighting",
+          "value": "RGB"
+        }
+      ],
+      "metaTitle": "Redragon GM-307 Solara Gaming Microphone Price in Nepal",
+      "metaDescription": "Buy Redragon GM-307 Solara Gaming Microphone in Nepal at 361 Gadgets. Dynamic USB-C and XLR gaming microphone with RGB lighting.",
+      "specSource": "redragonepal listing (no official page found)"
+    },
+    {
+      "name": "Redragon GW801 Hitman Plus 1080p Streaming Webcam",
+      "model": "GW801",
+      "category": "webcams",
+      "price": 8499,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "1080p 60fps streaming webcam with dual noise-reducing microphones.",
+      "description": "The Hitman Plus GW801 records Full HD at a smooth 60 fps, with a 72-degree lens and automatic light correction. Dual microphones and plug-and-play USB make it ready for streams, classes and video calls.",
+      "specifications": [
+        {
+          "key": "Resolution",
+          "value": "1080p Full HD"
+        },
+        {
+          "key": "Frame rate",
+          "value": "60 fps"
+        },
+        {
+          "key": "Field of view",
+          "value": "72 degrees"
+        },
+        {
+          "key": "Focus",
+          "value": "Fixed, 50 cm to infinity"
+        },
+        {
+          "key": "Microphone",
+          "value": "Dual noise reduction"
+        },
+        {
+          "key": "Light",
+          "value": "Auto light correction"
+        },
+        {
+          "key": "Connection",
+          "value": "USB plug and play"
+        },
+        {
+          "key": "Mount",
+          "value": "Monitor clip"
+        }
+      ],
+      "metaTitle": "Redragon GW801 Hitman Plus 1080p Webcam Price in Nepal",
+      "metaDescription": "Buy Redragon GW801 Hitman Plus 1080p Streaming Webcam in Nepal at 361 Gadgets. 1080p 60fps streaming webcam with dual noise-reducing microphones.",
+      "specSource": "redragonepal listing (no official page found)"
+    },
+    {
+      "name": "Redragon GW911 4K Webcam",
+      "model": "GW911",
+      "category": "webcams",
+      "price": 11499,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "4K webcam with auto focus, dual AI noise-cancelling mics and a privacy cover.",
+      "description": "The GW911 brings sharp 4K video to streams, meetings and online classes, with auto focus and light correction. Dual noise-cancelling microphones and a privacy lens cover make it a complete webcam upgrade.",
+      "specifications": [
+        {
+          "key": "Resolution",
+          "value": "4K Ultra HD"
+        },
+        {
+          "key": "Focus",
+          "value": "Auto focus"
+        },
+        {
+          "key": "Microphone",
+          "value": "Dual AI noise-cancelling"
+        },
+        {
+          "key": "Light",
+          "value": "Auto light correction"
+        },
+        {
+          "key": "Privacy",
+          "value": "Lens cover"
+        },
+        {
+          "key": "Connection",
+          "value": "USB plug and play"
+        },
+        {
+          "key": "Works with",
+          "value": "Zoom, Teams, Google Meet, Skype"
+        }
+      ],
+      "metaTitle": "Redragon GW911 4K Webcam Price in Nepal",
+      "metaDescription": "Buy Redragon GW911 4K Webcam in Nepal at 361 Gadgets. 4K webcam with auto focus, dual AI noise-cancelling mics and a privacy cover.",
+      "specSource": "redragonepal listing (no official page found)"
+    },
+    {
+      "name": "Redragon GCP500 Ivy Laptop Cooling Pad",
+      "model": "GCP500",
+      "category": "laptop-cooling-pads",
+      "price": 6399,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "Five-fan aluminium laptop cooler with RGB for 12-15.6 inch laptops.",
+      "description": "The Ivy GCP500 cools laptops from 12 to 15.6 inches with five quiet fans and an aluminium panel. Five height levels, two USB ports, RGB lighting and two phone holders make it practical as well as cool.",
+      "specifications": [
+        {
+          "key": "Laptop size",
+          "value": "12 - 15.6 inch"
+        },
+        {
+          "key": "Fans",
+          "value": "5 quiet fans, up to 2400 rpm, speed dial"
+        },
+        {
+          "key": "Panel",
+          "value": "Aluminium"
+        },
+        {
+          "key": "Height",
+          "value": "5 levels"
+        },
+        {
+          "key": "Lighting",
+          "value": "RGB"
+        },
+        {
+          "key": "Ports",
+          "value": "2 x USB"
+        },
+        {
+          "key": "Extras",
+          "value": "2 phone holders"
+        },
+        {
+          "key": "Dimensions",
+          "value": "370 x 250 x 55 mm"
+        },
+        {
+          "key": "Weight",
+          "value": "1.09 kg"
+        }
+      ],
+      "metaTitle": "Redragon GCP500 Ivy Laptop Cooling Pad Price in Nepal",
+      "metaDescription": "Buy Redragon GCP500 Ivy Laptop Cooling Pad in Nepal at 361 Gadgets. Five-fan aluminium laptop cooler with RGB for 12-15.6 inch laptops.",
+      "specSource": "redragonepal listing (no official page found)"
+    },
+    {
+      "name": "Redragon GCP511 Ingrid Laptop Cooling Pad",
+      "model": "GCP511",
+      "category": "laptop-cooling-pads",
+      "price": 5299,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "Three-fan RGB laptop cooling pad with 2 USB ports.",
+      "description": "The Ingrid GCP511 keeps your laptop cooler with three fans and adjustable speed, plus RGB lighting you can switch with a button. Two USB ports make up for the one it uses.",
+      "specifications": [
+        {
+          "key": "Fans",
+          "value": "3, with speed control"
+        },
+        {
+          "key": "Lighting",
+          "value": "RGB"
+        },
+        {
+          "key": "Ports",
+          "value": "2 x USB"
+        }
+      ],
+      "metaTitle": "Redragon GCP511 Ingrid Laptop Cooling Pad Price in Nepal",
+      "metaDescription": "Buy Redragon GCP511 Ingrid Laptop Cooling Pad in Nepal at 361 Gadgets. Three-fan RGB laptop cooling pad with 2 USB ports.",
+      "specSource": "redragonepal listing (no official page found)"
+    },
+    {
+      "name": "Redragon M724 King 1K Hz Wired Gaming Mouse",
+      "model": "M724",
+      "category": "gaming-mouse",
+      "price": 2549,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "Ultra-light 42 g wired gaming mouse with up to 12,400 DPI.",
+      "description": "The K1NG M724 weighs only 42 g, so fast flicks and quick lifts take almost no effort. It has a 1000 Hz polling rate, five programmable buttons and software for keybinds and DPI.",
+      "specifications": [
+        {
+          "key": "DPI",
+          "value": "Up to 12,400"
+        },
+        {
+          "key": "Polling rate",
+          "value": "1000 Hz"
+        },
+        {
+          "key": "Weight",
+          "value": "42 g ultra-light"
+        },
+        {
+          "key": "Buttons",
+          "value": "5 programmable"
+        },
+        {
+          "key": "Connection",
+          "value": "USB wired"
+        },
+        {
+          "key": "Software",
+          "value": "Keybinds and DPI"
+        }
+      ],
+      "metaTitle": "Redragon M724 King 1K Hz Wired Gaming Mouse Price in Nepal",
+      "metaDescription": "Buy Redragon M724 King 1K Hz Wired Gaming Mouse in Nepal at 361 Gadgets. Ultra-light 42 g wired gaming mouse with up to 12,400 DPI.",
+      "specSource": "redragonepal listing (no official page found)"
+    },
+    {
+      "name": "Redragon M612 Predator Gaming Mouse",
+      "model": "M612",
+      "category": "gaming-mouse",
+      "price": 2649,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "Claw-grip gaming mouse with 11 programmable buttons and up to 8,000 DPI.",
+      "description": "The Predator M612 has an ergonomic claw-grip shape, 11 programmable buttons and rapid-fire macro support. A PixArt sensor, Huano switches and onboard memory make it a capable mouse for many game types.",
+      "specifications": [
+        {
+          "key": "Sensor",
+          "value": "PixArt P3104"
+        },
+        {
+          "key": "DPI",
+          "value": "Up to 8000 (5 levels)"
+        },
+        {
+          "key": "Buttons",
+          "value": "11 programmable"
+        },
+        {
+          "key": "Switches",
+          "value": "Huano, 20 million clicks"
+        },
+        {
+          "key": "Lighting",
+          "value": "RGB, 5 modes"
+        },
+        {
+          "key": "Memory",
+          "value": "Onboard"
+        },
+        {
+          "key": "Cable",
+          "value": "1.8 m braided"
+        },
+        {
+          "key": "Weight",
+          "value": "135 g"
+        },
+        {
+          "key": "Dimensions",
+          "value": "126 x 75 x 40 mm"
+        }
+      ],
+      "metaTitle": "Redragon M612 Predator Gaming Mouse Price in Nepal",
+      "metaDescription": "Buy Redragon M612 Predator Gaming Mouse in Nepal at 361 Gadgets. Claw-grip gaming mouse with 11 programmable buttons and up to 8,000 DPI.",
+      "specSource": "redragonepal listing (no official page found)"
+    },
+    {
+      "name": "Redragon M923 Stealth Wireless Mouse",
+      "model": "M923",
+      "category": "gaming-mouse",
+      "price": 3799,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "Tri-mode wireless mouse with up to 24,000 DPI and 8 programmable buttons.",
+      "description": "The Stealth M923 connects by cable, 2.4 GHz or Bluetooth, and its sensor reaches 24,000 DPI. Eight programmable buttons and full software customisation suit both gaming and productivity.",
+      "specifications": [
+        {
+          "key": "Connection",
+          "value": "USB wired, 2.4 GHz wireless, Bluetooth"
+        },
+        {
+          "key": "DPI",
+          "value": "Up to 24,000 (5 levels)"
+        },
+        {
+          "key": "Buttons",
+          "value": "8 programmable"
+        },
+        {
+          "key": "Software",
+          "value": "Full customisation"
+        }
+      ],
+      "metaTitle": "Redragon M923 Stealth Wireless Mouse Price in Nepal",
+      "metaDescription": "Buy Redragon M923 Stealth Wireless Mouse in Nepal at 361 Gadgets. Tri-mode wireless mouse with up to 24,000 DPI and 8 programmable buttons.",
+      "specSource": "redragonepal listing (no official page found)"
+    },
+    {
+      "name": "Redragon GS550 Orpheus PC Soundbar",
+      "model": "GS550",
+      "category": "soundbars",
+      "price": 3999,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "USB-powered 2.0 PC speakers that join into a compact soundbar.",
+      "description": "The Orpheus GS550 works as two small desktop speakers or as one soundbar under your monitor. USB power, a 3.5 mm audio cable and a headset jack make it simple to set up.",
+      "specifications": [
+        {
+          "key": "Channels",
+          "value": "2.0 stereo"
+        },
+        {
+          "key": "Output",
+          "value": "3W x 2"
+        },
+        {
+          "key": "Power",
+          "value": "USB powered"
+        },
+        {
+          "key": "Connection",
+          "value": "3.5 mm audio"
+        },
+        {
+          "key": "Extras",
+          "value": "3.5 mm headset/mic jack"
+        },
+        {
+          "key": "Design",
+          "value": "Two units: side by side or joined as a soundbar"
+        },
+        {
+          "key": "Lighting",
+          "value": "Red backlight"
+        },
+        {
+          "key": "Controls",
+          "value": "Volume knob with power switch"
+        }
+      ],
+      "metaTitle": "Redragon GS550 Orpheus PC Soundbar Price in Nepal",
+      "metaDescription": "Buy Redragon GS550 Orpheus PC Soundbar in Nepal at 361 Gadgets. USB-powered 2.0 PC speakers that join into a compact soundbar.",
+      "specSource": "https://redragonshop.com/products/orpheus-gs550"
+    },
+    {
+      "name": "Redragon K561-R Mechanical Keyboard (87 Keys, LED Backlit)",
+      "model": "K561",
+      "category": "gaming-keyboards",
+      "price": 4999,
+      "originalPrice": 6000,
+      "warranty": "1 year",
+      "shortDescription": "TKL mechanical keyboard with 87 keys and clicky blue switches.",
+      "description": "The K561 is a compact 87-key mechanical keyboard with tactile blue switches, LED backlighting and full anti-ghosting. Macro software lets you set up shortcuts for games and work.",
+      "specifications": [
+        {
+          "key": "Layout",
+          "value": "TKL, 87 keys"
+        },
+        {
+          "key": "Switches",
+          "value": "Blue (clicky), 50 million keystrokes"
+        },
+        {
+          "key": "Backlight",
+          "value": "LED, 18 modes"
+        },
+        {
+          "key": "Anti-ghosting",
+          "value": "N-key rollover"
+        },
+        {
+          "key": "Software",
+          "value": "Macro settings"
+        },
+        {
+          "key": "Connection",
+          "value": "USB wired"
+        },
+        {
+          "key": "Dimensions",
+          "value": "363 x 165 x 33 mm"
+        }
+      ],
+      "metaTitle": "Redragon K561-R Mechanical Keyboard Price in Nepal",
+      "metaDescription": "Buy Redragon K561-R Mechanical Keyboard (87 Keys, LED Backlit) in Nepal at 361 Gadgets. TKL mechanical keyboard with 87 keys and clicky blue switches.",
+      "specSource": "https://sellout.woot.com/offers/redragon-k561-87-key-mechanical-keyboard"
+    },
+    {
+      "name": "Redragon Gaming Laptop Backpack (Double-Layer Liner)",
+      "model": null,
+      "category": "laptop-bags",
+      "price": 7999,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "Gaming laptop backpack with a padded double-layer liner and extra pockets.",
+      "description": "This Redragon backpack protects your laptop with a padded, double-layer compartment and keeps chargers, a mouse and other gear organised in its extra pockets. It suits work, college and travel.",
+      "specifications": [
+        {
+          "key": "Laptop compartment",
+          "value": "Padded, double-layer liner"
+        },
+        {
+          "key": "Pockets",
+          "value": "Organiser layer with extra pockets"
+        },
+        {
+          "key": "Use",
+          "value": "Work, travel and gaming gear"
+        }
+      ],
+      "metaTitle": "Redragon Gaming Laptop Backpack Price in Nepal",
+      "metaDescription": "Buy Redragon Gaming Laptop Backpack (Double-Layer Liner) in Nepal at 361 Gadgets. Gaming laptop backpack with a padded double-layer liner and extra pockets.",
+      "specSource": "redragonepal listing (no official page found)",
+      "note": "Model number unknown - check the label; laptop size not listed"
+    },
+    {
+      "name": "Redragon G710 Rift Wired PC Gaming Controller",
+      "model": "G710",
+      "category": "game-controllers",
+      "price": 3999,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "Wired PC controller with 4 programmable buttons, turbo and dual vibration.",
+      "description": "The Rift G710 is a wired controller for PC, Android and Nintendo Switch, with four programmable buttons, a turbo function and dual vibration motors. It is a reliable, plug-and-play gamepad.",
+      "specifications": [
+        {
+          "key": "Connection",
+          "value": "USB wired"
+        },
+        {
+          "key": "Buttons",
+          "value": "4 programmable"
+        },
+        {
+          "key": "Vibration",
+          "value": "Dual motors"
+        },
+        {
+          "key": "Extras",
+          "value": "Turbo"
+        },
+        {
+          "key": "Works with",
+          "value": "PC, Android, Nintendo Switch"
+        },
+        {
+          "key": "Dimensions",
+          "value": "172 x 158 x 69 mm"
+        },
+        {
+          "key": "Weight",
+          "value": "278 g"
+        }
+      ],
+      "metaTitle": "Redragon G710 Rift Wired PC Gaming Controller Price in Nepal",
+      "metaDescription": "Buy Redragon G710 Rift Wired PC Gaming Controller in Nepal at 361 Gadgets. Wired PC controller with 4 programmable buttons, turbo and dual vibration.",
+      "specSource": "https://redragonshop.com/products/rift-g710-gaming-controller"
+    },
+    {
+      "name": "Redragon GS817 Surge RGB 2.0 Gaming Speakers",
+      "model": "GS817",
+      "category": "computer-speakers",
+      "price": 9499,
+      "originalPrice": 11650,
+      "warranty": "1 year",
+      "shortDescription": "30W RGB desktop speakers with Bluetooth 5.3 and touch controls.",
+      "description": "The Surge GS817 puts out up to 30W through a 2.0 stereo setup, with Bluetooth 5.3 and AUX inputs. Touch controls, three EQ modes and RGB lighting make it a stylish upgrade for a gaming desk.",
+      "specifications": [
+        {
+          "key": "Channels",
+          "value": "2.0 stereo"
+        },
+        {
+          "key": "Output",
+          "value": "30W max"
+        },
+        {
+          "key": "Connection",
+          "value": "Bluetooth 5.3, 3.5 mm AUX"
+        },
+        {
+          "key": "Bluetooth range",
+          "value": "10 m"
+        },
+        {
+          "key": "Controls",
+          "value": "Touch control, 3 EQ modes"
+        },
+        {
+          "key": "Lighting",
+          "value": "RGB"
+        }
+      ],
+      "metaTitle": "Redragon GS817 Surge RGB 2.0 Gaming Speakers Price in Nepal",
+      "metaDescription": "Buy Redragon GS817 Surge RGB 2.0 Gaming Speakers in Nepal at 361 Gadgets. 30W RGB desktop speakers with Bluetooth 5.3 and touch controls.",
+      "specSource": "https://redragonshop.com/products/surge-gs817"
+    },
+    {
+      "name": "Redragon GS590 Kaidas Pro Gaming Speakers",
+      "model": "GS590",
+      "category": "computer-speakers",
+      "price": 14499,
+      "originalPrice": 15000,
+      "warranty": "1 year",
+      "shortDescription": "Bluetooth RGB desktop speakers with AUX and USB audio modes.",
+      "description": "The Kaidas GS590 is a compact 2.0 speaker set with Bluetooth 5.0, AUX and USB audio. An in-line control box with a headset jack and RGB lighting with three modes make it easy to use.",
+      "specifications": [
+        {
+          "key": "Channels",
+          "value": "2.0 stereo, 2.25 inch drivers"
+        },
+        {
+          "key": "Output",
+          "value": "3W x 2"
+        },
+        {
+          "key": "Connection",
+          "value": "Bluetooth 5.0, AUX, USB audio"
+        },
+        {
+          "key": "Extras",
+          "value": "3.5 mm headset jack on control box"
+        },
+        {
+          "key": "Lighting",
+          "value": "RGB, 3 modes, touch control"
+        },
+        {
+          "key": "Cable",
+          "value": "Up to 94 cm between speakers"
+        },
+        {
+          "key": "Weight",
+          "value": "545 g"
+        }
+      ],
+      "metaTitle": "Redragon GS590 Kaidas Pro Gaming Speakers Price in Nepal",
+      "metaDescription": "Buy Redragon GS590 Kaidas Pro Gaming Speakers in Nepal at 361 Gadgets. Bluetooth RGB desktop speakers with AUX and USB audio modes.",
+      "specSource": "https://redragonshop.com/products/kaidas-gs590-wireless-computer-speakers"
+    },
+    {
+      "name": "Redragon GS512 Wireless RGB Desktop Speakers",
+      "model": "GS512",
+      "category": "computer-speakers",
+      "price": 6799,
+      "originalPrice": 7500,
+      "warranty": "1 year",
+      "shortDescription": "Wireless RGB desktop soundbar with Bluetooth 5.0 and USB-C power.",
+      "description": "The Dora GS512 is a slim soundbar for under your monitor, with Bluetooth 5.0 and USB audio and USB-C power. Two 2-inch drivers and RGB lighting bring fuller sound to any desk.",
+      "specifications": [
+        {
+          "key": "Channels",
+          "value": "2.0 stereo, 2 inch drivers"
+        },
+        {
+          "key": "Output",
+          "value": "5W x 2"
+        },
+        {
+          "key": "Frequency response",
+          "value": "20 Hz - 20 kHz"
+        },
+        {
+          "key": "Connection",
+          "value": "Bluetooth 5.0, USB audio"
+        },
+        {
+          "key": "Power",
+          "value": "USB-C"
+        },
+        {
+          "key": "Lighting",
+          "value": "RGB"
+        },
+        {
+          "key": "Dimensions",
+          "value": "419 x 76 x 54 mm"
+        }
+      ],
+      "metaTitle": "Redragon GS512 Wireless RGB Desktop Speakers Price in Nepal",
+      "metaDescription": "Buy Redragon GS512 Wireless RGB Desktop Speakers in Nepal at 361 Gadgets. Wireless RGB desktop soundbar with Bluetooth 5.0 and USB-C power.",
+      "specSource": "https://redragonshop.com/products/dora-gs512-speakers"
+    },
+    {
+      "name": "Redragon GS500 Stentor 2.0 PC Gaming Speakers",
+      "model": "GS500",
+      "category": "computer-speakers",
+      "price": 3499,
+      "originalPrice": 3999,
+      "warranty": "1 year",
+      "shortDescription": "USB-powered 2.0 PC speakers with a red backlight.",
+      "description": "The Stentor GS500 is a simple, affordable pair of 2.0 desktop speakers with 2.5-inch drivers. They run on USB power, connect over 3.5 mm and have a volume knob within easy reach.",
+      "specifications": [
+        {
+          "key": "Channels",
+          "value": "2.0 stereo, 2.5 inch drivers"
+        },
+        {
+          "key": "Output",
+          "value": "3W x 2 RMS"
+        },
+        {
+          "key": "Frequency response",
+          "value": "270 Hz - 20 kHz"
+        },
+        {
+          "key": "Connection",
+          "value": "3.5 mm audio"
+        },
+        {
+          "key": "Power",
+          "value": "USB 5V"
+        },
+        {
+          "key": "Lighting",
+          "value": "Red backlight"
+        },
+        {
+          "key": "Controls",
+          "value": "Volume knob"
+        },
+        {
+          "key": "Dimensions",
+          "value": "78 x 90 x 165 mm (each)"
+        }
+      ],
+      "metaTitle": "Redragon GS500 Stentor 2.0 PC Gaming Speakers Price in Nepal",
+      "metaDescription": "Buy Redragon GS500 Stentor 2.0 PC Gaming Speakers in Nepal at 361 Gadgets. USB-powered 2.0 PC speakers with a red backlight.",
+      "specSource": "https://www.redragonshop.com/products/stentor-gs500"
+    },
+    {
+      "name": "Redragon Anime Gaming Mouse Pad",
+      "model": null,
+      "category": "mouse-pads",
+      "price": 2500,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "Anime-print gaming mouse pad with a non-slip rubber base.",
+      "description": "Add some style to your desk with this Redragon anime mouse pad. A smooth cloth surface gives consistent mouse tracking, and the rubber base keeps it from sliding.",
+      "specifications": [
+        {
+          "key": "Surface",
+          "value": "Cloth, anime print"
+        },
+        {
+          "key": "Base",
+          "value": "Non-slip rubber"
+        }
+      ],
+      "metaTitle": "Redragon Anime Gaming Mouse Pad Price in Nepal",
+      "metaDescription": "Buy Redragon Anime Gaming Mouse Pad in Nepal at 361 Gadgets. Anime-print gaming mouse pad with a non-slip rubber base.",
+      "specSource": "redragonepal listing (no official page found)",
+      "note": "Size and model not listed - check with supplier"
+    },
+    {
+      "name": "Redragon Keyboard Wrist Rest",
+      "model": null,
+      "category": "desk-accessories",
+      "price": 1449,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "Keyboard wrist rest for more comfortable typing and gaming.",
+      "description": "This Redragon wrist rest supports your wrists in front of a mechanical keyboard, so long gaming and typing sessions are more comfortable. A non-slip base keeps it in place.",
+      "specifications": [
+        {
+          "key": "Use",
+          "value": "Keyboard wrist support"
+        },
+        {
+          "key": "Base",
+          "value": "Non-slip"
+        }
+      ],
+      "metaTitle": "Redragon Keyboard Wrist Rest Price in Nepal",
+      "metaDescription": "Buy Redragon Keyboard Wrist Rest in Nepal at 361 Gadgets. Keyboard wrist rest for more comfortable typing and gaming.",
+      "specSource": "redragonepal listing (no official page found)",
+      "note": "Size and model not listed - check with supplier"
+    },
+    {
+      "name": "Redragon P041 Xeon XL Gaming Mouse Pad",
+      "model": "P041",
+      "category": "mouse-pads",
+      "price": 2799,
+      "originalPrice": 2999,
+      "warranty": "1 year",
+      "shortDescription": "Extra-large 900 x 400 mm speed mouse pad with double-stitched edges.",
+      "description": "The Xeon P041 is a 900 x 400 mm desk mat with a fast speed surface, a waterproof coating and double-stitched edges. Its rubber base keeps it firmly in place.",
+      "specifications": [
+        {
+          "key": "Size",
+          "value": "900 x 400 mm"
+        },
+        {
+          "key": "Thickness",
+          "value": "3 mm"
+        },
+        {
+          "key": "Surface",
+          "value": "Speed cloth, waterproof coating"
+        },
+        {
+          "key": "Edges",
+          "value": "Double stitched"
+        },
+        {
+          "key": "Base",
+          "value": "Non-slip rubber"
+        }
+      ],
+      "metaTitle": "Redragon P041 Xeon XL Gaming Mouse Pad Price in Nepal",
+      "metaDescription": "Buy Redragon P041 Xeon XL Gaming Mouse Pad in Nepal at 361 Gadgets. Extra-large 900 x 400 mm speed mouse pad with double-stitched edges.",
+      "specSource": "https://www.rarewaves.com/products/6950376719607-mousepad-redragon-xeon-p041"
+    },
+    {
+      "name": "Redragon H730 Thoridal USB Wired Gaming Headset",
+      "model": "H730",
+      "category": "gaming-headsets",
+      "price": 9499,
+      "originalPrice": 12600,
+      "warranty": "1 year",
+      "shortDescription": "USB gaming headset with 53 mm drivers and swappable magnetic ear cushions.",
+      "description": "The Thoridal H730 delivers big sound from 53 mm drivers with virtual surround for pinpointing enemies. Magnetic ear cushions let you swap between fabric and leather, and the noise-cancelling mic is detachable.",
+      "specifications": [
+        {
+          "key": "Driver",
+          "value": "53 mm"
+        },
+        {
+          "key": "Sound",
+          "value": "360 spatial / 7.1 virtual surround"
+        },
+        {
+          "key": "Ear cushions",
+          "value": "Magnetic, swappable fabric and leather"
+        },
+        {
+          "key": "Microphone",
+          "value": "Detachable, noise cancelling"
+        },
+        {
+          "key": "Controls",
+          "value": "In-line volume and mute"
+        },
+        {
+          "key": "Connection",
+          "value": "USB wired"
+        }
+      ],
+      "metaTitle": "Redragon H730 Thoridal USB Wired Headset Price in Nepal",
+      "metaDescription": "Buy Redragon H730 Thoridal USB Wired Gaming Headset in Nepal at 361 Gadgets. USB gaming headset with 53 mm drivers and swappable magnetic ear cushions.",
+      "specSource": "redragonepal listing (no official page found)"
+    },
+    {
+      "name": "Redragon G808-PRO Harrow Pro Wireless Gamepad (Black)",
+      "model": "G808-PRO",
+      "category": "game-controllers",
+      "price": 6299,
+      "originalPrice": 7300,
+      "warranty": "1 year",
+      "shortDescription": "Wireless 2.4 GHz gamepad with 12 programmable buttons and dual vibration.",
+      "description": "The Harrow Pro G808 is a rechargeable 2.4 GHz wireless controller for PC, PS3 and Android. Twelve programmable buttons, an 8-way D-pad and dual vibration motors make games feel more immersive.",
+      "specifications": [
+        {
+          "key": "Connection",
+          "value": "2.4 GHz wireless"
+        },
+        {
+          "key": "Battery",
+          "value": "Rechargeable"
+        },
+        {
+          "key": "Buttons",
+          "value": "12 programmable + 8-way D-pad"
+        },
+        {
+          "key": "Vibration",
+          "value": "Dual motors"
+        },
+        {
+          "key": "Works with",
+          "value": "PC, PS3, Android"
+        }
+      ],
+      "metaTitle": "Redragon G808-PRO Harrow Pro Wireless Gamepad Price in Nepal",
+      "metaDescription": "Buy Redragon G808-PRO Harrow Pro Wireless Gamepad (Black) in Nepal at 361 Gadgets. Wireless 2.4 GHz gamepad with 12 programmable buttons and dual vibration.",
+      "specSource": "redragonepal listing (no official page found)"
+    },
+    {
+      "name": "Redragon M812 Plank RGB Wired Gaming Mouse",
+      "model": "M812",
+      "category": "gaming-mouse",
+      "price": 3249,
+      "originalPrice": 4999,
+      "warranty": "1 year",
+      "shortDescription": "Wired RGB gaming mouse with up to 16,000 DPI and textured grips.",
+      "description": "The Plank M812 has textured side grips for extra control, seven programmable buttons and five DPI steps up to 16,000. RGB lighting with eight patterns adds style.",
+      "specifications": [
+        {
+          "key": "DPI",
+          "value": "1000/2000/4000/8000/16000"
+        },
+        {
+          "key": "Buttons",
+          "value": "7 programmable"
+        },
+        {
+          "key": "Lighting",
+          "value": "RGB, 8 patterns"
+        },
+        {
+          "key": "Grip",
+          "value": "Textured side grips"
+        },
+        {
+          "key": "Connection",
+          "value": "USB wired"
+        }
+      ],
+      "metaTitle": "Redragon M812 Plank RGB Wired Gaming Mouse Price in Nepal",
+      "metaDescription": "Buy Redragon M812 Plank RGB Wired Gaming Mouse in Nepal at 361 Gadgets. Wired RGB gaming mouse with up to 16,000 DPI and textured grips.",
+      "specSource": "redragonepal listing (no official page found)"
+    },
+    {
+      "name": "Redragon M816 Deicide Gaming Mouse",
+      "model": "M816",
+      "category": "gaming-mouse",
+      "price": 6799,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "Lightweight tri-mode wireless gaming mouse, about 62 g.",
+      "description": "The Deicide M816 is a light, tri-mode mouse that connects over 2.4 GHz, Bluetooth or a USB-C cable. Six programmable buttons and long battery life make it a versatile wireless option.",
+      "specifications": [
+        {
+          "key": "Connection",
+          "value": "Tri-mode: 2.4 GHz wireless, Bluetooth, USB-C wired"
+        },
+        {
+          "key": "Buttons",
+          "value": "6 programmable"
+        },
+        {
+          "key": "Weight",
+          "value": "About 62 g"
+        },
+        {
+          "key": "Battery life",
+          "value": "Up to 200 hours"
+        },
+        {
+          "key": "Lighting",
+          "value": "RGB"
+        }
+      ],
+      "metaTitle": "Redragon M816 Deicide Gaming Mouse Price in Nepal",
+      "metaDescription": "Buy Redragon M816 Deicide Gaming Mouse in Nepal at 361 Gadgets. Lightweight tri-mode wireless gaming mouse, about 62 g.",
+      "specSource": "https://pcworx.ph/products/redragon-deicide-lite-m816b-lit-tri-mode-ultra-lightweight-gaming-mouse-black",
+      "note": "M816 comes in LIT/STD/PRO versions with different sensors - check which version the supplier sends"
+    },
+    {
+      "name": "Redragon M815-PRO Neva Pro Tri-Mode Lightweight Gaming Mouse",
+      "model": "M815 PRO",
+      "category": "gaming-mouse",
+      "price": 6999,
+      "originalPrice": 7500,
+      "warranty": "1 year",
+      "shortDescription": "Lightweight tri-mode mouse with a PixArt 3395 sensor up to 26,000 DPI.",
+      "description": "The Neva Pro M815-PRO pairs a symmetrical lightweight shell with the top PixArt PAW3395 sensor. Use it on 2.4 GHz, Bluetooth 5.0 or a USB-C cable, with six programmable buttons.",
+      "specifications": [
+        {
+          "key": "Connection",
+          "value": "Tri-mode: 2.4 GHz wireless, Bluetooth 5.0, USB-C wired"
+        },
+        {
+          "key": "Sensor",
+          "value": "PixArt PAW3395"
+        },
+        {
+          "key": "DPI",
+          "value": "Up to 26,000"
+        },
+        {
+          "key": "Buttons",
+          "value": "6 programmable"
+        },
+        {
+          "key": "Shape",
+          "value": "Symmetrical, lightweight"
+        }
+      ],
+      "metaTitle": "Redragon M815-PRO Neva Pro Lightweight Mouse Price in Nepal",
+      "metaDescription": "Buy Redragon M815-PRO Neva Pro Tri-Mode Lightweight Gaming Mouse in Nepal at 361 Gadgets. Lightweight tri-mode mouse with a PixArt 3395 sensor up to 26,000 DPI.",
+      "specSource": "https://redragonshop.com/blogs/product-download/redragon-m815-pro-gaming-mice"
+    },
+    {
+      "name": "Redragon M815 Neva 8K Wired Lightweight Gaming Mouse",
+      "model": "M815",
+      "category": "gaming-mouse",
+      "price": 6299,
+      "originalPrice": 6999,
+      "warranty": "1 year",
+      "shortDescription": "44 g wired gaming mouse with an 8,000 Hz polling rate.",
+      "description": "The Neva M815 is an ultra-light 44 g wired mouse with an 8,000 Hz polling rate for very fast, smooth tracking. A sensor up to 26,000 DPI and six programmable buttons make it ideal for competitive FPS.",
+      "specifications": [
+        {
+          "key": "Connection",
+          "value": "USB wired"
+        },
+        {
+          "key": "Polling rate",
+          "value": "8000 Hz"
+        },
+        {
+          "key": "DPI",
+          "value": "Up to 26,000"
+        },
+        {
+          "key": "Buttons",
+          "value": "6 programmable"
+        },
+        {
+          "key": "Weight",
+          "value": "44 g"
+        },
+        {
+          "key": "Shape",
+          "value": "Symmetrical"
+        }
+      ],
+      "metaTitle": "Redragon M815 Neva 8K Wired Lightweight Mouse Price in Nepal",
+      "metaDescription": "Buy Redragon M815 Neva 8K Wired Lightweight Gaming Mouse in Nepal at 361 Gadgets. 44 g wired gaming mouse with an 8,000 Hz polling rate.",
+      "specSource": "https://redragonshop.com/blogs/product-download/redragon-m815-gaming-mice"
+    },
+    {
+      "name": "Redragon CW-3011 CPU Liquid Cooler",
+      "model": "CW-3011",
+      "category": "pc-cooling",
+      "price": 12999,
+      "originalPrice": 14999,
+      "warranty": "1 year",
+      "shortDescription": "240 mm RGB liquid CPU cooler for Intel and AMD.",
+      "description": "The CW-3011 is a 240 mm all-in-one liquid cooler that keeps your CPU cool and quiet, with RGB fans. It supports current Intel LGA1700 and AMD AM5/AM4 sockets as well as older ones.",
+      "specifications": [
+        {
+          "key": "Type",
+          "value": "240 mm AIO liquid CPU cooler"
+        },
+        {
+          "key": "Fans",
+          "value": "RGB"
+        },
+        {
+          "key": "Intel sockets",
+          "value": "LGA1700, 1366, 115X, 2066, 2011, 775"
+        },
+        {
+          "key": "AMD sockets",
+          "value": "AM5, AM4, AM3+, AM3, AM2+, AM2, FM2+, FM2, FM1"
+        }
+      ],
+      "metaTitle": "Redragon CW-3011 CPU Liquid Cooler Price in Nepal",
+      "metaDescription": "Buy Redragon CW-3011 CPU Liquid Cooler in Nepal at 361 Gadgets. 240 mm RGB liquid CPU cooler for Intel and AMD.",
+      "specSource": "redragonepal listing (no official page found)"
+    },
+    {
+      "name": "Redragon H130 Pelias Gaming Headset",
+      "model": "H130",
+      "category": "gaming-headsets",
+      "price": 1900,
+      "originalPrice": 2499,
+      "warranty": "1 year",
+      "shortDescription": "Lightweight wired headset with 40 mm drivers for PC and consoles.",
+      "description": "The Pelias H130 is a simple, light headset with 40 mm drivers, an omnidirectional mic and volume control on the ear cup. It works with PC, PlayStation, Xbox One and Switch.",
+      "specifications": [
+        {
+          "key": "Driver",
+          "value": "40 mm"
+        },
+        {
+          "key": "Frequency response",
+          "value": "20 Hz - 20 kHz"
+        },
+        {
+          "key": "Microphone",
+          "value": "Omnidirectional, noise cancelling"
+        },
+        {
+          "key": "Connection",
+          "value": "Dual 3.5 mm (audio + mic)"
+        },
+        {
+          "key": "Controls",
+          "value": "Volume on ear cup"
+        },
+        {
+          "key": "Works with",
+          "value": "PC, Mac, PlayStation, Xbox One, Nintendo Switch"
+        }
+      ],
+      "metaTitle": "Redragon H130 Pelias Gaming Headset Price in Nepal",
+      "metaDescription": "Buy Redragon H130 Pelias Gaming Headset in Nepal at 361 Gadgets. Lightweight wired headset with 40 mm drivers for PC and consoles.",
+      "specSource": "https://netcodex.ph/product/redragon-pelias-lightweight-wired-gaming-headset-40mm-drivers-omni-directional-mic-redragon-pelias-rd-h130/"
+    },
+    {
+      "name": "Redragon K530 Draconic Pro 60% Tri-Mode Mechanical Keyboard (Brown Switch)",
+      "model": "K530 PRO",
+      "category": "gaming-keyboards",
+      "price": 6599,
+      "originalPrice": 6999,
+      "warranty": "1 year",
+      "shortDescription": "60% tri-mode mechanical keyboard with tactile brown switches.",
+      "description": "The Draconic Pro K530 is a compact 61-key keyboard with Bluetooth, 2.4 GHz and wired modes. Hot-swappable brown switches give a tactile bump that's quieter than blue switches, ideal for typing and gaming.",
+      "specifications": [
+        {
+          "key": "Layout",
+          "value": "60%, 61 keys"
+        },
+        {
+          "key": "Switches",
+          "value": "Outemu Brown (tactile), hot-swappable"
+        },
+        {
+          "key": "Connection",
+          "value": "Bluetooth 5.0, 2.4 GHz wireless, USB-C wired"
+        },
+        {
+          "key": "Battery",
+          "value": "1600 mAh"
+        },
+        {
+          "key": "Backlight",
+          "value": "RGB"
+        },
+        {
+          "key": "Cable",
+          "value": "Detachable USB-C"
+        }
+      ],
+      "metaTitle": "Redragon K530 Pro Keyboard Brown Switch Price in Nepal",
+      "metaDescription": "Buy Redragon K530 Draconic Pro 60% Tri-Mode Mechanical Keyboard (Brown Switch) in Nepal at 361 Gadgets. 60% tri-mode mechanical keyboard with tactile brown…",
+      "specSource": "https://redragonshop.com/products/draconic-k530"
+    },
+    {
+      "name": "Redragon G807 Saturn Wired Gamepad (Black)",
+      "model": "G807",
+      "category": "game-controllers",
+      "price": 2399,
+      "originalPrice": 3000,
+      "warranty": "1 year",
+      "shortDescription": "Wired PC gamepad with dual vibration and X-Input support.",
+      "description": "The Saturn G807 is a plug-and-play wired controller for Windows PC, PS3 and Android, with X-Input and Direct-Input modes. Dual vibration and a non-slip finish make it a dependable budget gamepad.",
+      "specifications": [
+        {
+          "key": "Connection",
+          "value": "USB wired, 1.8 m"
+        },
+        {
+          "key": "Modes",
+          "value": "X-Input and Direct-Input"
+        },
+        {
+          "key": "Vibration",
+          "value": "Dual motors"
+        },
+        {
+          "key": "D-pad",
+          "value": "4-way"
+        },
+        {
+          "key": "Works with",
+          "value": "Windows PC, PS3, Android"
+        }
+      ],
+      "metaTitle": "Redragon G807 Saturn Wired Gamepad Price in Nepal",
+      "metaDescription": "Buy Redragon G807 Saturn Wired Gamepad (Black) in Nepal at 361 Gadgets. Wired PC gamepad with dual vibration and X-Input support.",
+      "specSource": "redragonepal listing (no official page found)"
+    },
+    {
+      "name": "Redragon K505 Yaksa USB Gaming Keyboard (Black)",
+      "model": "K505",
+      "category": "gaming-keyboards",
+      "price": 3199,
+      "originalPrice": 3999,
+      "warranty": "1 year",
+      "shortDescription": "Full-size RGB gaming keyboard with multimedia keys.",
+      "description": "The Yaksa K505 is a full-size 104-key keyboard with RGB backlighting, 12 multimedia keys and a splash-proof design. It's a quiet, affordable keyboard for gaming and office work.",
+      "specifications": [
+        {
+          "key": "Layout",
+          "value": "Full size, 104 keys"
+        },
+        {
+          "key": "Type",
+          "value": "Membrane"
+        },
+        {
+          "key": "Backlight",
+          "value": "RGB, 18 modes"
+        },
+        {
+          "key": "Anti-ghosting",
+          "value": "26 keys"
+        },
+        {
+          "key": "Multimedia keys",
+          "value": "12"
+        },
+        {
+          "key": "Extras",
+          "value": "Windows key lock, splash-proof"
+        },
+        {
+          "key": "Connection",
+          "value": "USB wired"
+        }
+      ],
+      "metaTitle": "Redragon K505 Yaksa USB Gaming Keyboard Price in Nepal",
+      "metaDescription": "Buy Redragon K505 Yaksa USB Gaming Keyboard (Black) in Nepal at 361 Gadgets. Full-size RGB gaming keyboard with multimedia keys.",
+      "specSource": "https://egyptlaptop.com/redragon-k505-rgb-led-backlit-gaming-keyboard",
+      "note": "No official page; key count 104 vs 110 differs between sources"
+    },
+    {
+      "name": "Redragon K512 Shiva RGB Membrane Gaming Keyboard",
+      "model": "K512",
+      "category": "gaming-keyboards",
+      "price": 3500,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "RGB membrane keyboard with 6 macro keys and a detachable wrist rest.",
+      "description": "The Shiva K512 gives you six dedicated macro keys, media controls and a detachable magnetic wrist rest in a full-size layout. Quiet membrane keys and RGB lighting make it a comfortable all-rounder.",
+      "specifications": [
+        {
+          "key": "Layout",
+          "value": "Full size, 104 keys"
+        },
+        {
+          "key": "Type",
+          "value": "Membrane"
+        },
+        {
+          "key": "Macro keys",
+          "value": "6 onboard (G1-G6)"
+        },
+        {
+          "key": "Media keys",
+          "value": "Dedicated"
+        },
+        {
+          "key": "Anti-ghosting",
+          "value": "26 keys"
+        },
+        {
+          "key": "Backlight",
+          "value": "RGB, 7 presets + 6 custom"
+        },
+        {
+          "key": "Wrist rest",
+          "value": "Detachable magnetic"
+        },
+        {
+          "key": "Connection",
+          "value": "USB wired"
+        },
+        {
+          "key": "Dimensions",
+          "value": "464 x 214 x 40 mm"
+        },
+        {
+          "key": "Weight",
+          "value": "932 g"
+        }
+      ],
+      "metaTitle": "Redragon K512 Shiva RGB Membrane Keyboard Price in Nepal",
+      "metaDescription": "Buy Redragon K512 Shiva RGB Membrane Gaming Keyboard in Nepal at 361 Gadgets. RGB membrane keyboard with 6 macro keys and a detachable wrist rest.",
+      "specSource": "https://redragonshop.com/products/shiva-k512"
+    },
+    {
+      "name": "Redragon GC-F006 RGB 120mm PC Case Fans (3 Pack)",
+      "model": "GC-F006",
+      "category": "pc-cooling",
+      "price": 3499,
+      "originalPrice": 3999,
+      "warranty": "1 year",
+      "shortDescription": "Three-pack of 120 mm RGB PC case fans.",
+      "description": "This three-pack of 120 mm RGB fans improves airflow through your PC case and adds colourful lighting to your build. Use them as intake or exhaust fans, or on a radiator.",
+      "specifications": [
+        {
+          "key": "Pack",
+          "value": "3 fans"
+        },
+        {
+          "key": "Size",
+          "value": "120 mm"
+        },
+        {
+          "key": "Lighting",
+          "value": "RGB"
+        },
+        {
+          "key": "Use",
+          "value": "PC case and radiator cooling"
+        }
+      ],
+      "metaTitle": "Redragon GC-F006 RGB 120mm PC Case Fans Price in Nepal",
+      "metaDescription": "Buy Redragon GC-F006 RGB 120mm PC Case Fans (3 Pack) in Nepal at 361 Gadgets. Three-pack of 120 mm RGB PC case fans.",
+      "specSource": "redragonepal listing (no official page found)",
+      "note": "No spec sheet found for GC-F006; only basics from the product name - verify connector type"
+    },
+    {
+      "name": "Redragon K596 Vishnu Wireless/Wired RGB Mechanical Keyboard (Red Switch)",
+      "model": "K596",
+      "category": "gaming-keyboards",
+      "price": 7999,
+      "originalPrice": 9999,
+      "warranty": "1 year",
+      "shortDescription": "Wireless TKL mechanical keyboard with 10 macro keys and a wrist rest.",
+      "description": "The Vishnu K596 is a tenkeyless keyboard with 2.4 GHz, Bluetooth and wired modes, linear red switches and per-key RGB. Ten dedicated macro keys and a detachable wrist rest make it great for MMOs.",
+      "specifications": [
+        {
+          "key": "Layout",
+          "value": "TKL, 87 keys"
+        },
+        {
+          "key": "Switches",
+          "value": "Red linear, 40 gf"
+        },
+        {
+          "key": "Connection",
+          "value": "2.4 GHz wireless, Bluetooth, USB-C wired"
+        },
+        {
+          "key": "Battery",
+          "value": "2400 mAh"
+        },
+        {
+          "key": "Backlight",
+          "value": "Per-key RGB"
+        },
+        {
+          "key": "Macro keys",
+          "value": "10 dedicated"
+        },
+        {
+          "key": "Wrist rest",
+          "value": "Included"
+        },
+        {
+          "key": "Dimensions",
+          "value": "386 x 218 x 42 mm (with wrist rest)"
+        },
+        {
+          "key": "Weight",
+          "value": "1.26 kg"
+        }
+      ],
+      "metaTitle": "Redragon K596 Vishnu Mechanical Keyboard Price in Nepal",
+      "metaDescription": "Buy Redragon K596 Vishnu Wireless/Wired RGB Mechanical Keyboard (Red Switch) in Nepal at 361 Gadgets. Wireless TKL mechanical keyboard with 10 macro keys and a…",
+      "specSource": "https://redragonshop.com/products/vishnu-k596-pro"
+    },
+    {
+      "name": "Redragon E200 Thunder Pro Gaming Earbuds",
+      "model": "E200",
+      "category": "wired-earphones",
+      "price": 2299,
+      "originalPrice": 2999,
+      "warranty": "1 year",
+      "shortDescription": "Wired gaming earbuds with 10 mm drivers and an in-line mic.",
+      "description": "The Thunder Pro E200 are durable aluminium earbuds with 10 mm drivers and a flat, tangle-resistant cable. The in-line mic and three-button remote work for mobile gaming, music and calls.",
+      "specifications": [
+        {
+          "key": "Driver",
+          "value": "10 mm dynamic"
+        },
+        {
+          "key": "Microphone",
+          "value": "Omnidirectional in-line"
+        },
+        {
+          "key": "Controls",
+          "value": "3 buttons: volume and calls"
+        },
+        {
+          "key": "Build",
+          "value": "Aluminium housings"
+        },
+        {
+          "key": "Cable",
+          "value": "Flat, tangle-resistant"
+        },
+        {
+          "key": "Connection",
+          "value": "3.5 mm jack"
+        }
+      ],
+      "metaTitle": "Redragon E200 Thunder Pro Gaming Earbuds Price in Nepal",
+      "metaDescription": "Buy Redragon E200 Thunder Pro Gaming Earbuds in Nepal at 361 Gadgets. Wired gaming earbuds with 10 mm drivers and an in-line mic.",
+      "specSource": "redragonepal listing (no official page found)"
+    },
+    {
+      "name": "Redragon M719 Invader Wired RGB Gaming Mouse",
+      "model": "M719",
+      "category": "gaming-mouse",
+      "price": 5150,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "Wired RGB gaming mouse with a PixArt 3325 sensor and fire button.",
+      "description": "The Invader M719 has a comfortable right-handed shape, a PixArt PMW3325 sensor up to 10,000 DPI and seven programmable buttons, plus a dedicated fire button. RGB lighting completes the look.",
+      "specifications": [
+        {
+          "key": "Sensor",
+          "value": "PixArt PMW3325"
+        },
+        {
+          "key": "DPI",
+          "value": "100 - 10,000 (5 presets)"
+        },
+        {
+          "key": "Polling rate",
+          "value": "125 - 1000 Hz"
+        },
+        {
+          "key": "Buttons",
+          "value": "7 programmable + fire button"
+        },
+        {
+          "key": "Lighting",
+          "value": "RGB"
+        },
+        {
+          "key": "Connection",
+          "value": "USB wired"
+        },
+        {
+          "key": "Works with",
+          "value": "Windows and macOS"
+        }
+      ],
+      "metaTitle": "Redragon M719 Invader Wired RGB Gaming Mouse Price in Nepal",
+      "metaDescription": "Buy Redragon M719 Invader Wired RGB Gaming Mouse in Nepal at 361 Gadgets. Wired RGB gaming mouse with a PixArt 3325 sensor and fire button.",
+      "specSource": "https://redragonshop.com/products/invader-m719"
+    },
+    {
+      "name": "Redragon M718 Stormrage Gaming Mouse",
+      "model": "M718",
+      "category": "gaming-mouse",
+      "price": 2249,
+      "originalPrice": 3999,
+      "warranty": "1 year",
+      "shortDescription": "Ambidextrous RGB gaming mouse with a PixArt 3325 sensor.",
+      "description": "The Stormrage M718 has a symmetrical shape that works for left- and right-handed players, a PixArt sensor up to 10,000 DPI and seven programmable buttons. A braided cable and RGB lighting finish it off.",
+      "specifications": [
+        {
+          "key": "Sensor",
+          "value": "PixArt PMW3325"
+        },
+        {
+          "key": "DPI",
+          "value": "Up to 10,000"
+        },
+        {
+          "key": "Polling rate",
+          "value": "1000 Hz"
+        },
+        {
+          "key": "Buttons",
+          "value": "7 programmable"
+        },
+        {
+          "key": "Lighting",
+          "value": "RGB, 7 modes"
+        },
+        {
+          "key": "Shape",
+          "value": "Ambidextrous"
+        },
+        {
+          "key": "Cable",
+          "value": "Braided"
+        },
+        {
+          "key": "Connection",
+          "value": "USB wired"
+        }
+      ],
+      "metaTitle": "Redragon M718 Stormrage Gaming Mouse Price in Nepal",
+      "metaDescription": "Buy Redragon M718 Stormrage Gaming Mouse in Nepal at 361 Gadgets. Ambidextrous RGB gaming mouse with a PixArt 3325 sensor.",
+      "specSource": "https://www.pichau.com.br/mouse-gamer-redragon-stormrage-rgb-10000dpi-m718-rgb"
+    },
+    {
+      "name": "Redragon M715 Dagger RGB Gaming Mouse",
+      "model": "M715",
+      "category": "gaming-mouse",
+      "price": 2499,
+      "originalPrice": 3999,
+      "warranty": "1 year",
+      "shortDescription": "Affordable RGB gaming mouse with up to 10,000 DPI via software.",
+      "description": "The Dagger M715 is a lightweight, budget-friendly gaming mouse with a PixArt sensor, five DPI steps up to 5,000 and up to 10,000 through software. RGB lighting with seven modes adds style.",
+      "specifications": [
+        {
+          "key": "Sensor",
+          "value": "PixArt PMW3325"
+        },
+        {
+          "key": "DPI",
+          "value": "500 - 5000 onboard, up to 10,000 via software"
+        },
+        {
+          "key": "Polling rate",
+          "value": "125 - 1000 Hz"
+        },
+        {
+          "key": "Acceleration",
+          "value": "20G"
+        },
+        {
+          "key": "Lighting",
+          "value": "RGB, 7 modes"
+        },
+        {
+          "key": "Connection",
+          "value": "USB wired"
+        }
+      ],
+      "metaTitle": "Redragon M715 Dagger RGB Gaming Mouse Price in Nepal",
+      "metaDescription": "Buy Redragon M715 Dagger RGB Gaming Mouse in Nepal at 361 Gadgets. Affordable RGB gaming mouse with up to 10,000 DPI via software.",
+      "specSource": "https://egyptlaptop.com/redragon-m715-dagger-high-precision-programmable-gaming-mouse"
+    },
+    {
+      "name": "Redragon K595 Ratri RGB Mechanical Gaming Keyboard",
+      "model": "K595",
+      "category": "gaming-keyboards",
+      "price": 6499,
+      "originalPrice": 8999,
+      "warranty": "1 year",
+      "shortDescription": "Full-size RGB mechanical keyboard with an aluminium frame.",
+      "description": "The Ratri K595 is a full-size 104-key mechanical keyboard with an aluminium frame for a solid feel and RGB backlighting. It's a simple, sturdy wired keyboard for gaming and work.",
+      "specifications": [
+        {
+          "key": "Layout",
+          "value": "Full size, 104 keys"
+        },
+        {
+          "key": "Switches",
+          "value": "Mechanical"
+        },
+        {
+          "key": "Backlight",
+          "value": "RGB"
+        },
+        {
+          "key": "Frame",
+          "value": "Aluminium alloy"
+        },
+        {
+          "key": "Connection",
+          "value": "USB wired"
+        }
+      ],
+      "metaTitle": "Redragon K595 Ratri RGB Mechanical Keyboard Price in Nepal",
+      "metaDescription": "Buy Redragon K595 Ratri RGB Mechanical Gaming Keyboard in Nepal at 361 Gadgets. Full-size RGB mechanical keyboard with an aluminium frame.",
+      "specSource": "https://manuals.plus/asin/B098TYXLC9",
+      "note": "Only a manual page found; switch colour unknown - verify"
+    },
+    {
+      "name": "Redragon K535 Apas RGB Mechanical Gaming Keyboard",
+      "model": "K535",
+      "category": "gaming-keyboards",
+      "price": 4999,
+      "originalPrice": 6999,
+      "warranty": "1 year",
+      "shortDescription": "Full-size RGB mechanical keyboard with clicky blue switches.",
+      "description": "The APAS K535 is a full-size 104-key mechanical keyboard with clicky blue switches, RGB lighting with 18 modes and 12 media keys. It connects with a USB-C cable and is splash-proof.",
+      "specifications": [
+        {
+          "key": "Layout",
+          "value": "Full size, 104 keys"
+        },
+        {
+          "key": "Switches",
+          "value": "Blue (clicky)"
+        },
+        {
+          "key": "Backlight",
+          "value": "RGB, 18 modes, 5 brightness levels"
+        },
+        {
+          "key": "Anti-ghosting",
+          "value": "N-key rollover"
+        },
+        {
+          "key": "Multimedia keys",
+          "value": "12"
+        },
+        {
+          "key": "Connection",
+          "value": "USB-C wired"
+        },
+        {
+          "key": "Design",
+          "value": "Splash-proof"
+        }
+      ],
+      "metaTitle": "Redragon K535 Apas RGB Mechanical Keyboard Price in Nepal",
+      "metaDescription": "Buy Redragon K535 Apas RGB Mechanical Gaming Keyboard in Nepal at 361 Gadgets. Full-size RGB mechanical keyboard with clicky blue switches.",
+      "specSource": "redragonepal listing (no official page found)"
+    },
+    {
+      "name": "Redragon K588 Pro Broadsword RGB Mechanical Gaming Keyboard",
+      "model": "K588 PRO",
+      "category": "gaming-keyboards",
+      "price": 8499,
+      "originalPrice": 9999,
+      "warranty": "1 year",
+      "shortDescription": "Full-size RGB mechanical keyboard with 9 macro keys.",
+      "description": "The Broadsword K588 PRO adds nine programmable macro keys and 12 media keys to a full mechanical layout. Every key is anti-ghosting, and RGB lighting makes it stand out.",
+      "specifications": [
+        {
+          "key": "Layout",
+          "value": "101 keys"
+        },
+        {
+          "key": "Anti-ghosting",
+          "value": "N-key rollover"
+        },
+        {
+          "key": "Macro keys",
+          "value": "9 programmable"
+        },
+        {
+          "key": "Multimedia keys",
+          "value": "12"
+        },
+        {
+          "key": "Backlight",
+          "value": "RGB"
+        },
+        {
+          "key": "Connection",
+          "value": "USB wired"
+        }
+      ],
+      "metaTitle": "Redragon K588 Pro Broadsword Keyboard Price in Nepal",
+      "metaDescription": "Buy Redragon K588 Pro Broadsword RGB Mechanical Gaming Keyboard in Nepal at 361 Gadgets. Full-size RGB mechanical keyboard with 9 macro keys.",
+      "specSource": "redragonepal listing (no official page found)"
+    },
+    {
+      "name": "Redragon GW600 720p Webcam with Dual Microphone",
+      "model": "GW600",
+      "category": "webcams",
+      "price": 5299,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "shortDescription": "720p webcam with dual microphones and 360-degree rotation.",
+      "description": "The GW600 is an easy, affordable webcam for online classes and video calls, with 720p video at 30 fps and dual built-in microphones. It rotates 360 degrees and clips onto any monitor.",
+      "specifications": [
+        {
+          "key": "Resolution",
+          "value": "720p HD"
+        },
+        {
+          "key": "Frame rate",
+          "value": "30 fps"
+        },
+        {
+          "key": "Microphone",
+          "value": "Built-in dual"
+        },
+        {
+          "key": "Rotation",
+          "value": "360 degrees"
+        },
+        {
+          "key": "Mount",
+          "value": "Universal clip, tripod ready"
+        },
+        {
+          "key": "Connection",
+          "value": "USB 2.0 plug and play"
+        },
+        {
+          "key": "Works with",
+          "value": "Windows, macOS, Linux"
+        }
+      ],
+      "metaTitle": "Redragon GW600 720p Webcam Price in Nepal",
+      "metaDescription": "Buy Redragon GW600 720p Webcam with Dual Microphone in Nepal at 361 Gadgets. 720p webcam with dual microphones and 360-degree rotation.",
+      "specSource": "https://redragonshop.com/products/gw600-720p-webcam"
+    },
+    {
+      "name": "Redragon M990-RGB Legend Chroma Gaming Mouse",
+      "model": "M990",
+      "category": "gaming-mouse",
+      "price": 4499,
+      "originalPrice": 6999,
+      "warranty": "1 year",
+      "shortDescription": "MMO gaming mouse with up to 23 programmable buttons and 16 side keys.",
+      "description": "The Legend Chroma M990 is built for MMOs, with 16 side macro keys and up to 23 programmable buttons. A high-DPI sensor, an aluminium base and RGB lighting make it a serious tool for complex games.",
+      "specifications": [
+        {
+          "key": "DPI",
+          "value": "Up to 24,000"
+        },
+        {
+          "key": "Buttons",
+          "value": "Up to 23 programmable, 16 side macro keys"
+        },
+        {
+          "key": "DPI levels",
+          "value": "5 onboard"
+        },
+        {
+          "key": "Base",
+          "value": "Aluminium"
+        },
+        {
+          "key": "Lighting",
+          "value": "RGB"
+        },
+        {
+          "key": "Connection",
+          "value": "USB wired"
+        }
+      ],
+      "metaTitle": "Redragon M990-RGB Legend Chroma Gaming Mouse Price in Nepal",
+      "metaDescription": "Buy Redragon M990-RGB Legend Chroma Gaming Mouse in Nepal at 361 Gadgets. MMO gaming mouse with up to 23 programmable buttons and 16 side keys.",
+      "specSource": "https://redragonshop.com/products/legend-chroma-m990",
+      "note": "Official page says 32,000 DPI, retailers 24,000 - used 24,000 (Redragon Nepal figure)"
+    },
+    {
+      "name": "Redragon K552-BB 4-in-1 Gaming Combo (Keyboard, Mouse, Headset, Mouse Pad)",
+      "model": "K552-BB",
+      "category": "gaming-keyboards",
+      "price": 6800,
+      "originalPrice": 7570,
+      "warranty": "1 year",
+      "shortDescription": "4-in-1 gaming starter set: keyboard, mouse, headset and mouse pad.",
+      "description": "The K552-BB set gives you everything for a gaming desk in one box: a Kumara 87-key mechanical keyboard, a gaming mouse, a headset and a mouse pad. It's a great-value way to start gaming on PC.",
+      "specifications": [
+        {
+          "key": "In the box",
+          "value": "Keyboard, mouse, headset, mouse pad"
+        },
+        {
+          "key": "Keyboard",
+          "value": "87-key TKL mechanical, red LED backlight"
+        },
+        {
+          "key": "Connection",
+          "value": "USB wired (headset 3.5 mm)"
+        }
+      ],
+      "metaTitle": "Redragon K552-BB 4-in-1 Gaming Combo Price in Nepal",
+      "metaDescription": "Buy Redragon K552-BB 4-in-1 Gaming Combo (Keyboard, Mouse, Headset, Mouse Pad) in Nepal at 361 Gadgets. 4-in-1 gaming starter set: keyboard, mouse, headset and…",
+      "specSource": "https://www.buildcores.com/products/Keyboard/ltammt0kk/Redragon-K552-BB-Mechanical-Gaming-Keyboard-and-Mouse-Combo-%26-Large-Mouse-Pad-%26-PC-Gaming-Headset-with-Mic%2C-87-Key-RED-LED-Backlit-Keyboard-for-Windows-PC-(Keyboard%2C-Mouse%2C-Headset-Mousepad-Set)",
+      "note": "Mouse and headset specs not published"
+    },
+    {
+      "name": "Redragon G812 Ceres Wireless Gamepad",
+      "model": "G812",
+      "category": "game-controllers",
+      "price": 4499,
+      "originalPrice": 5799,
+      "warranty": "1 year",
+      "shortDescription": "Bluetooth gamepad for Android, iOS, PC and PS4.",
+      "description": "The Ceres G812 connects over Bluetooth to Android, iPhone and PS4, or by cable to a PC. A rechargeable 600 mAh battery and an 8-way D-pad make it a handy controller for mobile gaming.",
+      "specifications": [
+        {
+          "key": "Connection",
+          "value": "Bluetooth 4.2, USB wired on PC"
+        },
+        {
+          "key": "Battery",
+          "value": "600 mAh rechargeable"
+        },
+        {
+          "key": "D-pad",
+          "value": "8-way"
+        },
+        {
+          "key": "Works with",
+          "value": "Android, iOS, Windows PC, PS4"
+        }
+      ],
+      "metaTitle": "Redragon G812 Ceres Wireless Gamepad Price in Nepal",
+      "metaDescription": "Buy Redragon G812 Ceres Wireless Gamepad in Nepal at 361 Gadgets. Bluetooth gamepad for Android, iOS, PC and PS4.",
+      "specSource": "https://redragonshop.com/products/ceres-g812-controller"
+    },
+    {
+      "name": "Redragon M710 Memeanlion Chroma Gaming Mouse",
+      "model": "M710",
+      "category": "gaming-mouse",
+      "price": 2499,
+      "originalPrice": 2999,
+      "warranty": "1 year",
+      "shortDescription": "Ambidextrous RGB gaming mouse with Omron switches and tuning weights.",
+      "description": "The Memeanlion M710 has an ambidextrous shape, durable Omron switches and an eight-piece weight tuning set. Eight programmable buttons, three profiles and up to 10,000 DPI via software make it very flexible.",
+      "specifications": [
+        {
+          "key": "DPI",
+          "value": "500 - 5000 onboard, up to 10,000 via software"
+        },
+        {
+          "key": "Polling rate",
+          "value": "1000 Hz"
+        },
+        {
+          "key": "Acceleration",
+          "value": "20G"
+        },
+        {
+          "key": "Switches",
+          "value": "Omron"
+        },
+        {
+          "key": "Buttons",
+          "value": "8 programmable"
+        },
+        {
+          "key": "Weight tuning",
+          "value": "8 x 2.4 g"
+        },
+        {
+          "key": "Lighting",
+          "value": "RGB, 7 colours"
+        },
+        {
+          "key": "Shape",
+          "value": "Ambidextrous"
+        },
+        {
+          "key": "Feet",
+          "value": "Teflon"
+        }
+      ],
+      "metaTitle": "Redragon M710 Memeanlion Chroma Gaming Mouse Price in Nepal",
+      "metaDescription": "Buy Redragon M710 Memeanlion Chroma Gaming Mouse in Nepal at 361 Gadgets. Ambidextrous RGB gaming mouse with Omron switches and tuning weights.",
+      "specSource": "redragonepal listing (no official page found)"
+    }
+  ]
+}

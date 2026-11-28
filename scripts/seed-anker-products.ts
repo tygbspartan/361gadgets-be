@@ -6,7 +6,7 @@
  *      role "admin"). If it already exists, it is used as is and its password
  *      is NOT changed.
  *   2. Makes sure the brands Anker, Redragon and Insta360 exist and are active.
- *      Anker is given to the vendor. Redragon and Insta360 stay unassigned.
+ *      Anker and Redragon are given to the vendor. Insta360 stays unassigned.
  *   3. Sets every OTHER brand to inactive (nothing is deleted).
  *   4. Creates the products from scripts/data/anker-products.json, owned by the
  *      vendor: price, specs (+ a Warranty row), description, SEO title and
@@ -43,7 +43,7 @@ const VENDOR = {
 // Stock given to each new product. Set the real numbers in the admin.
 const DEFAULT_STOCK = 10;
 
-// The only brands left active. Anker is owned by the vendor above.
+// The only brands left active. Anker and Redragon are owned by the vendor above.
 const ACTIVE_BRANDS = [
   {
     slug: "anker",
@@ -58,7 +58,7 @@ const ACTIVE_BRANDS = [
   {
     slug: "redragon",
     name: "Redragon",
-    ownedByVendor: false,
+    ownedByVendor: true,
     description: "Redragon makes gaming keyboards, mice, headsets and desk accessories at budget-friendly prices.",
     metaTitle: "Redragon Price in Nepal: Keyboards, Mice, Headsets",
     metaDescription:
