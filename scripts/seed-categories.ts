@@ -1,6 +1,6 @@
 /**
  * Creates the storefront's category tree from scripts/data/categories.json
- * (5 main categories, their subcategories and product groups).
+ * (6 main categories, 27 subcategories and 77 product groups).
  *
  * Only MISSING categories are created, matched by slug. Existing categories
  * are never changed, so it is safe to run on a database that already has some.

@@ -1,17 +1,17 @@
 [
   {
-    "slug": "mobile-phones-tablets",
-    "name": "Mobile Phones & Tablets",
+    "slug": "mobiles-wearables",
+    "name": "Mobiles & Wearables",
     "parent": null,
     "level": 1,
     "displayOrder": 0,
     "isActive": true,
-    "description": "Android phones, iPhones, iPads and Android tablets"
+    "description": "Smartphones, tablets, smart watches, phone accessories and action cameras"
   },
   {
     "slug": "smartphones",
     "name": "Smartphones",
-    "parent": "mobile-phones-tablets",
+    "parent": "mobiles-wearables",
     "level": 2,
     "displayOrder": 0,
     "isActive": true,
@@ -38,7 +38,7 @@
   {
     "slug": "tablets",
     "name": "Tablets",
-    "parent": "mobile-phones-tablets",
+    "parent": "mobiles-wearables",
     "level": 2,
     "displayOrder": 1,
     "isActive": true,
@@ -63,81 +63,72 @@
     "description": null
   },
   {
-    "slug": "mobile-accessories",
-    "name": "Mobile Accessories",
-    "parent": null,
-    "level": 1,
-    "displayOrder": 1,
-    "isActive": true,
-    "description": "Chargers, power banks, cases, tempered glass and phone holders"
-  },
-  {
-    "slug": "chargers-power-banks",
-    "name": "Chargers & Power Banks",
-    "parent": "mobile-accessories",
+    "slug": "wearables",
+    "name": "Smart Watches & Wearables",
+    "parent": "mobiles-wearables",
     "level": 2,
-    "displayOrder": 0,
+    "displayOrder": 2,
     "isActive": true,
     "description": null
   },
   {
-    "slug": "phone-chargers",
-    "name": "Phone Chargers",
-    "parent": "chargers-power-banks",
+    "slug": "calling-smart-watches",
+    "name": "Calling Smart Watches",
+    "parent": "wearables",
     "level": 3,
     "displayOrder": 0,
     "isActive": true,
     "description": null
   },
   {
-    "slug": "charging-cables",
-    "name": "Charging Cables",
-    "parent": "chargers-power-banks",
+    "slug": "kids-smart-watches",
+    "name": "Kids Smart Watches",
+    "parent": "wearables",
     "level": 3,
     "displayOrder": 1,
     "isActive": true,
     "description": null
   },
   {
-    "slug": "power-banks",
-    "name": "Power Banks",
-    "parent": "chargers-power-banks",
+    "slug": "apple-watch",
+    "name": "Apple Watch",
+    "parent": "wearables",
     "level": 3,
     "displayOrder": 2,
     "isActive": true,
     "description": null
   },
   {
-    "slug": "wireless-chargers",
-    "name": "Wireless Chargers",
-    "parent": "chargers-power-banks",
+    "slug": "fitness-bands",
+    "name": "Fitness Bands",
+    "parent": "wearables",
     "level": 3,
     "displayOrder": 3,
     "isActive": true,
     "description": null
   },
   {
-    "slug": "car-chargers",
-    "name": "Car Chargers",
-    "parent": "chargers-power-banks",
+    "slug": "smart-rings",
+    "name": "Smart Rings",
+    "parent": "wearables",
     "level": 3,
     "displayOrder": 4,
     "isActive": true,
     "description": null
   },
   {
-    "slug": "cases-screen-protectors",
-    "name": "Cases & Screen Protectors",
-    "parent": "mobile-accessories",
+    "slug": "phone-accessories",
+    "name": "Phone Accessories",
+    "parent": "mobiles-wearables",
     "level": 2,
-    "displayOrder": 1,
+    "displayOrder": 3,
     "isActive": true,
     "description": null
   },
   {
     "slug": "phone-cases",
     "name": "Phone Cases",
-    "parent": "cases-screen-protectors",
+    "parent": "phone-accessories",
     "level": 3,
     "displayOrder": 0,
     "isActive": true,
@@ -146,45 +137,225 @@
   {
     "slug": "tempered-glass",
     "name": "Tempered Glass",
-    "parent": "cases-screen-protectors",
+    "parent": "phone-accessories",
     "level": 3,
     "displayOrder": 1,
-    "isActive": true,
-    "description": null
-  },
-  {
-    "slug": "phone-holders-stands",
-    "name": "Phone Holders & Stands",
-    "parent": "mobile-accessories",
-    "level": 2,
-    "displayOrder": 2,
     "isActive": true,
     "description": null
   },
   {
     "slug": "car-phone-holders",
     "name": "Car Phone Holders",
-    "parent": "phone-holders-stands",
+    "parent": "phone-accessories",
     "level": 3,
-    "displayOrder": 0,
+    "displayOrder": 2,
     "isActive": true,
     "description": null
   },
   {
     "slug": "phone-stands",
     "name": "Phone Stands",
-    "parent": "phone-holders-stands",
+    "parent": "phone-accessories",
     "level": 3,
-    "displayOrder": 1,
+    "displayOrder": 3,
     "isActive": true,
     "description": null
   },
   {
     "slug": "selfie-sticks",
     "name": "Selfie Sticks",
-    "parent": "phone-holders-stands",
+    "parent": "phone-accessories",
+    "level": 3,
+    "displayOrder": 4,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "cameras",
+    "name": "Action & 360 Cameras",
+    "parent": "mobiles-wearables",
+    "level": 2,
+    "displayOrder": 4,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "action-cameras",
+    "name": "Action Cameras",
+    "parent": "cameras",
+    "level": 3,
+    "displayOrder": 0,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "360-cameras",
+    "name": "360 Cameras",
+    "parent": "cameras",
+    "level": 3,
+    "displayOrder": 1,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "camera-accessories",
+    "name": "Camera Accessories",
+    "parent": "cameras",
     "level": 3,
     "displayOrder": 2,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "charging-power",
+    "name": "Charging & Power",
+    "parent": null,
+    "level": 1,
+    "displayOrder": 1,
+    "isActive": true,
+    "description": "Chargers, power banks, cables, USB-C hubs and power strips"
+  },
+  {
+    "slug": "chargers",
+    "name": "Chargers",
+    "parent": "charging-power",
+    "level": 2,
+    "displayOrder": 0,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "phone-chargers",
+    "name": "Phone Chargers",
+    "parent": "chargers",
+    "level": 3,
+    "displayOrder": 0,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "laptop-chargers",
+    "name": "Laptop Chargers",
+    "parent": "chargers",
+    "level": 3,
+    "displayOrder": 1,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "wireless-chargers",
+    "name": "Wireless Chargers",
+    "parent": "chargers",
+    "level": 3,
+    "displayOrder": 2,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "car-chargers",
+    "name": "Car Chargers",
+    "parent": "chargers",
+    "level": 3,
+    "displayOrder": 3,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "power-banks",
+    "name": "Power Banks",
+    "parent": "charging-power",
+    "level": 2,
+    "displayOrder": 1,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "phone-power-banks",
+    "name": "Phone Power Banks",
+    "parent": "power-banks",
+    "level": 3,
+    "displayOrder": 0,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "laptop-power-banks",
+    "name": "Laptop Power Banks",
+    "parent": "power-banks",
+    "level": 3,
+    "displayOrder": 1,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "magnetic-power-banks",
+    "name": "Magnetic Power Banks",
+    "parent": "power-banks",
+    "level": 3,
+    "displayOrder": 2,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "cables",
+    "name": "Cables",
+    "parent": "charging-power",
+    "level": 2,
+    "displayOrder": 2,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "usb-c-cables",
+    "name": "USB-C Cables",
+    "parent": "cables",
+    "level": 3,
+    "displayOrder": 0,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "lightning-cables",
+    "name": "Lightning Cables",
+    "parent": "cables",
+    "level": 3,
+    "displayOrder": 1,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "hdmi-cables",
+    "name": "HDMI & Video Cables",
+    "parent": "cables",
+    "level": 3,
+    "displayOrder": 2,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "hubs-power-strips",
+    "name": "Hubs & Power Strips",
+    "parent": "charging-power",
+    "level": 2,
+    "displayOrder": 3,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "usb-c-hubs",
+    "name": "USB-C Hubs & Docks",
+    "parent": "hubs-power-strips",
+    "level": 3,
+    "displayOrder": 0,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "power-strips",
+    "name": "Power Strips",
+    "parent": "hubs-power-strips",
+    "level": 3,
+    "displayOrder": 1,
     "isActive": true,
     "description": null
   },
@@ -195,7 +366,7 @@
     "level": 1,
     "displayOrder": 2,
     "isActive": true,
-    "description": "Wireless earbuds, neckbands, headphones, Bluetooth speakers and soundbars"
+    "description": "Earbuds, headphones, speakers and audio accessories"
   },
   {
     "slug": "earbuds-earphones",
@@ -279,8 +450,8 @@
     "description": null
   },
   {
-    "slug": "soundbars",
-    "name": "Soundbars",
+    "slug": "party-speakers",
+    "name": "Party Speakers",
     "parent": "speakers",
     "level": 3,
     "displayOrder": 1,
@@ -288,90 +459,63 @@
     "description": null
   },
   {
-    "slug": "smart-watches-wearables",
-    "name": "Smart Watches & Wearables",
-    "parent": null,
-    "level": 1,
-    "displayOrder": 3,
-    "isActive": true,
-    "description": "Calling smart watches, kids watches, Apple Watch, fitness bands and smart rings"
-  },
-  {
-    "slug": "smart-watches",
-    "name": "Smart Watches",
-    "parent": "smart-watches-wearables",
-    "level": 2,
-    "displayOrder": 0,
-    "isActive": true,
-    "description": null
-  },
-  {
-    "slug": "calling-smart-watches",
-    "name": "Calling Smart Watches",
-    "parent": "smart-watches",
-    "level": 3,
-    "displayOrder": 0,
-    "isActive": true,
-    "description": null
-  },
-  {
-    "slug": "kids-smart-watches",
-    "name": "Kids Smart Watches",
-    "parent": "smart-watches",
-    "level": 3,
-    "displayOrder": 1,
-    "isActive": true,
-    "description": null
-  },
-  {
-    "slug": "apple-watch",
-    "name": "Apple Watch",
-    "parent": "smart-watches",
+    "slug": "computer-speakers",
+    "name": "Computer Speakers",
+    "parent": "speakers",
     "level": 3,
     "displayOrder": 2,
     "isActive": true,
     "description": null
   },
   {
-    "slug": "fitness-trackers",
-    "name": "Fitness Trackers",
-    "parent": "smart-watches-wearables",
-    "level": 2,
-    "displayOrder": 1,
+    "slug": "soundbars",
+    "name": "Soundbars",
+    "parent": "speakers",
+    "level": 3,
+    "displayOrder": 3,
     "isActive": true,
     "description": null
   },
   {
-    "slug": "fitness-bands",
-    "name": "Fitness Bands",
-    "parent": "fitness-trackers",
+    "slug": "audio-accessories",
+    "name": "Audio Accessories",
+    "parent": "audio",
+    "level": 2,
+    "displayOrder": 3,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "headphone-stands",
+    "name": "Headphone Stands",
+    "parent": "audio-accessories",
     "level": 3,
     "displayOrder": 0,
     "isActive": true,
     "description": null
   },
   {
-    "slug": "smart-rings",
-    "name": "Smart Rings",
-    "parent": "fitness-trackers",
+    "slug": "headphone-cases",
+    "name": "Headphone Cases",
+    "parent": "audio-accessories",
     "level": 3,
     "displayOrder": 1,
     "isActive": true,
     "description": null
   },
   {
-    "slug": "laptops-computers",
-    "name": "Laptops & Computers",
+    "slug": "computers-accessories",
+    "name": "Computers & Accessories",
     "parent": null,
     "level": 1,
-    "displayOrder": 4,
+    "displayOrder": 3,
     "isActive": true,
-    "description": "Laptops, computer accessories, storage devices and Wi-Fi routers"
+    "description": "Laptops, keyboards, mice, monitors, webcams, laptop bags and storage"
   },
   {
     "slug": "laptops",
     "name": "Laptops",
-    "parent": "laptops-computers",
+    "parent": "computers-accessories",
     "level": 2,
     "displayOrder": 0,
     "isActive": true,
@@ -405,46 +549,64 @@
     "description": null
   },
   {
-    "slug": "computer-accessories",
-    "name": "Computer Accessories",
-    "parent": "laptops-computers",
+    "slug": "keyboards-mice",
+    "name": "Keyboards & Mice",
+    "parent": "computers-accessories",
     "level": 2,
     "displayOrder": 1,
     "isActive": true,
     "description": null
   },
   {
-    "slug": "monitors",
-    "name": "Monitors",
-    "parent": "computer-accessories",
+    "slug": "keyboards",
+    "name": "Keyboards",
+    "parent": "keyboards-mice",
     "level": 3,
     "displayOrder": 0,
     "isActive": true,
     "description": null
   },
   {
-    "slug": "keyboards",
-    "name": "Keyboards",
-    "parent": "computer-accessories",
+    "slug": "mice",
+    "name": "Mice",
+    "parent": "keyboards-mice",
     "level": 3,
     "displayOrder": 1,
     "isActive": true,
     "description": null
   },
   {
-    "slug": "mouse",
-    "name": "Mouse",
-    "parent": "computer-accessories",
-    "level": 3,
+    "slug": "monitors-webcams",
+    "name": "Monitors & Webcams",
+    "parent": "computers-accessories",
+    "level": 2,
     "displayOrder": 2,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "monitors",
+    "name": "Monitors",
+    "parent": "monitors-webcams",
+    "level": 3,
+    "displayOrder": 0,
     "isActive": true,
     "description": null
   },
   {
     "slug": "webcams",
     "name": "Webcams",
-    "parent": "computer-accessories",
+    "parent": "monitors-webcams",
     "level": 3,
+    "displayOrder": 1,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "laptop-desk-accessories",
+    "name": "Laptop & Desk Accessories",
+    "parent": "computers-accessories",
+    "level": 2,
     "displayOrder": 3,
     "isActive": true,
     "description": null
@@ -452,27 +614,36 @@
   {
     "slug": "laptop-bags",
     "name": "Laptop Bags",
-    "parent": "computer-accessories",
+    "parent": "laptop-desk-accessories",
     "level": 3,
-    "displayOrder": 4,
+    "displayOrder": 0,
     "isActive": true,
     "description": null
   },
   {
-    "slug": "usb-hubs",
-    "name": "USB Hubs",
-    "parent": "computer-accessories",
+    "slug": "laptop-cooling-pads",
+    "name": "Laptop Cooling Pads",
+    "parent": "laptop-desk-accessories",
     "level": 3,
-    "displayOrder": 5,
+    "displayOrder": 1,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "desk-accessories",
+    "name": "Desk Accessories",
+    "parent": "laptop-desk-accessories",
+    "level": 3,
+    "displayOrder": 2,
     "isActive": true,
     "description": null
   },
   {
     "slug": "storage-devices",
-    "name": "Storage Devices",
-    "parent": "laptops-computers",
+    "name": "Storage",
+    "parent": "computers-accessories",
     "level": 2,
-    "displayOrder": 2,
+    "displayOrder": 4,
     "isActive": true,
     "description": null
   },
@@ -513,44 +684,17 @@
     "description": null
   },
   {
-    "slug": "networking",
-    "name": "Networking",
-    "parent": "laptops-computers",
-    "level": 2,
-    "displayOrder": 3,
-    "isActive": true,
-    "description": null
-  },
-  {
-    "slug": "wifi-routers",
-    "name": "WiFi Routers",
-    "parent": "networking",
-    "level": 3,
-    "displayOrder": 0,
-    "isActive": true,
-    "description": null
-  },
-  {
-    "slug": "wifi-extenders",
-    "name": "WiFi Extenders",
-    "parent": "networking",
-    "level": 3,
-    "displayOrder": 1,
-    "isActive": true,
-    "description": null
-  },
-  {
     "slug": "gaming",
     "name": "Gaming",
     "parent": null,
     "level": 1,
-    "displayOrder": 5,
+    "displayOrder": 4,
     "isActive": true,
-    "description": "PlayStation, Xbox, Nintendo Switch and gaming accessories"
+    "description": "Consoles, gaming keyboards and mice, headsets, controllers and PC build gear"
   },
   {
     "slug": "gaming-consoles",
-    "name": "Gaming Consoles",
+    "name": "Consoles",
     "parent": "gaming",
     "level": 2,
     "displayOrder": 0,
@@ -585,8 +729,8 @@
     "description": null
   },
   {
-    "slug": "gaming-accessories",
-    "name": "Gaming Accessories",
+    "slug": "gaming-keyboards-mice",
+    "name": "Gaming Keyboards & Mice",
     "parent": "gaming",
     "level": 2,
     "displayOrder": 1,
@@ -594,47 +738,128 @@
     "description": null
   },
   {
-    "slug": "gaming-mouse",
-    "name": "Gaming Mouse",
-    "parent": "gaming-accessories",
+    "slug": "gaming-keyboards",
+    "name": "Gaming Keyboards",
+    "parent": "gaming-keyboards-mice",
     "level": 3,
     "displayOrder": 0,
     "isActive": true,
     "description": null
   },
   {
-    "slug": "gaming-keyboards",
-    "name": "Gaming Keyboards",
-    "parent": "gaming-accessories",
+    "slug": "gaming-mice",
+    "name": "Gaming Mice",
+    "parent": "gaming-keyboards-mice",
     "level": 3,
     "displayOrder": 1,
     "isActive": true,
     "description": null
   },
   {
-    "slug": "gaming-headsets",
-    "name": "Gaming Headsets",
-    "parent": "gaming-accessories",
+    "slug": "gaming-combos",
+    "name": "Gaming Combos",
+    "parent": "gaming-keyboards-mice",
     "level": 3,
     "displayOrder": 2,
     "isActive": true,
     "description": null
   },
   {
-    "slug": "game-controllers",
-    "name": "Game Controllers",
-    "parent": "gaming-accessories",
+    "slug": "mouse-pads",
+    "name": "Mouse Pads",
+    "parent": "gaming-keyboards-mice",
     "level": 3,
     "displayOrder": 3,
     "isActive": true,
     "description": null
   },
   {
-    "slug": "mouse-pads",
-    "name": "Mouse Pads",
-    "parent": "gaming-accessories",
+    "slug": "gaming-audio",
+    "name": "Gaming Audio",
+    "parent": "gaming",
+    "level": 2,
+    "displayOrder": 2,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "gaming-headsets",
+    "name": "Gaming Headsets",
+    "parent": "gaming-audio",
     "level": 3,
+    "displayOrder": 0,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "gaming-earphones",
+    "name": "Gaming Earphones",
+    "parent": "gaming-audio",
+    "level": 3,
+    "displayOrder": 1,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "controllers",
+    "name": "Controllers",
+    "parent": "gaming",
+    "level": 2,
+    "displayOrder": 3,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "wired-controllers",
+    "name": "Wired Controllers",
+    "parent": "controllers",
+    "level": 3,
+    "displayOrder": 0,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "wireless-controllers",
+    "name": "Wireless Controllers",
+    "parent": "controllers",
+    "level": 3,
+    "displayOrder": 1,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "pc-build-streaming",
+    "name": "PC Build & Streaming",
+    "parent": "gaming",
+    "level": 2,
     "displayOrder": 4,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "cpu-coolers",
+    "name": "CPU Coolers",
+    "parent": "pc-build-streaming",
+    "level": 3,
+    "displayOrder": 0,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "case-fans",
+    "name": "Case Fans",
+    "parent": "pc-build-streaming",
+    "level": 3,
+    "displayOrder": 1,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "streaming-microphones",
+    "name": "Streaming Microphones",
+    "parent": "pc-build-streaming",
+    "level": 3,
+    "displayOrder": 2,
     "isActive": true,
     "description": null
   },
@@ -643,9 +868,9 @@
     "name": "Smart Home",
     "parent": null,
     "level": 1,
-    "displayOrder": 6,
+    "displayOrder": 5,
     "isActive": true,
-    "description": "Security cameras, baby monitors and smart scales"
+    "description": "Security cameras, baby monitors, smart devices, projectors and Wi-Fi"
   },
   {
     "slug": "home-security",
@@ -675,8 +900,8 @@
     "description": null
   },
   {
-    "slug": "smart-health",
-    "name": "Smart Health",
+    "slug": "smart-home-devices",
+    "name": "Smart Home Devices",
     "parent": "smart-home",
     "level": 2,
     "displayOrder": 1,
@@ -686,72 +911,36 @@
   {
     "slug": "smart-scales",
     "name": "Smart Scales",
-    "parent": "smart-health",
+    "parent": "smart-home-devices",
     "level": 3,
     "displayOrder": 0,
     "isActive": true,
     "description": null
   },
   {
-    "slug": "cameras",
-    "name": "Cameras",
-    "parent": null,
-    "level": 1,
-    "displayOrder": 7,
-    "isActive": true,
-    "description": "Action cameras, 360 cameras and camera accessories"
-  },
-  {
-    "slug": "action-360-cameras",
-    "name": "Action & 360 Cameras",
-    "parent": "cameras",
-    "level": 2,
-    "displayOrder": 0,
-    "isActive": true,
-    "description": null
-  },
-  {
-    "slug": "action-cameras",
-    "name": "Action Cameras",
-    "parent": "action-360-cameras",
-    "level": 3,
-    "displayOrder": 0,
-    "isActive": true,
-    "description": null
-  },
-  {
-    "slug": "360-cameras",
-    "name": "360 Cameras",
-    "parent": "action-360-cameras",
+    "slug": "smart-plugs",
+    "name": "Smart Plugs",
+    "parent": "smart-home-devices",
     "level": 3,
     "displayOrder": 1,
     "isActive": true,
     "description": null
   },
   {
-    "slug": "action-camera-accessories",
-    "name": "Action Camera Accessories",
-    "parent": "action-360-cameras",
+    "slug": "smart-lights",
+    "name": "Smart Lights",
+    "parent": "smart-home-devices",
     "level": 3,
     "displayOrder": 2,
     "isActive": true,
     "description": null
   },
   {
-    "slug": "home-entertainment",
-    "name": "Home Entertainment",
-    "parent": null,
-    "level": 1,
-    "displayOrder": 8,
-    "isActive": true,
-    "description": "Projectors for movies, sports and gaming at home"
-  },
-  {
     "slug": "projectors",
     "name": "Projectors",
-    "parent": "home-entertainment",
+    "parent": "smart-home",
     "level": 2,
-    "displayOrder": 0,
+    "displayOrder": 2,
     "isActive": true,
     "description": null
   },
@@ -765,83 +954,38 @@
     "description": null
   },
   {
-    "slug": "pc-components",
-    "name": "PC Components",
-    "parent": "laptops-computers",
-    "level": 2,
-    "displayOrder": 4,
+    "slug": "home-projectors",
+    "name": "Home Projectors",
+    "parent": "projectors",
+    "level": 3,
+    "displayOrder": 1,
     "isActive": true,
     "description": null
   },
   {
-    "slug": "pc-cooling",
-    "name": "PC Cooling",
-    "parent": "pc-components",
+    "slug": "networking",
+    "name": "Networking",
+    "parent": "smart-home",
+    "level": 2,
+    "displayOrder": 3,
+    "isActive": true,
+    "description": null
+  },
+  {
+    "slug": "wifi-routers",
+    "name": "WiFi Routers",
+    "parent": "networking",
     "level": 3,
     "displayOrder": 0,
     "isActive": true,
     "description": null
   },
   {
-    "slug": "power-strips",
-    "name": "Power Strips",
-    "parent": "chargers-power-banks",
+    "slug": "wifi-extenders",
+    "name": "WiFi Extenders",
+    "parent": "networking",
     "level": 3,
-    "displayOrder": 5,
-    "isActive": true,
-    "description": null
-  },
-  {
-    "slug": "headphone-accessories",
-    "name": "Headphone Accessories",
-    "parent": "headphones",
-    "level": 3,
-    "displayOrder": 2,
-    "isActive": true,
-    "description": null
-  },
-  {
-    "slug": "computer-speakers",
-    "name": "Computer Speakers",
-    "parent": "speakers",
-    "level": 3,
-    "displayOrder": 2,
-    "isActive": true,
-    "description": null
-  },
-  {
-    "slug": "laptop-cooling-pads",
-    "name": "Laptop Cooling Pads",
-    "parent": "computer-accessories",
-    "level": 3,
-    "displayOrder": 6,
-    "isActive": true,
-    "description": null
-  },
-  {
-    "slug": "cables-adapters",
-    "name": "Cables & Adapters",
-    "parent": "computer-accessories",
-    "level": 3,
-    "displayOrder": 7,
-    "isActive": true,
-    "description": null
-  },
-  {
-    "slug": "desk-accessories",
-    "name": "Desk Accessories",
-    "parent": "computer-accessories",
-    "level": 3,
-    "displayOrder": 8,
-    "isActive": true,
-    "description": null
-  },
-  {
-    "slug": "gaming-microphones",
-    "name": "Gaming Microphones",
-    "parent": "gaming-accessories",
-    "level": 3,
-    "displayOrder": 5,
+    "displayOrder": 1,
     "isActive": true,
     "description": null
   }
