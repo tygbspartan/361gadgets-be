@@ -84,7 +84,7 @@ export class DiscountController {
     }
   }
 
-  // Products must exist, and a vendor may only link their own.
+  // Products must exist, and a vendor may only link products they sell.
   private static async assertLinkableProducts(
     productIds: number[],
     jwtPayload: JwtPayload,
@@ -92,7 +92,7 @@ export class DiscountController {
     const uniqueIds = [...new Set(productIds)];
     const products = await prisma.product.findMany({
       where: { id: { in: uniqueIds } },
-      select: { id: true, ownerId: true },
+      select: { id: true, offers: { where: { vendorId: jwtPayload.userId }, select: { id: true } } },
     });
 
     if (products.length !== uniqueIds.length) {
@@ -101,11 +101,8 @@ export class DiscountController {
       throw new BadRequestError(`Products with IDs ${missing.join(", ")} not found`);
     }
 
-    if (
-      jwtPayload.role !== ROLES.SUPERADMIN &&
-      products.some((p) => p.ownerId !== jwtPayload.userId)
-    ) {
-      throw new BadRequestError("You can only attach discounts to your own products");
+    if (jwtPayload.role !== ROLES.SUPERADMIN && products.some((p) => p.offers.length === 0)) {
+      throw new BadRequestError("You can only attach discounts to products you sell");
     }
   }
 

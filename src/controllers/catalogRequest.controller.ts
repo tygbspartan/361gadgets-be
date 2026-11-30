@@ -14,7 +14,7 @@ import {
   paragraph,
 } from "../templates/emailLayout";
 
-const VALID_TYPES = ["brand", "category"] as const;
+const VALID_TYPES = ["brand", "category", "product"] as const;
 type RequestType = (typeof VALID_TYPES)[number];
 
 // Notification email to the platform admin for a vendor's catalog request.
@@ -29,7 +29,7 @@ function generateCatalogRequestEmail(input: {
   note?: string;
 }): string {
   const rows: [string, string][] = [
-    ["Type", input.type === "brand" ? "Brand" : "Category"],
+    ["Type", input.type === "brand" ? "Brand" : input.type === "product" ? "Product" : "Category"],
     ["Requested name", `<strong>${esc(input.name)}</strong>`],
   ];
   if (input.type === "category" && input.parentName) {
@@ -40,7 +40,7 @@ function generateCatalogRequestEmail(input: {
     `${esc(input.vendorLabel)}<br /><a href="mailto:${esc(input.vendorEmail)}" style="color:#111111;">${esc(input.vendorEmail)}</a> &middot; vendor #${input.vendorId}`,
   ]);
 
-  const adminPath = input.type === "brand" ? "brands" : "categories";
+  const adminPath = input.type === "brand" ? "brands" : input.type === "product" ? "products" : "categories";
 
   return emailLayout({
     preheader: `${input.vendorLabel} requested a new ${input.type}: ${input.name}.`,
@@ -70,7 +70,7 @@ export class CatalogRequestController {
       };
 
       if (!type || !VALID_TYPES.includes(type as RequestType)) {
-        throw new BadRequestError('type is required and must be "brand" or "category"');
+        throw new BadRequestError('type is required and must be "brand", "category" or "product"');
       }
       if (!name || !name.trim()) {
         throw new BadRequestError("name is required");

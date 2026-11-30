@@ -15,6 +15,7 @@ import adminRoutes from "./admin.routes";
 import catalogRequestRoutes from "./catalogRequest.routes";
 import addressRoutes from "./address.routes";
 import settingsRoutes from "./settings.routes";
+import offerRoutes from "./offer.routes";
 import { pingDatabase } from "../config/database.config";
 import { getRedisClient } from "../config/redis.config";
 import { StorageService } from "../services/storage.service";
@@ -92,5 +93,6 @@ router.use("/admin", adminRoutes);
 router.use("/catalog-requests", catalogRequestRoutes);
 router.use("/addresses", addressRoutes);
 router.use("/settings", settingsRoutes);
+router.use("/offers", offerRoutes);
 
 export default router;

@@ -2,6 +2,7 @@ import type { Discount } from "@prisma/client";
 import prisma from "../config/database.config";
 import { ROLES } from "../constants/roles.constants";
 import { BadRequestError } from "../utils/customError.util";
+import { OfferService } from "./offer.service";
 
 /** One cart line, as far as discount rules care. */
 export interface DiscountLine {
@@ -74,12 +75,11 @@ export async function evaluateDiscount(
     discount.ownerId != null && discount.owner?.role !== ROLES.SUPERADMIN;
   const linked = new Set(discount.products.map((p) => p.productId));
 
+  // A vendor's own code only covers what that vendor sells (line.ownerId is
+  // the line's seller); a list of products narrows it further.
   const applies = (line: DiscountLine) =>
-    linked.size > 0
-      ? linked.has(line.productId)
-      : vendorFunded
-        ? line.ownerId === discount.ownerId
-        : true;
+    (!vendorFunded || line.ownerId === discount.ownerId) &&
+    (linked.size === 0 || linked.has(line.productId));
 
   const eligibleSubtotal = round2(
     lines.filter(applies).reduce((sum, line) => sum + line.subtotal, 0),
@@ -161,23 +161,26 @@ export function allocate(amount: number, weights: number[]): number[] {
  * for the "Apply" check (checkout builds its lines from its own items).
  */
 export async function linesFromItems(
-  items: Array<{ productId: number; quantity: number }>,
+  items: Array<{ productId: number; quantity: number; offerId?: number; colorId?: number }>,
 ): Promise<DiscountLine[]> {
-  const products = await prisma.product.findMany({
-    where: { id: { in: [...new Set(items.map((i) => i.productId))] }, isActive: true },
-    select: { id: true, price: true, ownerId: true },
-  });
-  const byId = new Map(products.map((p) => [p.id, p]));
-
-  return items.map((item) => {
-    const product = byId.get(item.productId);
-    if (!product) {
+  const lines: DiscountLine[] = [];
+  for (const item of items) {
+    const product = await prisma.product.findFirst({
+      where: { id: item.productId, isActive: true },
+      select: { id: true },
+    });
+    // Priced from the offer the line buys from (or the product's top offer).
+    const offer = product
+      ? await OfferService.resolveOffer(prisma, item.productId, item.offerId, item.colorId ?? null)
+      : null;
+    if (!product || !offer) {
       throw new BadRequestError(`Product ${item.productId} is no longer available`);
     }
-    return {
+    lines.push({
       productId: product.id,
-      ownerId: product.ownerId,
-      subtotal: Number(product.price) * item.quantity,
-    };
-  });
+      ownerId: offer.vendorId,
+      subtotal: Number(offer.price) * item.quantity,
+    });
+  }
+  return lines;
 }

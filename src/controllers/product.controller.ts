@@ -22,6 +22,21 @@ import { parsePagination, parseLimit } from "../utils/pagination.util";
 import { JwtPayload } from "../types/auth.types";
 import { assertOwnership } from "../utils/ownership.util";
 import { ROLES } from "../constants/roles.constants";
+import { Prisma } from "@prisma/client";
+import { OfferService, SELLABLE_OFFER } from "../services/offer.service";
+
+// The cheapest in-stock offer a customer can buy (product cards add this one,
+// matching the "From Rs X" they show).
+const CHEAPEST_OFFER = {
+  where: { ...SELLABLE_OFFER, stockQuantity: { gt: 0 } },
+  orderBy: [{ price: "asc" as const }, { id: "asc" as const }],
+  take: 1,
+  select: { id: true },
+};
+function withCheapestOffer<T extends { offers: { id: number }[] }>(p: T) {
+  const { offers, ...rest } = p;
+  return { ...rest, cheapestOfferId: offers[0]?.id ?? null };
+}
 
 // Helper function to parse JSON fields
 const parseProductArrays = (product: any) => {
@@ -32,57 +47,57 @@ const parseProductArrays = (product: any) => {
 import type { ProductColorRequest } from "../types/product.types";
 import { faqsForDb } from "../utils/faqs.util";
 
-// Validate an optional list of color variants.
-function validateColors(colors?: ProductColorRequest[]): void {
-  if (!colors) return;
-  for (const c of colors) {
-    if (!c.name || !c.name.trim()) {
-      throw new BadRequestError("Each color variant must have a name");
-    }
-    if (
-      c.stockQuantity === undefined ||
-      c.stockQuantity === null ||
-      Number(c.stockQuantity) < 0 ||
-      !Number.isFinite(Number(c.stockQuantity))
-    ) {
-      throw new BadRequestError(
-        `Color "${c.name}" must have a valid stock quantity`,
-      );
-    }
-  }
-}
-
-// A product's aggregate stock: sum of per-color stock when colors exist,
-// otherwise the vendor-entered base stock. Keeping Product.stockQuantity in
-// sync with this lets all existing aggregate stock logic keep working.
-function resolveStock(
-  baseStock: number | undefined,
-  colors?: ProductColorRequest[],
-): number {
-  if (colors && colors.length > 0) {
-    return colors.reduce((sum, c) => sum + (Number(c.stockQuantity) || 0), 0);
-  }
-  return Number(baseStock) || 0;
-}
-
-// Create color rows for a product inside a transaction.
-async function createProductColors(
-  tx: any,
+/*
+ * Bring a product's colour variants in line with `colors`. Existing colours
+ * are matched by id, else by name (case-insensitive), and updated in place, so
+ * their ids — and with them vendors' per-colour stock, cart lines and order
+ * history — survive an edit. New names are created; colours left out are
+ * deleted (which removes vendors' stock for that colour). Colour stock itself
+ * is a summary of the offers and is not taken from the request.
+ */
+async function syncProductColors(
+  tx: Prisma.TransactionClient,
   productId: number,
-  colors?: ProductColorRequest[],
+  colors: ProductColorRequest[],
 ): Promise<void> {
-  if (!colors || colors.length === 0) return;
-  await tx.productColor.createMany({
-    data: colors.map((c, i) => ({
-      productId,
+  const existing = await tx.productColor.findMany({ where: { productId }, select: { id: true, name: true } });
+  const byId = new Map(existing.map((c) => [c.id, c]));
+  const byName = new Map(existing.map((c) => [c.name.trim().toLowerCase(), c]));
+  const kept = new Set<number>();
+
+  for (const [i, c] of colors.entries()) {
+    const fields = {
       name: c.name.trim(),
       hexCode: c.hexCode?.trim() || null,
       sku: c.sku?.trim() || null,
       imageUrl: c.imageUrl?.trim() || null,
-      stockQuantity: Number(c.stockQuantity) || 0,
       displayOrder: c.displayOrder ?? i,
-    })),
-  });
+    };
+    const match = (c.id && byId.get(c.id)) || byName.get(fields.name.toLowerCase());
+    if (match && !kept.has(match.id)) {
+      kept.add(match.id);
+      await tx.productColor.update({ where: { id: match.id }, data: fields });
+    } else {
+      const created = await tx.productColor.create({ data: { ...fields, productId, stockQuantity: 0 } });
+      kept.add(created.id);
+      // Vendors already selling this product get the new colour at 0 stock.
+      const offers = await tx.vendorOffer.findMany({ where: { productId }, select: { id: true } });
+      if (offers.length) {
+        await tx.vendorOfferColor.createMany({
+          data: offers.map((o) => ({ offerId: o.id, colorId: created.id, stockQuantity: 0 })),
+          skipDuplicates: true,
+        });
+      }
+    }
+  }
+
+  const removed = existing.filter((c) => !kept.has(c.id)).map((c) => c.id);
+  if (removed.length) {
+    await tx.productColor.deleteMany({ where: { id: { in: removed } } });
+    // Offers' totals drop by the removed colours' stock.
+    const offers = await tx.vendorOffer.findMany({ where: { productId }, select: { id: true } });
+    for (const o of offers) await OfferService.syncOfferStock(tx, o.id);
+  }
 }
 
 export class ProductController {
@@ -130,17 +145,14 @@ export class ProductController {
     }
   }
 
-  // Create product (Admin/Vendor)
+  // Create a catalogue product (superadmin). Products carry no price or stock
+  // of their own: vendors add those as offers, and the product's price/stock
+  // fields are kept as a summary of the offers (OfferService.syncProduct).
   static async create(req: Request, res: Response, next: NextFunction) {
     try {
-      const jwtPayload = (req as any).jwtPayload as JwtPayload;
       const {
         name,
         longDescription,
-        price,
-        originalPrice,
-        costPrice,
-        stockQuantity,
         lowStockThreshold,
         sku,
         brandId,
@@ -157,267 +169,105 @@ export class ProductController {
         faqs,
       }: CreateProductRequest = req.body;
       const faqsValue = faqsForDb(faqs);
-
       const hasColors = Array.isArray(colors) && colors.length > 0;
 
-      // Validation. Stock may be omitted when color variants carry it instead.
-      if (
-        !name ||
-        !price ||
-        (stockQuantity === undefined && !hasColors) ||
-        !longDescription ||
-        !sku ||
-        !brandId ||
-        !categoryId
-      ) {
-        throw new BadRequestError(
-          "Name, price, stock quantity (or colors), description, SKU, brand, and category are required",
-        );
+      if (!name || !longDescription || !sku || !brandId || !categoryId) {
+        throw new BadRequestError("Name, description, SKU, brand, and category are required");
       }
-
-      if (costPrice === undefined || costPrice === null) {
-        throw new BadRequestError("Cost price is required");
-      }
-
-      if (price <= 0) {
-        throw new BadRequestError("Price must be greater than 0");
-      }
-
-      if (stockQuantity !== undefined && stockQuantity < 0) {
-        throw new BadRequestError("Stock quantity cannot be negative");
-      }
-
-      validateColors(colors);
-
-      // Only the superadmin may feature products (store-front curation).
-      const isSuperAdmin = jwtPayload.role === ROLES.SUPERADMIN;
-      const featuredFlag = isSuperAdmin ? isFeatured ?? false : false;
-      const homepageFlag = isSuperAdmin ? homepageFeature ?? false : false;
-
-      // Product-level stock is the aggregate of color stock when colors exist.
-      const resolvedStock = resolveStock(stockQuantity, colors);
-
-      // Vendors may only build products under brands assigned to them.
-      await ProductController.assertBrandAssignable(brandId, jwtPayload);
-
-      // Check if SKU already exists (if provided)
-      if (sku) {
-        const existingSku = await prisma.product.findUnique({
-          where: { sku },
-        });
-
-        if (existingSku) {
-          throw new ConflictError(`Product with SKU "${sku}" already exists`);
+      if (hasColors) {
+        for (const c of colors!) {
+          if (!c.name || !c.name.trim()) throw new BadRequestError("Each color variant must have a name");
         }
       }
 
-      // Generate slug from name
-      const slug = name
+      if (sku) {
+        const existingSku = await prisma.product.findUnique({ where: { sku } });
+        if (existingSku) throw new ConflictError(`Product with SKU "${sku}" already exists`);
+      }
+
+      const baseSlug = name
         .toLowerCase()
         .replace(/[^a-z0-9]+/g, "-")
         .replace(/(^-|-$)/g, "");
+      const slugTaken = await prisma.product.findUnique({ where: { slug: baseSlug } });
+      const slug = slugTaken ? `${baseSlug}-${Date.now()}` : baseSlug;
 
-      // Check if slug already exists
-      const existingSlug = await prisma.product.findUnique({
-        where: { slug },
+      const product = await prisma.$transaction(async (tx) => {
+        const newProduct = await tx.product.create({
+          data: {
+            name,
+            slug,
+            longDescription,
+            price: 0,
+            stockQuantity: 0,
+            lowStockThreshold: lowStockThreshold || 10,
+            sku,
+            brand: { connect: { id: brandId } },
+            category: { connect: { id: categoryId } },
+            countryOfOrigin,
+            metaTitle,
+            metaDescription,
+            faqs: faqsValue,
+            isActive: isActive ?? true,
+            isFeatured: isFeatured ?? false,
+            homepageFeature: homepageFeature ?? false,
+            colors: hasColors
+              ? {
+                  create: colors!.map((c, i) => ({
+                    name: c.name.trim(),
+                    hexCode: c.hexCode?.trim() || null,
+                    sku: c.sku?.trim() || null,
+                    imageUrl: c.imageUrl?.trim() || null,
+                    stockQuantity: 0,
+                    displayOrder: c.displayOrder ?? i,
+                  })),
+                }
+              : undefined,
+          } as any,
+        });
+
+        if (images && images.length > 0) {
+          await Promise.all(
+            images.map((image) =>
+              tx.productImage.create({
+                data: {
+                  productId: newProduct.id,
+                  imageUrl: image.imageUrl,
+                  altText: image.altText || newProduct.name,
+                  isPrimary: image.isPrimary,
+                  displayOrder: image.displayOrder,
+                },
+              }),
+            ),
+          );
+        }
+
+        if (specifications && specifications.length > 0) {
+          await Promise.all(
+            specifications.map((spec) =>
+              tx.productSpecification.create({
+                data: { productId: newProduct.id, key: spec.key, value: spec.value },
+              }),
+            ),
+          );
+        }
+
+        return newProduct;
       });
 
-      if (existingSlug) {
-        // Append random number to make it unique
-        const uniqueSlug = `${slug}-${Date.now()}`;
+      const productWithRelations = await prisma.product.findUnique({
+        where: { id: product.id },
+        include: {
+          brand: true,
+          category: true,
+          images: { orderBy: { displayOrder: "asc" } },
+          specifications: true,
+          colors: { orderBy: { displayOrder: "asc" } },
+        },
+      });
 
-        // Create product with images and specifications in a transaction
-        const product = await prisma.$transaction(async (tx) => {
-          // 1. Create product
-          const newProduct = await tx.product.create({
-            data: {
-              name,
-              slug: uniqueSlug,
-              longDescription,
-              price,
-              originalPrice,
-              costPrice,
-              stockQuantity: resolvedStock,
-              lowStockThreshold: lowStockThreshold || 10,
-              sku,
-              owner: { connect: { id: jwtPayload.userId } },
-              brand: brandId ? { connect: { id: brandId } } : undefined,
-              category: categoryId ? { connect: { id: categoryId } } : undefined,
-              countryOfOrigin,
-              metaTitle,
-              metaDescription,
-              faqs: faqsValue,
-              isActive: isActive ?? true,
-              isFeatured: featuredFlag,
-              homepageFeature: homepageFlag,
-              colors: hasColors
-                ? {
-                    create: colors!.map((c, i) => ({
-                      name: c.name.trim(),
-                      hexCode: c.hexCode?.trim() || null,
-                      sku: c.sku?.trim() || null,
-                      imageUrl: c.imageUrl?.trim() || null,
-                      stockQuantity: Number(c.stockQuantity) || 0,
-                      displayOrder: c.displayOrder ?? i,
-                    })),
-                  }
-                : undefined,
-            } as any,
-          });
-
-          // 2. Create product images
-          if (images && images.length > 0) {
-            await Promise.all(
-              images.map((image) =>
-                tx.productImage.create({
-                  data: {
-                    productId: newProduct.id,
-                    imageUrl: image.imageUrl,
-                    altText: image.altText || newProduct.name,
-                    isPrimary: image.isPrimary,
-                    displayOrder: image.displayOrder,
-                  },
-                }),
-              ),
-            );
-          }
-
-          // 3. Create specifications
-          if (specifications && specifications.length > 0) {
-            await Promise.all(
-              specifications.map((spec) =>
-                tx.productSpecification.create({
-                  data: {
-                    productId: newProduct.id,
-                    key: spec.key,
-                    value: spec.value,
-                  },
-                }),
-              ),
-            );
-          }
-
-          return newProduct;
-        });
-
-        // Fetch created product with relations
-        const productWithRelations = await prisma.product.findUnique({
-          where: { id: product.id },
-          include: {
-            brand: true,
-            category: true,
-            images: {
-              orderBy: { displayOrder: "asc" },
-            },
-            specifications: true,
-            colors: { orderBy: { displayOrder: "asc" } },
-          },
-        });
-
-        await CacheService.invalidatePattern("products:*");
-        return ResponseUtil.success(
-          res,
-          productWithRelations,
-          "Product created successfully",
-          201,
-        );
-      } else {
-        // Create product with images and specifications in a transaction
-        const product = await prisma.$transaction(async (tx) => {
-          // 1. Create product
-          const newProduct = await tx.product.create({
-            data: {
-              name,
-              slug,
-              longDescription,
-              price,
-              originalPrice,
-              costPrice,
-              stockQuantity: resolvedStock,
-              lowStockThreshold: lowStockThreshold || 10,
-              sku,
-              owner: { connect: { id: jwtPayload.userId } },
-              brand: brandId ? { connect: { id: brandId } } : undefined,
-              category: categoryId ? { connect: { id: categoryId } } : undefined,
-              countryOfOrigin,
-              isActive: isActive ?? true,
-              isFeatured: featuredFlag,
-              homepageFeature: homepageFlag,
-              metaDescription,
-              faqs: faqsValue,
-              metaTitle,
-              colors: hasColors
-                ? {
-                    create: colors!.map((c, i) => ({
-                      name: c.name.trim(),
-                      hexCode: c.hexCode?.trim() || null,
-                      sku: c.sku?.trim() || null,
-                      imageUrl: c.imageUrl?.trim() || null,
-                      stockQuantity: Number(c.stockQuantity) || 0,
-                      displayOrder: c.displayOrder ?? i,
-                    })),
-                  }
-                : undefined,
-            } as any,
-          });
-
-          // 2. Create product images
-          if (images && images.length > 0) {
-            await Promise.all(
-              images.map((image) =>
-                tx.productImage.create({
-                  data: {
-                    productId: newProduct.id,
-                    imageUrl: image.imageUrl,
-                    altText: image.altText || newProduct.name,
-                    isPrimary: image.isPrimary,
-                    displayOrder: image.displayOrder,
-                  },
-                }),
-              ),
-            );
-          }
-
-          // 3. Create specifications
-          if (specifications && specifications.length > 0) {
-            await Promise.all(
-              specifications.map((spec) =>
-                tx.productSpecification.create({
-                  data: {
-                    productId: newProduct.id,
-                    key: spec.key,
-                    value: spec.value,
-                  },
-                }),
-              ),
-            );
-          }
-
-          return newProduct;
-        });
-
-        // Fetch created product with relations
-        const productWithRelations = await prisma.product.findUnique({
-          where: { id: product.id },
-          include: {
-            brand: true,
-            category: true,
-            images: {
-              orderBy: { displayOrder: "asc" },
-            },
-            specifications: true,
-            colors: { orderBy: { displayOrder: "asc" } },
-          },
-        });
-
-        await CacheService.invalidatePattern("products:*");
-        return ResponseUtil.success(
-          res,
-          parseProductArrays(productWithRelations),
-          "Product created successfully",
-          201,
-        );
-      }
+      await CacheService.invalidatePattern("products:*");
+      return ResponseUtil.success(res, parseProductArrays(productWithRelations), "Product created successfully", 201);
     } catch (error) {
       next(error);
     }
@@ -428,8 +278,6 @@ export class ProductController {
   // Images are URL-based here (file uploads aren't supported in bulk).
   static async bulkCreate(req: Request, res: Response, next: NextFunction) {
     try {
-      const jwtPayload = (req as any).jwtPayload as JwtPayload;
-      const isSuperAdmin = jwtPayload.role === ROLES.SUPERADMIN;
       const items: CreateProductRequest[] = req.body.products ?? req.body.items;
 
       if (!Array.isArray(items) || items.length === 0) {
@@ -493,13 +341,6 @@ export class ProductController {
           if (!c?.name || !String(c.name).trim()) {
             return "each color needs a name";
           }
-          if (
-            c.stockQuantity == null ||
-            Number(c.stockQuantity) < 0 ||
-            !Number.isFinite(Number(c.stockQuantity))
-          ) {
-            return `color "${c.name}" needs a valid stock quantity`;
-          }
         }
         return null;
       };
@@ -513,8 +354,6 @@ export class ProductController {
 
         if (
           !p?.name ||
-          !p?.price ||
-          (p.stockQuantity === undefined && !hasColors) ||
           !p?.longDescription ||
           !p?.sku ||
           !p?.brandId ||
@@ -522,33 +361,13 @@ export class ProductController {
         ) {
           errors.push({
             index: i,
-            error:
-              "name, price, stock (or colors), longDescription, sku, brandId, categoryId are required",
+            error: "name, longDescription, sku, brandId, categoryId are required",
           });
-          return;
-        }
-        if (p.costPrice === undefined || p.costPrice === null) {
-          errors.push({ index: i, error: "costPrice is required" });
-          return;
-        }
-        if (p.price <= 0) {
-          errors.push({ index: i, error: "price must be greater than 0" });
           return;
         }
         if (!validBrandIds.has(p.brandId)) {
           errors.push({ index: i, error: `brand ${p.brandId} not found` });
           return;
-        }
-        // Vendors may only use brands assigned to them (no auto-claim).
-        if (!isSuperAdmin) {
-          const brand = brandById.get(p.brandId)!;
-          if (brand.ownerId !== jwtPayload.userId) {
-            errors.push({
-              index: i,
-              error: `brand "${brand.name}" is not assigned to you`,
-            });
-            return;
-          }
         }
         if (!validCategoryIds.has(p.categoryId)) {
           errors.push({ index: i, error: `category ${p.categoryId} not found` });
@@ -580,29 +399,23 @@ export class ProductController {
         );
         takenSlugs.add(slug);
 
-        const resolvedStock = resolveStock(p.stockQuantity, p.colors);
-        const featuredFlag = isSuperAdmin ? p.isFeatured ?? false : false;
-        const homepageFlag = isSuperAdmin ? p.homepageFeature ?? false : false;
-
+        // Catalogue products start with no price or stock: vendors add offers.
         prepared.push({
           name: p.name,
           slug,
           longDescription: p.longDescription,
-          price: p.price,
-          originalPrice: p.originalPrice,
-          costPrice: p.costPrice,
-          stockQuantity: resolvedStock,
+          price: 0,
+          stockQuantity: 0,
           lowStockThreshold: p.lowStockThreshold || 10,
           sku: p.sku,
-          owner: { connect: { id: jwtPayload.userId } },
           brand: { connect: { id: p.brandId } },
           category: { connect: { id: p.categoryId } },
           countryOfOrigin: p.countryOfOrigin,
           metaTitle: p.metaTitle,
           metaDescription: p.metaDescription,
           isActive: p.isActive ?? true,
-          isFeatured: featuredFlag,
-          homepageFeature: homepageFlag,
+          isFeatured: p.isFeatured ?? false,
+          homepageFeature: p.homepageFeature ?? false,
           colors: hasColors
             ? {
                 create: p.colors!.map((c, idx) => ({
@@ -610,7 +423,7 @@ export class ProductController {
                   hexCode: c.hexCode?.trim() || null,
                   sku: c.sku?.trim() || null,
                   imageUrl: c.imageUrl?.trim() || null,
-                  stockQuantity: Number(c.stockQuantity) || 0,
+                  stockQuantity: 0,
                   displayOrder: c.displayOrder ?? idx,
                 })),
               }
@@ -708,20 +521,11 @@ export class ProductController {
         throw new NotFoundError("Product not found");
       }
 
-      // Vendors may only update their own products (superadmin bypasses)
-      assertOwnership(
-        existingProduct.ownerId,
-        (req as any).jwtPayload as JwtPayload,
-      );
-
-      // Extract fields from updateData
+      // Extract fields from updateData. Price and stock are not editable here:
+      // they are a summary of the vendor offers (OfferService.syncProduct).
       const {
         name,
         longDescription,
-        price,
-        originalPrice,
-        costPrice,
-        stockQuantity,
         lowStockThreshold,
         sku,
         brandId,
@@ -739,23 +543,14 @@ export class ProductController {
       } = updateData;
       const faqsValue = faqsForDb(faqs); // undefined = unchanged
 
-      validateColors(colors);
-
-      // colors provided (even empty array) => replace variants; sync product stock.
+      // colors provided (even an empty array) => bring the variants in line
+      // with the list. Existing colours are matched by id, else by name, and
+      // updated in place, so vendors' per-colour stock and cart lines survive.
       const colorsProvided = colors !== undefined;
-      const hasColors = Array.isArray(colors) && colors.length > 0;
-      const resolvedStock = hasColors
-        ? resolveStock(stockQuantity, colors)
-        : stockQuantity;
-
-      // Only the superadmin may change featured flags (store-front curation).
-      const jwtPayload = (req as any).jwtPayload as JwtPayload;
-      const isSuperAdmin = jwtPayload.role === ROLES.SUPERADMIN;
-
-      // If the brand is changing, a vendor may only move it to a brand assigned
-      // to them (superadmin may use any).
-      if (brandId !== undefined && brandId !== existingProduct.brandId) {
-        await ProductController.assertBrandAssignable(brandId, jwtPayload);
+      if (colorsProvided) {
+        for (const c of colors ?? []) {
+          if (!c.name || !c.name.trim()) throw new BadRequestError("Each color variant must have a name");
+        }
       }
 
       // Check if SKU is being changed and if it's already in use
@@ -799,10 +594,6 @@ export class ProductController {
             name,
             slug,
             longDescription,
-            price,
-            originalPrice,
-            costPrice,
-            stockQuantity: resolvedStock,
             lowStockThreshold,
             sku,
             brand: brandId !== undefined
@@ -813,9 +604,8 @@ export class ProductController {
               : undefined,
             countryOfOrigin,
             isActive,
-            // Vendors cannot toggle featured flags — leave unchanged for them.
-            isFeatured: isSuperAdmin ? isFeatured : undefined,
-            homepageFeature: isSuperAdmin ? homepageFeature : undefined,
+            isFeatured,
+            homepageFeature,
             metaTitle,
             metaDescription,
             faqs: faqsValue,
@@ -858,10 +648,11 @@ export class ProductController {
           }
         }
 
-        // 4. Replace color variants if provided (empty array clears them)
+        // 4. Bring colour variants in line with the list (empty array clears
+        //    them). Kept colours keep their id, and with it vendor stock.
         if (colorsProvided) {
-          await tx.productColor.deleteMany({ where: { productId } });
-          await createProductColors(tx, productId, colors);
+          await syncProductColors(tx, productId, colors ?? []);
+          await OfferService.syncProduct(tx, productId);
         }
 
         return updatedProduct;
@@ -989,6 +780,8 @@ export class ProductController {
       // (deactivated products — e.g. from a deactivated vendor — stay hidden).
       const where: any = {
         isActive: true,
+        // Marketplace: only products at least one active vendor sells.
+        offers: { some: SELLABLE_OFFER },
       };
 
       if (search) {
@@ -1074,6 +867,8 @@ export class ProductController {
               take: 2,
             },
             colors: { orderBy: { displayOrder: "asc" } },
+            _count: { select: { offers: { where: SELLABLE_OFFER } } },
+            offers: CHEAPEST_OFFER,
           },
           skip,
           take: limitNum,
@@ -1084,7 +879,7 @@ export class ProductController {
 
       // Transform products
       const transformedProducts = products.map(
-        (product) => ProductController.transformProductResponse(product, false), // false = don't include costPrice
+        (product) => ProductController.transformProductResponse(withCheapestOffer(product), false), // false = don't include costPrice
       );
 
       // Parse JSON arrays for each product
@@ -1106,9 +901,9 @@ export class ProductController {
     }
   }
 
-  // Get products for the admin panel, scoped to the caller (Admin/Vendor).
-  // A vendor sees only products they own; the superadmin sees all (optionally
-  // filtered by ?ownerId=). Includes costPrice and is never cached.
+  // The catalogue for the admin panel. The superadmin manages it; vendors
+  // browse it to add their offers (each row says whether they already sell
+  // it). ?vendorId= (superadmin) narrows to products that vendor sells. Never cached.
   static async getAdminProducts(
     req: Request,
     res: Response,
@@ -1121,7 +916,7 @@ export class ProductController {
         limit = 20,
         search,
         isActive,
-        ownerId,
+        vendorId,
         sortBy = "createdAt",
         sortOrder = "desc",
       } = req.query;
@@ -1130,12 +925,12 @@ export class ProductController {
 
       const where: any = {};
 
-      // Ownership scoping: vendors are locked to their own products.
-      if (jwtPayload.role === ROLES.SUPERADMIN) {
-        if (ownerId) where.ownerId = parseId(ownerId, "ownerId");
-      } else {
-        where.ownerId = jwtPayload.userId;
+      const isSuperAdmin = jwtPayload.role === ROLES.SUPERADMIN;
+      if (isSuperAdmin && vendorId) {
+        where.offers = { some: { vendorId: parseId(vendorId, "vendorId") } };
       }
+      // Vendors only see the live catalogue.
+      if (!isSuperAdmin) where.isActive = true;
 
       if (search) {
         where.OR = [
@@ -1167,6 +962,13 @@ export class ProductController {
             category: true,
             images: { where: { isPrimary: true }, take: 1 },
             colors: { orderBy: { displayOrder: "asc" } },
+            _count: { select: { offers: { where: SELLABLE_OFFER } } },
+            // The caller's own offer, if any (vendors: "Edit my offer" vs "Sell this").
+            offers: {
+              where: { vendorId: jwtPayload.userId },
+              select: { id: true, price: true, stockQuantity: true, isActive: true },
+              take: 1,
+            },
           },
           skip,
           take: limitNum,
@@ -1175,11 +977,10 @@ export class ProductController {
         prisma.product.count({ where }),
       ]);
 
-      const data = products.map((product) =>
-        parseProductArrays(
-          ProductController.transformProductResponse(product, true),
-        ),
-      );
+      const data = products.map(({ offers, ...product }) => ({
+        ...parseProductArrays(ProductController.transformProductResponse(product, true)),
+        myOffer: offers[0] ?? null,
+      }));
 
       return ResponseUtil.success(
         res,
@@ -1213,6 +1014,7 @@ export class ProductController {
       const products = await prisma.product.findMany({
         where: {
           isActive: true,
+          offers: { some: SELLABLE_OFFER },
           AND: [
             { originalPrice: { not: null } },
             {
@@ -1231,6 +1033,8 @@ export class ProductController {
               displayOrder: "asc",
             },
           },
+          _count: { select: { offers: { where: SELLABLE_OFFER } } },
+          offers: CHEAPEST_OFFER,
         },
         take: limit,
         orderBy: {
@@ -1240,7 +1044,7 @@ export class ProductController {
 
       // Transform products
       const transformedProducts = products.map(
-        (product) => ProductController.transformProductResponse(product, false), // false = don't include costPrice
+        (product) => ProductController.transformProductResponse(withCheapestOffer(product), false), // false = don't include costPrice
       );
 
       CacheService.setBackground(cacheKey, transformedProducts, TTL.PRODUCT_LIST);
@@ -1294,6 +1098,8 @@ export class ProductController {
           specifications: true,
           colors: { orderBy: { displayOrder: "asc" } },
           images: { where: { isPrimary: true }, take: 1 },
+          _count: { select: { offers: { where: SELLABLE_OFFER } } },
+          offers: CHEAPEST_OFFER,
         },
       });
 
@@ -1319,7 +1125,7 @@ export class ProductController {
       const transformed = ordered.map((p) => {
         const r = ratingById.get(p.id);
         return {
-          ...ProductController.transformProductResponse(p, false),
+          ...ProductController.transformProductResponse(withCheapestOffer(p), false),
           averageRating: r?._avg.rating ? Math.round(r._avg.rating * 10) / 10 : 0,
           reviewCount: r?._count._all ?? 0,
         };
@@ -1363,8 +1169,11 @@ export class ProductController {
       const { slug } = req.params;
 
       const cacheKey = `products:slug:${slug}`;
-      const cached = await CacheService.get(cacheKey);
-      if (cached) return ResponseUtil.success(res, cached, "Product retrieved successfully");
+      const cached = await CacheService.get<any>(cacheKey);
+      if (cached) {
+        const offers = await OfferService.rankedOffers(prisma, cached.id);
+        return ResponseUtil.success(res, { ...cached, offers }, "Product retrieved successfully");
+      }
 
       // Run all 4 queries in parallel — cuts 6 sequential RTTs down to 1 parallel group
       const [product, allCategories, images, specifications, colors] = await Promise.all([
@@ -1400,7 +1209,8 @@ export class ProductController {
       const response = ProductController.transformProductResponse(fullProduct, false);
 
       CacheService.setBackground(cacheKey, response, TTL.PRODUCT_SLUG);
-      return ResponseUtil.success(res, response, "Product retrieved successfully");
+      const offers = await OfferService.rankedOffers(prisma, product.id);
+      return ResponseUtil.success(res, { ...response, offers }, "Product retrieved successfully");
     } catch (error) {
       next(error);
     }
@@ -1434,9 +1244,6 @@ export class ProductController {
       if (!product) {
         throw new NotFoundError("Product not found");
       }
-
-      // Vendors may only view their own product's admin detail (superadmin bypasses)
-      assertOwnership(product.ownerId, (req as any).jwtPayload as JwtPayload);
 
       const catMap = new Map(allCategories.map((c) => [c.id, c]));
       const category = ProductController.buildCategoryWithParents(product.categoryId, catMap);
@@ -1659,6 +1466,11 @@ export class ProductController {
       stockStatus,
       discountPercentage,
     };
+    // Number of vendors selling it (when the query counted them).
+    if (product._count?.offers !== undefined) {
+      response.offerCount = product._count.offers;
+      delete response._count;
+    }
 
     // Hide costPrice from public
     if (!includeCostPrice) {

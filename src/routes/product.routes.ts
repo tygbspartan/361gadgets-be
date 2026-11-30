@@ -1,6 +1,6 @@
 import { Router } from "express";
 import { ProductController } from "../controllers/product.controller";
-import { authenticate, isAdmin } from "../middleware/auth.middleware";
+import { authenticate, isAdmin, isSuperadmin } from "../middleware/auth.middleware";
 import { upload, validateImageBuffer } from "../middleware/upload.middleware";
 
 const router = Router();
@@ -15,38 +15,39 @@ router.get("/:id/specifications", ProductController.getSpecifications);
 
 // ==================== ADMIN ROUTES ====================
 
-// Vendor-scoped product list for the admin panel (own products; superadmin sees all)
+// Catalogue list for the admin panel: the superadmin manages it; vendors browse it to add offers
 router.get("/admin/list", authenticate, isAdmin, ProductController.getAdminProducts);
 
-// Product CRUD
-router.post("/bulk", authenticate, isAdmin, ProductController.bulkCreate);
-router.post("/", authenticate, isAdmin, ProductController.create);
+// Product CRUD: the catalogue is managed by the superadmin only. Vendors can
+// read a product (to add their offer) but sell it through /offers.
+router.post("/bulk", authenticate, isSuperadmin, ProductController.bulkCreate);
+router.post("/", authenticate, isSuperadmin, ProductController.create);
 router.get("/:id", authenticate, isAdmin, ProductController.getById);
-router.put("/:id", authenticate, isAdmin, ProductController.update);
-router.delete("/:id", authenticate, isAdmin, ProductController.delete);
+router.put("/:id", authenticate, isSuperadmin, ProductController.update);
+router.delete("/:id", authenticate, isSuperadmin, ProductController.delete);
 
 // Product Images - Specific routes first!
 // Upload a file directly (multipart/form-data, field name: "image")
 router.post(
   "/:id/images/upload",
   authenticate,
-  isAdmin,
+  isSuperadmin,
   upload.single("image"),
   validateImageBuffer,
   ProductController.uploadImage,
 );
 // Add images by URL (existing behaviour)
-router.post("/:id/images", authenticate, isAdmin, ProductController.addImages);
+router.post("/:id/images", authenticate, isSuperadmin, ProductController.addImages);
 router.put(
   "/:id/images/reorder",
   authenticate,
-  isAdmin,
+  isSuperadmin,
   ProductController.reorderImages,
 );
 router.patch(
   "/:id/images/:imageId/primary",
   authenticate,
-  isAdmin,
+  isSuperadmin,
   ProductController.setPrimaryImage,
 );
 
@@ -54,13 +55,13 @@ router.patch(
 router.put(
   "/:id/images/:imageId",
   authenticate,
-  isAdmin,
+  isSuperadmin,
   ProductController.updateImage,
 );
 router.delete(
   "/:id/images/:imageId",
   authenticate,
-  isAdmin,
+  isSuperadmin,
   ProductController.deleteImage,
 );
 
@@ -68,25 +69,25 @@ router.delete(
 router.post(
   "/:id/specifications",
   authenticate,
-  isAdmin,
+  isSuperadmin,
   ProductController.addSpecifications,
 );
 router.put(
   "/:id/specifications/bulk",
   authenticate,
-  isAdmin,
+  isSuperadmin,
   ProductController.bulkUpdateSpecifications,
 );
 router.put(
   "/:id/specifications/:specId",
   authenticate,
-  isAdmin,
+  isSuperadmin,
   ProductController.updateSpecification,
 );
 router.delete(
   "/:id/specifications/:specId",
   authenticate,
-  isAdmin,
+  isSuperadmin,
   ProductController.deleteSpecification,
 );
 

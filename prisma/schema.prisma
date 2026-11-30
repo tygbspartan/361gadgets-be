@@ -25,6 +25,14 @@ model User {
   companyName String? @map("company_name")
   logoUrl     String? @map("logo_url")
 
+  // Vendor public profile (marketplace). vendorSlug is the public page
+  // (/vendors/<slug>); mapUrl is a Google Maps link to the shop; isAuthorized
+  // is the "Authorised vendor" badge, granted only by the superadmin.
+  vendorSlug   String? @unique @map("vendor_slug")
+  shopAddress  String? @map("shop_address")
+  mapUrl       String? @map("map_url")
+  isAuthorized Boolean @default(false) @map("is_authorized")
+
   role String @default("customer") // "customer" | "admin" (vendor) | "superadmin"
 
   // Account moderation — superadmin can deactivate a vendor without deleting them
@@ -52,7 +60,13 @@ model User {
   reviewHelpfulVotes ReviewHelpful[]
   addresses          Address[]
 
-  // Marketplace ownership (vendor = admin)
+  // Marketplace (vendor = admin): the vendor's price listings, boost requests,
+  // and the order lines they sold.
+  vendorOffers  VendorOffer[]  @relation("VendorOffers")
+  boostRequests BoostRequest[] @relation("VendorBoosts")
+  soldItems     OrderItem[]    @relation("OrderItemVendor")
+
+  // Legacy ownership (products are now catalogue items managed by the superadmin)
   ownedProducts  Product[]  @relation("ProductOwner")
   ownedDiscounts Discount[] @relation("DiscountOwner")
   ownedBrands    Brand[]    @relation("BrandOwner")
@@ -94,8 +108,8 @@ model Category {
   // SEO, optional: long-form copy shown under the product grid (paragraphs
   // separated by a blank line; a line starting "## " is a subheading) and an
   // FAQ list [{ question, answer }]. Shown on page 1 of the category only.
-  seoContent String? @map("seo_content") @db.Text
-  faqs       Json?
+  seoContent     String? @map("seo_content") @db.Text
+  faqs           Json?
 
   // THIS IS HOW 3-LEVEL WORKS:
   parentId Int? @map("parent_id") // NULL for Level 1, points to parent for Level 2 & 3
@@ -165,16 +179,22 @@ model Product {
   slug String  @unique // e.g., "pax-moly-korea-real-snail-facial-sheet-mask"
   sku  String? @unique
 
-  // Ownership — the vendor (admin) who owns this product. Null = legacy/platform-owned (managed by superadmin)
+  // Legacy ownership. Products are catalogue items managed by the superadmin;
+  // vendors sell them through VendorOffer. Kept (null for all products after
+  // the marketplace migration) so old data and audit trails still resolve.
   ownerId Int? @map("owner_id")
 
   // Categorization
   brandId    Int? @map("brand_id")
   categoryId Int? @map("category_id") // Points to Level 3 category (Face Masks)
 
-  // Pricing
-  price         Decimal  @db.Decimal(10, 2) // Rs 66 (current selling price)
-  originalPrice Decimal? @map("original_price") @db.Decimal(10, 2) // Rs 100 (for discount display)
+  // Pricing — a SUMMARY of the vendor offers, kept in sync by
+  // OfferService.syncProduct(): price/originalPrice are those of the cheapest
+  // active in-stock offer (cheapest active offer if all are out of stock), so
+  // listing, sorting and price filters keep working on the product row.
+  // Never write these directly outside OfferService.
+  price         Decimal  @default(0) @db.Decimal(10, 2)
+  originalPrice Decimal? @map("original_price") @db.Decimal(10, 2)
   costPrice     Decimal? @map("cost_price") @db.Decimal(10, 2) // Your cost (hidden)
 
   // Description
@@ -183,11 +203,10 @@ model Product {
   // Product Details
   countryOfOrigin String? @map("country_of_origin")
 
-  // Stock Management
-  // For products WITHOUT colors, stockQuantity is the vendor-entered stock.
-  // For products WITH colors, the controller keeps stockQuantity in sync as the
-  // SUM of the per-color stock (ProductColor.stockQuantity), so all existing
-  // aggregate stock logic (filters, stock status, dashboards) keeps working.
+  // Stock — also a SUMMARY: the total stock of all active vendor offers (and
+  // ProductColor.stockQuantity the total per colour), kept in sync by
+  // OfferService.syncProduct(), so filters, stock status and dashboards keep
+  // working. Real stock lives on VendorOffer / VendorOfferColor.
   stockQuantity     Int @default(0) @map("stock_quantity")
   lowStockThreshold Int @default(5) @map("low_stock_threshold")
 
@@ -213,6 +232,7 @@ model Product {
   brand          Brand?                 @relation(fields: [brandId], references: [id])
   category       Category?              @relation(fields: [categoryId], references: [id])
   images         ProductImage[]
+  offers         VendorOffer[]
   specifications ProductSpecification[]
   colors         ProductColor[]
   discounts      ProductDiscount[]
@@ -245,11 +265,93 @@ model ProductColor {
   createdAt DateTime @default(now()) @map("created_at")
   updatedAt DateTime @updatedAt @map("updated_at")
 
-  product    Product     @relation(fields: [productId], references: [id], onDelete: Cascade)
-  cartItems  CartItem[]
-  orderItems OrderItem[]
+  product     Product            @relation(fields: [productId], references: [id], onDelete: Cascade)
+  cartItems   CartItem[]
+  orderItems  OrderItem[]
+  offerStocks VendorOfferColor[]
 
   @@map("product_colors")
+}
+
+// ==================== VENDOR OFFERS (marketplace) ====================
+// A vendor's listing of a catalogue product: their price, stock and terms.
+// One per vendor per product. Customers pick an offer when they buy; the
+// product row only holds a summary (see Product.price / stockQuantity).
+model VendorOffer {
+  id        Int @id @default(autoincrement())
+  productId Int @map("product_id")
+  vendorId  Int @map("vendor_id")
+
+  price             Decimal  @db.Decimal(10, 2)
+  originalPrice     Decimal? @map("original_price") @db.Decimal(10, 2) // "was" price
+  // For products WITHOUT colours this is the stock; for products WITH colours
+  // it is kept as the SUM of VendorOfferColor.stockQuantity.
+  stockQuantity     Int      @default(0) @map("stock_quantity")
+  lowStockThreshold Int      @default(5) @map("low_stock_threshold")
+  sku               String? // the vendor's own stock code (optional)
+  deliveryNote      String?  @map("delivery_note") // e.g. "Kathmandu same day, outside 2–4 days"
+  warrantyNote      String?  @map("warranty_note") // e.g. "1 year official warranty"
+
+  // Hidden offers are never shown or sold (vendor paused it, or superadmin hid it).
+  isActive       Boolean   @default(true) @map("is_active")
+  // Sponsored (boosted) until this time; shown first among in-stock offers.
+  sponsoredUntil DateTime? @map("sponsored_until")
+
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  product       Product            @relation(fields: [productId], references: [id], onDelete: Cascade)
+  vendor        User               @relation("VendorOffers", fields: [vendorId], references: [id])
+  colorStocks   VendorOfferColor[]
+  cartItems     CartItem[]
+  orderItems    OrderItem[]
+  boostRequests BoostRequest[]
+
+  @@unique([productId, vendorId])
+  @@index([vendorId])
+  @@index([productId, isActive])
+  @@map("vendor_offers")
+}
+
+// Per-colour stock of an offer (only for products that have colours).
+model VendorOfferColor {
+  id            Int @id @default(autoincrement())
+  offerId       Int @map("offer_id")
+  colorId       Int @map("color_id")
+  stockQuantity Int @default(0) @map("stock_quantity")
+
+  offer VendorOffer  @relation(fields: [offerId], references: [id], onDelete: Cascade)
+  color ProductColor @relation(fields: [colorId], references: [id], onDelete: Cascade)
+
+  @@unique([offerId, colorId])
+  @@index([colorId])
+  @@map("vendor_offer_colors")
+}
+
+// A vendor's request to sponsor (boost) one of their offers for a fixed
+// period. Approved by the superadmin, which sets VendorOffer.sponsoredUntil.
+model BoostRequest {
+  id       Int     @id @default(autoincrement())
+  offerId  Int     @map("offer_id")
+  vendorId Int     @map("vendor_id")
+  days     Int // 7, 15 or 30
+  status   String  @default("pending") // pending | approved | rejected | cancelled
+  note     String? // vendor's note, or the superadmin's reason when rejecting
+
+  startsAt     DateTime? @map("starts_at")
+  endsAt       DateTime? @map("ends_at")
+  reviewedById Int?      @map("reviewed_by_id")
+  reviewedAt   DateTime? @map("reviewed_at")
+
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  offer  VendorOffer @relation(fields: [offerId], references: [id], onDelete: Cascade)
+  vendor User        @relation("VendorBoosts", fields: [vendorId], references: [id])
+
+  @@index([status])
+  @@index([vendorId])
+  @@map("boost_requests")
 }
 
 // ==================== PRODUCT IMAGES ====================
@@ -337,6 +439,9 @@ model CartItem {
   userId    Int      @map("user_id")
   productId Int      @map("product_id")
   colorId   Int?     @map("color_id") // Selected color variant (null if product has no colors)
+  // The vendor offer this line buys from. Null only if that offer was deleted
+  // after it was added: the cart then shows "no longer available from this seller".
+  offerId   Int?     @map("offer_id")
   quantity  Int      @default(1)
   createdAt DateTime @default(now()) @map("created_at")
   updatedAt DateTime @updatedAt @map("updated_at")
@@ -344,8 +449,10 @@ model CartItem {
   user    User          @relation(fields: [userId], references: [id], onDelete: Cascade)
   product Product       @relation(fields: [productId], references: [id], onDelete: Cascade)
   color   ProductColor? @relation(fields: [colorId], references: [id], onDelete: Cascade)
+  offer   VendorOffer?  @relation(fields: [offerId], references: [id], onDelete: SetNull)
 
   @@index([userId])
+  @@index([offerId])
   @@map("cart_items")
 }
 
@@ -453,10 +560,17 @@ model OrderItem {
   quantity Int
   subtotal Decimal @db.Decimal(10, 2) // price * quantity
 
-  // This line's share of a discount paid for by the product's vendor (their
+  // This line's share of a discount paid for by the line's vendor (their
   // own code). Vendor earnings are subtotal - vendorDiscount. 0 when there was
   // no discount, or it was a platform code (the platform pays those).
   vendorDiscount Decimal @default(0) @map("vendor_discount") @db.Decimal(10, 2)
+
+  // Who sold this line, and from which offer. vendorId is what vendor order
+  // lists, payouts and dashboards go by (set at checkout; back-filled from the
+  // old product owner by the marketplace migration). offerId may become null
+  // if the offer is later deleted; vendorId never changes.
+  vendorId Int? @map("vendor_id")
+  offerId  Int? @map("offer_id")
 
   createdAt DateTime @default(now()) @map("created_at")
 
@@ -464,7 +578,10 @@ model OrderItem {
   order   Order         @relation(fields: [orderId], references: [id], onDelete: Cascade)
   product Product       @relation(fields: [productId], references: [id])
   color   ProductColor? @relation(fields: [colorId], references: [id], onDelete: SetNull)
+  vendor  User?         @relation("OrderItemVendor", fields: [vendorId], references: [id])
+  offer   VendorOffer?  @relation(fields: [offerId], references: [id], onDelete: SetNull)
 
+  @@index([vendorId])
   @@map("order_items")
 }
 

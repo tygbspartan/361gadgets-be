@@ -1,6 +1,6 @@
 import { Router } from "express";
 import { ReviewController } from "../controllers/review.controller";
-import { authenticate, isAdmin } from "../middleware/auth.middleware";
+import { authenticate, isAdmin, isSuperadmin } from "../middleware/auth.middleware";
 import { writeLimiter } from "../middleware/rateLimit";
 import { validateBody } from "../middleware/validate";
 import { createReviewSchema } from "../validators/schemas";
@@ -44,13 +44,13 @@ router.delete("/:id/helpful", authenticate, ReviewController.removeHelpful);
 router.get("/admin/all", authenticate, isAdmin, ReviewController.getAllReviews);
 
 // Moderate review (approve/reject)
-router.patch("/:id/moderate", authenticate, isAdmin, ReviewController.moderate);
+router.patch("/:id/moderate", authenticate, isSuperadmin, ReviewController.moderate);
 
 // Delete review
 router.delete(
   "/admin/:id",
   authenticate,
-  isAdmin,
+  isSuperadmin,
   ReviewController.adminDelete
 );
 

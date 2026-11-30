@@ -91,6 +91,7 @@ export const checkoutSchema = z.object({
         productId: id,
         quantity: z.number().int().positive().max(999),
         colorId: id.optional(),
+        offerId: id.optional(),
       }),
     )
     .optional(),
@@ -101,6 +102,7 @@ export const addToCartSchema = z.object({
   productId: id,
   quantity: z.number().int().positive().max(999).optional(),
   colorId: id.optional(),
+  offerId: id.optional(), // the vendor offer to buy from (default: the top offer)
 });
 
 // ── Reviews ───────────────────────────────────────────────────────────────
@@ -175,7 +177,7 @@ export const updateDiscountSchema = z.object(discountFields).partial();
 export const validateDiscountSchema = z.object({
   code: nonEmpty("Discount code").max(60),
   items: z
-    .array(z.object({ productId: id, quantity: z.number().int().positive().max(1000) }), {
+    .array(z.object({ productId: id, quantity: z.number().int().positive().max(1000), offerId: id.optional(), colorId: id.optional() }), {
       error: "Please refresh the page and try the code again",
     })
     .min(1, "Your cart is empty")
@@ -210,6 +212,7 @@ export const cartMergeSchema = z.object({
         productId: id,
         quantity: z.number().int().positive().max(999),
         colorId: id.optional(),
+        offerId: id.optional(),
       }),
     )
     .max(100),
@@ -271,8 +274,37 @@ export const updateCategorySchema = z.object(categoryFields).partial();
 
 // ── Catalog requests ──────────────────────────────────────────────────────
 export const catalogRequestSchema = z.object({
-  type: z.enum(["brand", "category"]),
+  type: z.enum(["brand", "category", "product"]),
   name: nonEmpty("Name").max(120),
   parentName: z.string().trim().max(120).optional(),
   note: z.string().trim().max(500).optional(),
 });
+
+// ── Vendor offers (marketplace) ───────────────────────────────────────────
+const money = z.number().positive("Price must be more than 0").max(99_999_999);
+const offerFields = {
+  price: money,
+  originalPrice: money.nullable().optional(),
+  stockQuantity: z.number().int().min(0).max(1_000_000).optional(),
+  lowStockThreshold: z.number().int().min(0).max(100_000).optional(),
+  // For products with colours: stock per colour (the offer's stock is their sum).
+  colorStocks: z
+    .array(z.object({ colorId: id, stockQuantity: z.number().int().min(0).max(1_000_000) }))
+    .max(50)
+    .optional(),
+  sku: z.string().trim().max(80).nullable().optional(),
+  deliveryNote: z.string().trim().max(160).nullable().optional(),
+  warrantyNote: z.string().trim().max(160).nullable().optional(),
+  isActive: z.boolean().optional(),
+};
+const wasPriceAbovePrice = (o: { price?: number; originalPrice?: number | null }) =>
+  o.originalPrice == null || o.price == null || o.originalPrice > o.price;
+
+export const createOfferSchema = z
+  .object({ productId: id, ...offerFields })
+  .refine(wasPriceAbovePrice, { message: "The \"was\" price must be higher than the price", path: ["originalPrice"] });
+
+export const updateOfferSchema = z
+  .object(offerFields)
+  .partial()
+  .refine(wasPriceAbovePrice, { message: "The \"was\" price must be higher than the price", path: ["originalPrice"] });

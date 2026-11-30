@@ -22,7 +22,7 @@ export interface CheckoutRequest {
    * Logged-in users ignore this and use their DB cart instead.
    * `colorId` is required when the product has color variants.
    */
-  items?: { productId: number; quantity: number; colorId?: number }[];
+  items?: { productId: number; quantity: number; colorId?: number; offerId?: number }[];
 }
 
 export interface UpdateOrderStatusRequest {

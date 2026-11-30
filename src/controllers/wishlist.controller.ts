@@ -4,6 +4,7 @@ import { ResponseUtil } from "../utils/response.util";
 import { parseId } from "../utils/parseId.util";
 import { BadRequestError, NotFoundError } from "../utils/customError.util";
 import { JwtPayload } from "../types/auth.types";
+import { OfferService, offerStock } from "../services/offer.service";
 
 export class WishlistController {
   // Add item to wishlist
@@ -172,7 +173,7 @@ export class WishlistController {
       const wishlistMap = new Map(wishlistItems.map((w) => [w.id, w]));
 
       // Validate each requested item, collect valid ones and failures
-      const validItems: { wishlistItem: (typeof wishlistItems)[0]; quantity: number; colorId: number | null }[] = [];
+      const validItems: { wishlistItem: (typeof wishlistItems)[0]; quantity: number; colorId: number | null; offerId: number }[] = [];
       const failed: { wishlistItemId: number; reason: string }[] = [];
 
       for (const reqItem of items) {
@@ -209,6 +210,14 @@ export class WishlistController {
           availableStock = color.stockQuantity;
         }
 
+        // Buy from the product's top offer (in stock for this colour).
+        const offer = await OfferService.resolveOffer(prisma, wishlistItem.productId, null, colorId);
+        if (!offer) {
+          failed.push({ wishlistItemId: reqItem.wishlistItemId, reason: "No seller currently offers this product" });
+          continue;
+        }
+        availableStock = offerStock(offer, colorId);
+
         // Check stock
         if (availableStock < quantity) {
           failed.push({
@@ -218,7 +227,7 @@ export class WishlistController {
           continue;
         }
 
-        validItems.push({ wishlistItem, quantity, colorId });
+        validItems.push({ wishlistItem, quantity, colorId, offerId: offer.id });
       }
 
       if (validItems.length === 0) {
@@ -233,9 +242,9 @@ export class WishlistController {
       const movedCartItems = await prisma.$transaction(async (tx) => {
         const results = [];
 
-        for (const { wishlistItem, quantity, colorId } of validItems) {
+        for (const { wishlistItem, quantity, colorId, offerId } of validItems) {
           const existingCartItem = await tx.cartItem.findFirst({
-            where: { userId, productId: wishlistItem.productId, colorId },
+            where: { userId, productId: wishlistItem.productId, colorId, offerId },
           });
 
           let cartItem;
@@ -246,7 +255,7 @@ export class WishlistController {
             });
           } else {
             cartItem = await tx.cartItem.create({
-              data: { userId, productId: wishlistItem.productId, quantity, colorId },
+              data: { userId, productId: wishlistItem.productId, quantity, colorId, offerId },
             });
           }
 
@@ -310,6 +319,13 @@ export class WishlistController {
         availableStock = color.stockQuantity;
       }
 
+      // Buy from the product's top offer (in stock for this colour).
+      const offer = await OfferService.resolveOffer(prisma, wishlistItem.productId, null, selectedColorId);
+      if (!offer) {
+        throw new BadRequestError("No seller currently offers this product");
+      }
+      availableStock = offerStock(offer, selectedColorId);
+
       // Check stock
       if (availableStock < quantity) {
         throw new BadRequestError("Product out of stock");
@@ -323,6 +339,7 @@ export class WishlistController {
             userId: jwtPayload.userId,
             productId: wishlistItem.productId,
             colorId: selectedColorId,
+            offerId: offer.id,
           },
         });
 
@@ -341,6 +358,7 @@ export class WishlistController {
               productId: wishlistItem.productId,
               quantity: quantity,
               colorId: selectedColorId,
+              offerId: offer.id,
             },
           });
         }

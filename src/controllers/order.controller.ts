@@ -35,6 +35,19 @@ import {
 } from "../templates/orderEmails";
 import { config } from "../config/env.config";
 import { parsePagination } from "../utils/pagination.util";
+import { Prisma } from "@prisma/client";
+import { CacheService } from "../services/cache.service";
+import { OfferService, offerStock } from "../services/offer.service";
+
+// What checkout needs of an offer: price, stock (per colour) and its vendor.
+const CHECKOUT_OFFER_SELECT = {
+  id: true,
+  vendorId: true,
+  price: true,
+  stockQuantity: true,
+  isActive: true,
+  colorStocks: { select: { colorId: true, stockQuantity: true } },
+} satisfies Prisma.VendorOfferSelect;
 
 /*
  * What a vendor sees of an order. The platform delivers, so vendors need to
@@ -174,11 +187,20 @@ export class OrderController {
       // Build a unified list of line items for both logged-in and guest flows.
       // For logged-in users, cartItemIds carries the originating CartItem ids so
       // they can be deleted after checkout; for guests it stays empty.
+      type LineOffer = {
+        id: number;
+        vendorId: number;
+        price: Prisma.Decimal;
+        stockQuantity: number;
+        isActive: boolean;
+        colorStocks: { colorId: number; stockQuantity: number }[];
+      };
       type LineItem = {
         product: any;
         quantity: number;
-        color: { id: number; name: string; stockQuantity: number } | null;
+        color: { id: number; name: string } | null;
         cartItemId: number | null;
+        offer: LineOffer | null;
       };
       let lineItems: LineItem[] = [];
       const checkedOutCartItemIds: number[] = [];
@@ -195,6 +217,7 @@ export class OrderController {
           where: cartWhere,
           include: {
             color: true,
+            offer: { select: CHECKOUT_OFFER_SELECT },
             product: {
               include: {
                 images: {
@@ -228,14 +251,9 @@ export class OrderController {
         lineItems = cartItems.map((item) => ({
           product: item.product,
           quantity: item.quantity,
-          color: item.color
-            ? {
-                id: item.color.id,
-                name: item.color.name,
-                stockQuantity: item.color.stockQuantity,
-              }
-            : null,
+          color: item.color ? { id: item.color.id, name: item.color.name } : null,
           cartItemId: item.id,
+          offer: item.offer,
         }));
         checkedOutCartItemIds.push(...cartItems.map((c) => c.id));
       } else {
@@ -284,29 +302,39 @@ export class OrderController {
                 `Invalid color for product "${product.name}"`,
               );
             }
-            color = { id: c.id, name: c.name, stockQuantity: c.stockQuantity };
+            color = { id: c.id, name: c.name };
           }
+
+          // The offer the guest picked, or the product's top offer.
+          const resolved = await OfferService.resolveOffer(prisma, product.id, gi.offerId, color?.id ?? null);
+          const offer = resolved
+            ? await prisma.vendorOffer.findUnique({ where: { id: resolved.id }, select: CHECKOUT_OFFER_SELECT })
+            : null;
 
           lineItems.push({
             product,
             quantity: gi.quantity,
             color,
             cartItemId: null,
+            offer,
           });
         }
       }
 
-      // Validate stock availability (per-color when a color was selected)
+      // Validate the offer and its stock (per colour when a colour was selected)
       for (const item of lineItems) {
         if (!item.product.isActive) {
           throw new BadRequestError(
             `Product "${item.product.name}" is no longer available`,
           );
         }
+        if (!item.offer || !item.offer.isActive) {
+          throw new BadRequestError(
+            `"${item.product.name}" is no longer available from this seller. Remove it or choose another offer.`,
+          );
+        }
 
-        const availableStock = item.color
-          ? item.color.stockQuantity
-          : item.product.stockQuantity;
+        const availableStock = offerStock(item.offer, item.color?.id ?? null);
         if (availableStock < item.quantity) {
           const label = item.color
             ? `"${item.product.name}" (${item.color.name})`
@@ -319,8 +347,10 @@ export class OrderController {
 
       // Calculate totals
       let subtotal = 0;
+      // Every line has a validated offer from here on.
+      const linePrice = (item: LineItem) => Number(item.offer!.price);
       lineItems.forEach((item) => {
-        subtotal += Number(item.product.price) * item.quantity;
+        subtotal += linePrice(item) * item.quantity;
       });
 
       // Calculate shipping cost from editable platform settings (no hardcoding).
@@ -353,8 +383,9 @@ export class OrderController {
           discountCode,
           lineItems.map((item) => ({
             productId: item.product.id,
-            ownerId: item.product.ownerId ?? null,
-            subtotal: Number(item.product.price) * item.quantity,
+            // A vendor's own code applies to the lines that vendor sells.
+            ownerId: item.offer!.vendorId,
+            subtotal: linePrice(item) * item.quantity,
           })),
           jwtPayload?.userId ?? null,
         );
@@ -428,41 +459,46 @@ export class OrderController {
           },
         });
 
-        // 2a. Atomically decrement stock with a guard, so concurrent checkouts
-        // can't oversell. If the affected row count is 0, stock is gone.
+        // 2a. Atomically decrement the offer's stock with a guard, so
+        // concurrent checkouts can't oversell. If no row matched, the seller
+        // just ran out (or hid the offer).
         for (const item of lineItems) {
+          const offerId = item.offer!.id;
           if (item.color) {
-            const colorDec = await tx.productColor.updateMany({
+            const colorDec = await tx.vendorOfferColor.updateMany({
               where: {
-                id: item.color.id,
+                offerId,
+                colorId: item.color.id,
                 stockQuantity: { gte: item.quantity },
+                offer: { isActive: true },
               },
               data: { stockQuantity: { decrement: item.quantity } },
             });
             if (colorDec.count === 0) {
               throw new ConflictError(
-                `"${item.product.name}" (${item.color.name}) just went out of stock.`,
+                `"${item.product.name}" (${item.color.name}) just went out of stock at this seller.`,
               );
             }
-            // Keep the product's aggregate stock in sync (color guarantees ≥ 0).
-            await tx.product.update({
-              where: { id: item.product.id },
+            // The offer's total is the sum of its colours (guaranteed ≥ 0).
+            await tx.vendorOffer.update({
+              where: { id: offerId },
               data: { stockQuantity: { decrement: item.quantity } },
             });
           } else {
-            const prodDec = await tx.product.updateMany({
-              where: {
-                id: item.product.id,
-                stockQuantity: { gte: item.quantity },
-              },
+            const offerDec = await tx.vendorOffer.updateMany({
+              where: { id: offerId, isActive: true, stockQuantity: { gte: item.quantity } },
               data: { stockQuantity: { decrement: item.quantity } },
             });
-            if (prodDec.count === 0) {
+            if (offerDec.count === 0) {
               throw new ConflictError(
-                `"${item.product.name}" just went out of stock.`,
+                `"${item.product.name}" just went out of stock at this seller.`,
               );
             }
           }
+        }
+        // Product price/stock summaries follow the offers.
+        for (const productId of new Set(lineItems.map((i) => i.product.id as number))) {
+          await OfferService.syncProduct(tx, productId);
         }
 
         // 2b. Insert all order items in a single round-trip (snapshot of each
@@ -477,10 +513,12 @@ export class OrderController {
             productImage: item.product.images[0]?.imageUrl || null,
             colorName: item.color?.name ?? null,
             colorId: item.color?.id ?? null,
-            price: item.product.price,
+            price: item.offer!.price,
             quantity: item.quantity,
-            subtotal: Number(item.product.price) * item.quantity,
+            subtotal: linePrice(item) * item.quantity,
             vendorDiscount: vendorDiscounts[i],
+            vendorId: item.offer!.vendorId,
+            offerId: item.offer!.id,
           })),
         });
 
@@ -581,6 +619,9 @@ export class OrderController {
         }
         throw e;
       }
+      // Stock (and maybe the lowest price) changed: refresh catalogue caches.
+      void CacheService.invalidatePattern("products:*");
+
       // Send emails in background — don't block the response
       if (order) {
         // Shown in the store's local time; the server may run in UTC.
@@ -819,9 +860,9 @@ export class OrderController {
         ];
       }
 
-      // Vendors only see orders that include at least one of their products.
+      // Vendors only see orders with at least one line they sold.
       if (!isSuper) {
-        where.items = { some: { product: { ownerId } } };
+        where.items = { some: { vendorId: ownerId } };
       }
 
       // Get orders with pagination
@@ -831,7 +872,7 @@ export class OrderController {
           include: {
             // For a vendor, only return their own line items.
             items: {
-              where: isSuper ? undefined : { product: { ownerId } },
+              where: isSuper ? undefined : { vendorId: ownerId },
               include: {
                 product: {
                   include: { brand: true },
@@ -893,7 +934,7 @@ export class OrderController {
         include: {
           items: {
             include: {
-              product: { select: { id: true, ownerId: true } },
+              product: { select: { id: true } },
             },
           },
           user: {
@@ -917,9 +958,7 @@ export class OrderController {
       }
 
       // Vendor view: keep only their items; if none, hide the order's existence.
-      const vendorItems = order.items.filter(
-        (item) => item.product?.ownerId === ownerId,
-      );
+      const vendorItems = order.items.filter((item) => item.vendorId === ownerId);
 
       if (vendorItems.length === 0) {
         throw new NotFoundError("Order not found");
@@ -986,28 +1025,8 @@ export class OrderController {
       // ✅ NEW: If cancelling order, restore stock and discount usage
       if (status === "cancelled" && existingOrder.status !== "cancelled") {
         await prisma.$transaction(async (tx) => {
-          // 1. Restore stock for each item (aggregate + the specific color)
-          for (const item of existingOrder.items) {
-            await tx.product.update({
-              where: { id: item.productId },
-              data: {
-                stockQuantity: {
-                  increment: item.quantity,
-                },
-              },
-            });
-
-            if (item.colorId) {
-              await tx.productColor.update({
-                where: { id: item.colorId },
-                data: {
-                  stockQuantity: {
-                    increment: item.quantity,
-                  },
-                },
-              });
-            }
-          }
+          // 1. Put the stock back on the offers (and colours) it was sold from
+          await OfferService.restock(tx, existingOrder.items);
 
           // 2. Decrement discount usage count (if discount was used)
           // (once-per-customer redemptions are kept: a cancelled order still
@@ -1149,19 +1168,8 @@ export class OrderController {
       }
 
       await prisma.$transaction(async (tx) => {
-        // Restore stock (aggregate + color).
-        for (const item of order.items) {
-          await tx.product.update({
-            where: { id: item.productId },
-            data: { stockQuantity: { increment: item.quantity } },
-          });
-          if (item.colorId) {
-            await tx.productColor.update({
-              where: { id: item.colorId },
-              data: { stockQuantity: { increment: item.quantity } },
-            });
-          }
-        }
+        // Put the stock back on the offers (and colours) it was sold from.
+        await OfferService.restock(tx, order.items);
         // Return the discount to the pool.
         // The once-per-customer redemption is kept on purpose. Never below 0.
         if (order.discountId) {

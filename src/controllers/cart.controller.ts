@@ -2,134 +2,121 @@ import { Request, Response, NextFunction } from "express";
 import prisma from "../config/database.config";
 import { ResponseUtil } from "../utils/response.util";
 import { parseId } from "../utils/parseId.util";
-import {
-  BadRequestError,
-  NotFoundError,
-  ConflictError,
-} from "../utils/customError.util";
+import { BadRequestError, NotFoundError } from "../utils/customError.util";
 import { AddToCartRequest, UpdateCartItemRequest } from "../types/cart.types";
 import { JwtPayload } from "../types/auth.types";
+import { OfferService, PUBLIC_OFFER_SELECT, offerStock } from "../services/offer.service";
+
+/*
+ * Cart. Each line buys a product (and colour) from one vendor offer: price and
+ * stock come from that offer. A line whose offer was removed or hidden stays
+ * in the cart flagged `unavailable` ("no longer available from this seller")
+ * and is skipped at checkout.
+ */
+
+const LINE_INCLUDE = {
+  color: true,
+  offer: { select: PUBLIC_OFFER_SELECT },
+  product: {
+    include: {
+      images: { where: { isPrimary: true }, take: 1 },
+      brand: true,
+      colors: { select: { id: true } },
+    },
+  },
+} as const;
+
+type LineWithRelations = Awaited<ReturnType<typeof loadLine>>;
+const loadLine = (id: number) =>
+  prisma.cartItem.findUniqueOrThrow({ where: { id }, include: LINE_INCLUDE });
+
+/**
+ * A cart line as the storefront reads it. The product's price/stock fields
+ * (and the colour's stock) are those of the line's offer, so a cart UI that
+ * reads product.price keeps showing what this line actually costs.
+ */
+function presentLine(item: LineWithRelations) {
+  const offer = item.offer && item.offer.isActive && item.offer.vendor ? item.offer : null;
+  const unavailable = !offer || !item.product.isActive;
+  const stock = offer ? offerStock(offer, item.colorId) : 0;
+  const price = offer ? offer.price : item.product.price;
+  const originalPrice = offer ? offer.originalPrice : null;
+
+  let stockStatus: "in_stock" | "low_stock" | "out_of_stock" = "in_stock";
+  if (unavailable || stock <= 0) stockStatus = "out_of_stock";
+  else if (stock <= (offer?.lowStockThreshold ?? item.product.lowStockThreshold)) stockStatus = "low_stock";
+
+  const { colors: _colors, ...product } = item.product;
+  return {
+    ...item,
+    unavailable,
+    product: { ...product, price, originalPrice, stockQuantity: stock, stockStatus },
+    color: item.color ? { ...item.color, stockQuantity: stock } : null,
+  };
+}
+
+/** Product + colour + offer for an add, with the stock that offer has for it. */
+async function resolveLine(productId: number, colorId: number | undefined, offerId: number | undefined) {
+  const product = await prisma.product.findUnique({
+    where: { id: productId },
+    include: { colors: { select: { id: true, name: true } } },
+  });
+  if (!product || !product.isActive) throw new NotFoundError("Product not found or unavailable");
+
+  let selectedColorId: number | null = null;
+  if (product.colors.length > 0) {
+    if (!colorId) {
+      throw new BadRequestError(`Please select a color. Available: ${product.colors.map((c) => c.name).join(", ")}`);
+    }
+    if (!product.colors.some((c) => c.id === colorId)) throw new BadRequestError("Invalid color for this product");
+    selectedColorId = colorId;
+  }
+
+  const offer = await OfferService.resolveOffer(prisma, productId, offerId, selectedColorId);
+  if (!offer) {
+    throw new BadRequestError(
+      offerId ? "This seller no longer offers this product. Please choose another offer." : "No seller currently offers this product.",
+    );
+  }
+  return { offer, selectedColorId, available: offerStock(offer, selectedColorId) };
+}
 
 export class CartController {
-  // Add item to cart
+  // Add item to cart (optionally from a specific offer; default: the top offer)
   static async addToCart(req: Request, res: Response, next: NextFunction) {
     try {
-      const { productId, quantity = 1, colorId }: AddToCartRequest = req.body;
+      const { productId, quantity = 1, colorId, offerId }: AddToCartRequest = req.body;
       const jwtPayload = (req as any).jwtPayload as JwtPayload;
 
-      // Validation
-      if (!productId) {
-        throw new BadRequestError("Product ID is required");
+      if (!productId) throw new BadRequestError("Product ID is required");
+      if (quantity < 1) throw new BadRequestError("Quantity must be at least 1");
+
+      const { offer, selectedColorId, available } = await resolveLine(productId, colorId, offerId);
+      if (available < quantity) {
+        throw new BadRequestError(available > 0 ? `Only ${available} units available from this seller` : "This seller is out of stock");
       }
 
-      if (quantity < 1) {
-        throw new BadRequestError("Quantity must be at least 1");
-      }
-
-      // Check if product exists and is active
-      const product = await prisma.product.findUnique({
-        where: { id: productId },
-        include: { colors: true },
+      // Same product + colour from the same offer = one line.
+      const existing = await prisma.cartItem.findFirst({
+        where: { userId: jwtPayload.userId, productId, colorId: selectedColorId, offerId: offer.id },
       });
 
-      if (!product || !product.isActive) {
-        throw new NotFoundError("Product not found or unavailable");
-      }
-
-      // Resolve the color variant (required when the product has colors).
-      // availableStock is the per-color stock when a color is chosen, otherwise
-      // the product's own stock.
-      let selectedColorId: number | null = null;
-      let availableStock = product.stockQuantity;
-
-      if (product.colors.length > 0) {
-        if (!colorId) {
-          throw new BadRequestError(
-            `Please select a color. Available: ${product.colors
-              .map((c) => c.name)
-              .join(", ")}`
-          );
+      let id: number;
+      if (existing) {
+        const newQuantity = existing.quantity + quantity;
+        if (available < newQuantity) {
+          throw new BadRequestError(`Cannot add more. Only ${available} units available from this seller`);
         }
-        const color = product.colors.find((c) => c.id === colorId);
-        if (!color) {
-          throw new BadRequestError("Invalid color for this product");
-        }
-        selectedColorId = color.id;
-        availableStock = color.stockQuantity;
-      }
-
-      // Check stock
-      if (availableStock < quantity) {
-        throw new BadRequestError(
-          `Only ${availableStock} units available in stock`
-        );
-      }
-
-      // Find existing cart item for this product + color combination
-      const existingCartItem = await prisma.cartItem.findFirst({
-        where: {
-          userId: jwtPayload.userId,
-          productId: productId,
-          colorId: selectedColorId,
-        },
-      });
-
-      let cartItem;
-
-      if (existingCartItem) {
-        // Update quantity
-        const newQuantity = existingCartItem.quantity + quantity;
-
-        if (availableStock < newQuantity) {
-          throw new BadRequestError(
-            `Cannot add more. Only ${availableStock} units available`
-          );
-        }
-
-        cartItem = await prisma.cartItem.update({
-          where: { id: existingCartItem.id },
-          data: { quantity: newQuantity },
-          include: {
-            color: true,
-            product: {
-              include: {
-                images: {
-                  where: { isPrimary: true },
-                  take: 1,
-                },
-              },
-            },
-          },
-        });
+        id = (await prisma.cartItem.update({ where: { id: existing.id }, data: { quantity: newQuantity } })).id;
       } else {
-        // Create new cart item
-        cartItem = await prisma.cartItem.create({
-          data: {
-            userId: jwtPayload.userId,
-            productId: productId,
-            quantity: quantity,
-            colorId: selectedColorId,
-          },
-          include: {
-            color: true,
-            product: {
-              include: {
-                images: {
-                  where: { isPrimary: true },
-                  take: 1,
-                },
-              },
-            },
-          },
-        });
+        id = (
+          await prisma.cartItem.create({
+            data: { userId: jwtPayload.userId, productId, quantity, colorId: selectedColorId, offerId: offer.id },
+          })
+        ).id;
       }
 
-      return ResponseUtil.success(
-        res,
-        cartItem,
-        "Item added to cart successfully",
-        201
-      );
+      return ResponseUtil.success(res, presentLine(await loadLine(id)), "Item added to cart successfully", 201);
     } catch (error) {
       next(error);
     }
@@ -142,64 +129,23 @@ export class CartController {
 
       const cartItems = await prisma.cartItem.findMany({
         where: { userId: jwtPayload.userId },
-        include: {
-          color: true,
-          product: {
-            include: {
-              images: {
-                where: { isPrimary: true },
-                take: 1,
-              },
-              brand: true,
-            },
-          },
-        },
+        include: LINE_INCLUDE,
         orderBy: { createdAt: "desc" },
       });
 
-      // Calculate totals
+      const items = cartItems.map(presentLine);
       let subtotal = 0;
       let totalItems = 0;
-
-      const itemsWithStockStatus = cartItems.map((item) => {
-        const itemTotal = Number(item.product.price) * item.quantity;
-        subtotal += itemTotal;
+      for (const item of items) {
+        if (item.unavailable) continue;
+        subtotal += Number(item.product.price) * item.quantity;
         totalItems += item.quantity;
-
-        // Stock status uses the selected color's stock when present.
-        const availableStock = item.color
-          ? item.color.stockQuantity
-          : item.product.stockQuantity;
-
-        let stockStatus: "in_stock" | "low_stock" | "out_of_stock" = "in_stock";
-        if (availableStock === 0) {
-          stockStatus = "out_of_stock";
-        } else if (availableStock <= item.product.lowStockThreshold) {
-          stockStatus = "low_stock";
-        }
-
-        return {
-          ...item,
-          product: {
-            ...item.product,
-            stockStatus,
-          },
-        };
-      });
-
-      const cartSummary = {
-        items: itemsWithStockStatus,
-        summary: {
-          totalItems,
-          subtotal,
-          estimatedTotal: subtotal, // Will add shipping/tax later
-        },
-      };
+      }
 
       return ResponseUtil.success(
         res,
-        cartSummary,
-        "Cart retrieved successfully"
+        { items, summary: { totalItems, subtotal, estimatedTotal: subtotal } },
+        "Cart retrieved successfully",
       );
     } catch (error) {
       next(error);
@@ -209,58 +155,25 @@ export class CartController {
   // Update cart item quantity
   static async updateCartItem(req: Request, res: Response, next: NextFunction) {
     try {
-      const { id } = req.params;
       const { quantity }: UpdateCartItemRequest = req.body;
       const jwtPayload = (req as any).jwtPayload as JwtPayload;
+      const cartItemId = parseId(req.params.id);
 
-      const cartItemId = parseId(id);
+      if (!quantity || quantity < 1) throw new BadRequestError("Valid quantity is required");
 
-      if (!quantity || quantity < 1) {
-        throw new BadRequestError("Valid quantity is required");
+      const cartItem = await prisma.cartItem.findUnique({ where: { id: cartItemId }, include: LINE_INCLUDE });
+      if (!cartItem || cartItem.userId !== jwtPayload.userId) throw new NotFoundError("Cart item not found");
+
+      const line = presentLine(cartItem);
+      if (line.unavailable) {
+        throw new BadRequestError("This item is no longer available from this seller. Remove it or choose another offer.");
+      }
+      if (line.product.stockQuantity < quantity) {
+        throw new BadRequestError(`Only ${line.product.stockQuantity} units available from this seller`);
       }
 
-      // Check if cart item exists and belongs to user
-      const cartItem = await prisma.cartItem.findUnique({
-        where: { id: cartItemId },
-        include: { product: true, color: true },
-      });
-
-      if (!cartItem || cartItem.userId !== jwtPayload.userId) {
-        throw new NotFoundError("Cart item not found");
-      }
-
-      // Check stock availability (per-color when a color was selected)
-      const availableStock = cartItem.color
-        ? cartItem.color.stockQuantity
-        : cartItem.product.stockQuantity;
-      if (availableStock < quantity) {
-        throw new BadRequestError(
-          `Only ${availableStock} units available in stock`
-        );
-      }
-
-      // Update quantity
-      const updatedCartItem = await prisma.cartItem.update({
-        where: { id: cartItemId },
-        data: { quantity },
-        include: {
-          color: true,
-          product: {
-            include: {
-              images: {
-                where: { isPrimary: true },
-                take: 1,
-              },
-            },
-          },
-        },
-      });
-
-      return ResponseUtil.success(
-        res,
-        updatedCartItem,
-        "Cart item updated successfully"
-      );
+      await prisma.cartItem.update({ where: { id: cartItemId }, data: { quantity } });
+      return ResponseUtil.success(res, presentLine(await loadLine(cartItemId)), "Cart item updated successfully");
     } catch (error) {
       next(error);
     }
@@ -269,93 +182,54 @@ export class CartController {
   // Remove item from cart
   static async removeFromCart(req: Request, res: Response, next: NextFunction) {
     try {
-      const { id } = req.params;
       const jwtPayload = (req as any).jwtPayload as JwtPayload;
+      const cartItemId = parseId(req.params.id);
 
-      const cartItemId = parseId(id);
+      const cartItem = await prisma.cartItem.findUnique({ where: { id: cartItemId } });
+      if (!cartItem || cartItem.userId !== jwtPayload.userId) throw new NotFoundError("Cart item not found");
 
-      // Check if cart item exists and belongs to user
-      const cartItem = await prisma.cartItem.findUnique({
-        where: { id: cartItemId },
-      });
-
-      if (!cartItem || cartItem.userId !== jwtPayload.userId) {
-        throw new NotFoundError("Cart item not found");
-      }
-
-      // Delete cart item
-      await prisma.cartItem.delete({
-        where: { id: cartItemId },
-      });
-
+      await prisma.cartItem.delete({ where: { id: cartItemId } });
       return ResponseUtil.success(res, null, "Item removed from cart");
     } catch (error) {
       next(error);
     }
   }
 
-  // Merge a guest cart into the logged-in user's cart. Called by the frontend
-  // once, right after login/register. Best-effort: unavailable products or
-  // out-of-stock lines are skipped rather than failing the whole merge, so the
-  // user never loses their session over one stale item.
+  // Merge a guest cart into the logged-in user's cart, right after login.
+  // Best-effort: lines whose product/offer is unavailable or out of stock are
+  // skipped, so the shopper never loses their session over one stale item.
   static async mergeCart(req: Request, res: Response, next: NextFunction) {
     try {
       const jwtPayload = (req as any).jwtPayload as JwtPayload;
       const { items } = req.body as {
-        items: { productId: number; quantity: number; colorId?: number }[];
+        items: { productId: number; quantity: number; colorId?: number; offerId?: number }[];
       };
 
       for (const line of items) {
-        const product = await prisma.product.findUnique({
-          where: { id: line.productId },
-          include: { colors: true },
-        });
-        if (!product || !product.isActive) continue;
-
-        // Resolve color + available stock the same way addToCart does.
-        let selectedColorId: number | null = null;
-        let availableStock = product.stockQuantity;
-        if (product.colors.length > 0) {
-          const color = line.colorId
-            ? product.colors.find((c) => c.id === line.colorId)
-            : undefined;
-          if (!color) continue; // color required but missing/invalid — skip
-          selectedColorId = color.id;
-          availableStock = color.stockQuantity;
+        let resolved;
+        try {
+          resolved = await resolveLine(line.productId, line.colorId, line.offerId);
+        } catch {
+          continue;
         }
-        if (availableStock < 1) continue;
+        const { offer, selectedColorId, available } = resolved;
+        if (available < 1) continue;
 
         const existing = await prisma.cartItem.findFirst({
-          where: {
-            userId: jwtPayload.userId,
-            productId: line.productId,
-            colorId: selectedColorId,
-          },
+          where: { userId: jwtPayload.userId, productId: line.productId, colorId: selectedColorId, offerId: offer.id },
         });
-
-        // Cap the merged quantity at available stock.
-        const desired = (existing?.quantity ?? 0) + line.quantity;
-        const quantity = Math.min(desired, availableStock);
+        const quantity = Math.min((existing?.quantity ?? 0) + line.quantity, available);
         if (quantity < 1) continue;
 
         if (existing) {
-          await prisma.cartItem.update({
-            where: { id: existing.id },
-            data: { quantity },
-          });
+          await prisma.cartItem.update({ where: { id: existing.id }, data: { quantity } });
         } else {
           await prisma.cartItem.create({
-            data: {
-              userId: jwtPayload.userId,
-              productId: line.productId,
-              quantity,
-              colorId: selectedColorId,
-            },
+            data: { userId: jwtPayload.userId, productId: line.productId, quantity, colorId: selectedColorId, offerId: offer.id },
           });
         }
       }
 
-      // Return the merged cart so the client can replace its local state.
       return CartController.getCart(req, res, next);
     } catch (error) {
       next(error);
@@ -366,11 +240,7 @@ export class CartController {
   static async clearCart(req: Request, res: Response, next: NextFunction) {
     try {
       const jwtPayload = (req as any).jwtPayload as JwtPayload;
-
-      await prisma.cartItem.deleteMany({
-        where: { userId: jwtPayload.userId },
-      });
-
+      await prisma.cartItem.deleteMany({ where: { userId: jwtPayload.userId } });
       return ResponseUtil.success(res, null, "Cart cleared successfully");
     } catch (error) {
       next(error);

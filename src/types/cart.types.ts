@@ -2,6 +2,7 @@ export interface AddToCartRequest {
   productId: number;
   quantity?: number;
   colorId?: number; // Required if the product has color variants defined
+  offerId?: number; // The vendor offer to buy from (default: the top offer)
 }
 
 export interface UpdateCartItemRequest {

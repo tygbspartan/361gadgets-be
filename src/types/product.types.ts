@@ -107,11 +107,12 @@ export interface BrandResponse {
 // Optional color variant (electronics). If a product has colors, each color
 // carries its own stock; omit colors for a simple single-stock product.
 export interface ProductColorRequest {
+  id?: number; // existing colour to update (matched by name when absent)
   name: string;
   hexCode?: string;
   sku?: string;
   imageUrl?: string;
-  stockQuantity: number;
+  stockQuantity?: number; // ignored: colour stock is set per vendor offer
   displayOrder?: number;
 }
 
@@ -121,7 +122,7 @@ export interface CreateProductRequest {
   price: number;
   originalPrice?: number;
   costPrice: number;
-  stockQuantity: number;
+  stockQuantity?: number; // ignored: stock comes from vendor offers
   lowStockThreshold?: number;
   sku: string;
   brandId: number;

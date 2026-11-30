@@ -14,6 +14,7 @@ import { StorageService } from "../services/storage.service";
 import { SettingsService } from "../services/settings.service";
 import { writeAudit } from "../utils/audit.util";
 import { parsePagination } from "../utils/pagination.util";
+import { OfferService } from "../services/offer.service";
 import { reassignBrandOwner } from "../utils/brandOwnership.util";
 import {
   CreateAdminRequest,
@@ -271,19 +272,20 @@ export class AdminController {
           data: isActive ? { isActive } : { isActive, tokenVersion: { increment: 1 } },
         });
 
-        if (!isActive) {
-          const result = await tx.product.updateMany({
-            where: { ownerId: adminId, isActive: true },
-            data: { isActive: false },
-          });
-          deactivatedProducts = result.count;
+        // An inactive vendor's offers stop selling (and resume when they're
+        // re-activated); refresh the price/stock summary of what they sell.
+        const offers = await tx.vendorOffer.findMany({
+          where: { vendorId: adminId },
+          select: { productId: true },
+        });
+        for (const { productId } of offers) {
+          await OfferService.syncProduct(tx, productId);
         }
+        deactivatedProducts = isActive ? 0 : offers.length;
       });
 
       // The store/product lists are cached; clear so the change shows immediately.
-      if (!isActive) {
-        await CacheService.invalidatePattern("products:*");
-      }
+      await CacheService.invalidatePattern("products:*");
 
       const admin = await prisma.user.findUnique({
         where: { id: adminId },
@@ -483,14 +485,14 @@ export class AdminController {
       // Every vendor-owned order item in scope.
       const items = await prisma.orderItem.findMany({
         where: {
-          product: { ownerId: { not: null } },
+          vendorId: { not: null },
           order: orderWhere,
         },
         select: {
           subtotal: true,
           vendorDiscount: true,
           quantity: true,
-          product: { select: { ownerId: true } },
+          vendorId: true,
           order: { select: { id: true, status: true, paymentStatus: true } },
         },
       });
@@ -506,7 +508,7 @@ export class AdminController {
       const byVendor = new Map<number, Agg>();
 
       for (const item of items) {
-        const ownerId = item.product.ownerId as number;
+        const ownerId = item.vendorId as number;
         let agg = byVendor.get(ownerId);
         if (!agg) {
           agg = {
@@ -648,7 +650,7 @@ export class AdminController {
 
       const orderWhere: any = {
         status: { not: "cancelled" },
-        items: { some: { product: { ownerId: vendorId } } },
+        items: { some: { vendorId } },
       };
       if (startDate || endDate) {
         orderWhere.createdAt = {};
@@ -670,7 +672,7 @@ export class AdminController {
           createdAt: true,
           // Only this vendor's line items.
           items: {
-            where: { product: { ownerId: vendorId } },
+            where: { vendorId },
             select: {
               id: true,
               productName: true,
@@ -789,7 +791,7 @@ export class AdminController {
 
       const items = await prisma.orderItem.findMany({
         where: {
-          product: { ownerId: vendorId },
+          vendorId,
           order: {
             status: "delivered",
             paymentStatus: "paid",

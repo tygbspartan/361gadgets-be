@@ -20,17 +20,18 @@ export const getDashboardStats = async (req: Request, res: Response) => {
     // Set end date to end of day
     end.setHours(23, 59, 59, 999);
 
-    // 1. Total counts (not date-filtered). Products/discounts are owner-scoped
-    //    for vendors; brands are a shared/global catalog so they stay platform-wide.
-    const productWhere: any = { isActive: true };
+    // 1. Total counts (not date-filtered). For a vendor, "products" are the
+    //    products they actively sell (their offers) and discounts are their own;
+    //    brands are a shared/global catalog so they stay platform-wide.
     const discountWhere: any = { isActive: true };
     if (!isSuper) {
-      productWhere.ownerId = ownerId;
       discountWhere.ownerId = ownerId;
     }
 
     const [totalProducts, totalDiscounts, totalBrands] = await Promise.all([
-      prisma.product.count({ where: productWhere }),
+      isSuper
+        ? prisma.product.count({ where: { isActive: true } })
+        : prisma.vendorOffer.count({ where: { vendorId: ownerId, isActive: true, product: { isActive: true } } }),
       prisma.discount.count({ where: discountWhere }),
       prisma.brand.count({ where: { isActive: true } }),
     ]);
@@ -66,12 +67,12 @@ export const getDashboardStats = async (req: Request, res: Response) => {
 
       totalOrders = ordersInRange.length;
     } else {
-      // Vendor-scoped: only orders that contain THIS vendor's products.
+      // Vendor-scoped: only orders with lines THIS vendor sold.
       // Revenue = the vendor's share (sum of their order-item subtotals, which
       // excludes shipping and other vendors' items), excluding cancelled orders.
       const items = await prisma.orderItem.findMany({
         where: {
-          product: { ownerId },
+          vendorId: ownerId,
           order: { createdAt: { gte: start, lte: end } },
         },
         select: {

@@ -622,9 +622,9 @@ export class ReviewController {
       // Build filter
       const where: any = {};
 
-      // Vendors only see reviews on their own products.
+      // Vendors see (read-only) the reviews of products they sell.
       if (!isSuper) {
-        where.product = { ownerId: jwtPayload.userId };
+        where.product = { offers: { some: { vendorId: jwtPayload.userId } } };
       }
 
       if (isApproved !== undefined) {
@@ -732,8 +732,8 @@ export class ReviewController {
         throw new NotFoundError("Review not found");
       }
 
-      // A vendor may only moderate reviews on their own products.
-      if (!isSuper && existingReview.product?.ownerId !== jwtPayload.userId) {
+      // Only the superadmin moderates reviews (enforced by the route).
+      if (!isSuper) {
         throw new NotFoundError("Review not found");
       }
 
@@ -796,8 +796,8 @@ export class ReviewController {
         throw new NotFoundError("Review not found");
       }
 
-      // A vendor may only delete reviews on their own products.
-      if (!isSuper && review.product?.ownerId !== jwtPayload.userId) {
+      // Only the superadmin deletes reviews (enforced by the route).
+      if (!isSuper) {
         throw new NotFoundError("Review not found");
       }
 

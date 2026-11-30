@@ -106,7 +106,7 @@ async function setUpBrand(ownerId: number | null): Promise<number | null> {
   for (const [k, v] of Object.entries(fill)) {
     if (v !== undefined && isEmpty(b?.[k as keyof typeof b])) (data as Record<string, unknown>)[k] = v;
   }
-  if (ownerId) data.ownerId = ownerId;
+  // Brands are no longer owned: any vendor can sell any brand.
 
   log("\nBrand:");
   if (b) {
@@ -157,7 +157,6 @@ async function seedProducts(ownerId: number | null, brandId: number | null) {
         name: p.name,
         slug,
         sku,
-        ownerId,
         brandId,
         categoryId: cat.id,
         price: p.price,
@@ -173,6 +172,15 @@ async function seedProducts(ownerId: number | null, brandId: number | null) {
           },
         ],
         isActive: true,
+        // Sold through the vendor offer (price/stock above are its summary).
+        offers: {
+          create: {
+            vendorId: ownerId,
+            price: p.price,
+            originalPrice: p.originalPrice && p.originalPrice > p.price ? p.originalPrice : undefined,
+            stockQuantity: DEFAULT_STOCK,
+          },
+        },
         specifications: {
           create: [
             ...(p.model ? [{ key: "Model", value: p.model }] : []),
