@@ -308,3 +308,10 @@ export const updateOfferSchema = z
   .object(offerFields)
   .partial()
   .refine(wasPriceAbovePrice, { message: "The \"was\" price must be higher than the price", path: ["originalPrice"] });
+
+// ── Boosts (sponsored offers) ─────────────────────────────────────────────
+export const createBoostSchema = z.object({
+  offerId: id,
+  days: z.union([z.literal(7), z.literal(15), z.literal(30)], { error: "Choose 7, 15 or 30 days" }),
+  note: z.string().trim().max(300).optional(),
+});

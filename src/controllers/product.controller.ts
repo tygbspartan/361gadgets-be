@@ -929,6 +929,10 @@ export class ProductController {
       if (isSuperAdmin && vendorId) {
         where.offers = { some: { vendorId: parseId(vendorId, "vendorId") } };
       }
+      // ?boosted=true: products with an offer sponsored right now.
+      if (req.query.boosted === "true") {
+        where.AND = [...(where.AND ?? []), { offers: { some: { isActive: true, sponsoredUntil: { gt: new Date() } } } }];
+      }
       // Vendors only see the live catalogue.
       if (!isSuperAdmin) where.isActive = true;
 
@@ -977,9 +981,21 @@ export class ProductController {
         prisma.product.count({ where }),
       ]);
 
+      // Who is boosting each listed product right now (and until when).
+      const boosts = products.length
+        ? await prisma.vendorOffer.findMany({
+            where: { productId: { in: products.map((p) => p.id) }, isActive: true, sponsoredUntil: { gt: new Date() } },
+            select: { productId: true, sponsoredUntil: true, vendor: { select: { id: true, companyName: true } } },
+            orderBy: { sponsoredUntil: "asc" },
+          })
+        : [];
+
       const data = products.map(({ offers, ...product }) => ({
         ...parseProductArrays(ProductController.transformProductResponse(product, true)),
         myOffer: offers[0] ?? null,
+        boostedBy: boosts
+          .filter((b) => b.productId === product.id)
+          .map((b) => ({ vendorId: b.vendor.id, vendorName: b.vendor.companyName, until: b.sponsoredUntil })),
       }));
 
       return ResponseUtil.success(

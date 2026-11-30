@@ -127,6 +127,8 @@ export class OfferController {
       if (status === "hidden") where.isActive = false;
       if (status === "out_of_stock") where.stockQuantity = { lte: 0 };
       if (status === "low_stock") where.AND = [{ stockQuantity: { gt: 0 } }, { stockQuantity: { lte: 5 } }];
+      // Boosted: sponsored right now.
+      if (status === "sponsored") where.sponsoredUntil = { gt: new Date() };
 
       const [offers, total] = await Promise.all([
         prisma.vendorOffer.findMany({ where, select: MANAGE_SELECT, orderBy: { updatedAt: "desc" }, skip, take: limit }),

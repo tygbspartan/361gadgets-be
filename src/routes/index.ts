@@ -16,6 +16,8 @@ import catalogRequestRoutes from "./catalogRequest.routes";
 import addressRoutes from "./address.routes";
 import settingsRoutes from "./settings.routes";
 import offerRoutes from "./offer.routes";
+import vendorRoutes from "./vendor.routes";
+import boostRoutes from "./boost.routes";
 import { pingDatabase } from "../config/database.config";
 import { getRedisClient } from "../config/redis.config";
 import { StorageService } from "../services/storage.service";
@@ -94,5 +96,7 @@ router.use("/catalog-requests", catalogRequestRoutes);
 router.use("/addresses", addressRoutes);
 router.use("/settings", settingsRoutes);
 router.use("/offers", offerRoutes);
+router.use("/vendors", vendorRoutes);
+router.use("/boosts", boostRoutes);
 
 export default router;

@@ -26,7 +26,9 @@ import {
   UpdateProfileRequest,
   JwtPayload,
 } from "../types/auth.types";
+import { ROLES } from "../constants/roles.constants";
 import { config } from "../config/env.config";
+import { cleanMapUrl, cleanText, expandMapUrl } from "../utils/vendorProfile.util";
 
 // Where Google sign-in sends the browser back to: the storefront's handler
 // page, with the outcome (token=... or error=...) in the URL fragment.
@@ -431,6 +433,11 @@ export class AuthController {
           // Vendor (company) branding — used by the admin panel header/sidebar.
           companyName: true,
           logoUrl: true,
+          // Vendor public profile (marketplace).
+          vendorSlug: true,
+          shopAddress: true,
+          mapUrl: true,
+          isAuthorized: true,
           createdAt: true,
           updatedAt: true,
         },
@@ -536,12 +543,22 @@ export class AuthController {
         phone,
         companyName,
         logoUrl,
+        shopAddress,
+        mapUrl,
       }: UpdateProfileRequest = req.body;
+
+      // A vendor's shop address and map link (shown on their public page and
+      // offers). Ignored for other roles. The page name and "Authorised" badge
+      // are set by the superadmin only.
+      const isVendor = jwtPayload.role === ROLES.ADMIN;
+      const profile = isVendor
+        ? { shopAddress: cleanText(shopAddress, 200, "Shop address"), mapUrl: await expandMapUrl(cleanMapUrl(mapUrl)) }
+        : {};
 
       // Prisma ignores `undefined` fields, so only provided keys are updated.
       const user = await prisma.user.update({
         where: { id: jwtPayload.userId },
-        data: { firstName, lastName, phone, companyName, logoUrl },
+        data: { firstName, lastName, phone, companyName, logoUrl, ...profile },
         select: {
           id: true,
           email: true,
@@ -550,6 +567,10 @@ export class AuthController {
           phone: true,
           companyName: true,
           logoUrl: true,
+          vendorSlug: true,
+          shopAddress: true,
+          mapUrl: true,
+          isAuthorized: true,
           role: true,
           isEmailVerified: true,
           createdAt: true,

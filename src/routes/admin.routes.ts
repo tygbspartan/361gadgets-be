@@ -1,7 +1,7 @@
 import { Router } from "express";
 import { AdminController } from "../controllers/admin.controller";
 import { SettingsController } from "../controllers/settings.controller";
-import { authenticate, isSuperadmin } from "../middleware/auth.middleware";
+import { authenticate, isAdmin, isSuperadmin } from "../middleware/auth.middleware";
 import { upload, validateImageBuffer } from "../middleware/upload.middleware";
 import { validateBody } from "../middleware/validate";
 import {
@@ -54,6 +54,10 @@ router.put(
   isSuperadmin,
   AdminController.setVendorBrands,
 );
+
+// A vendor's own logo, from their Settings page (multipart/form-data, field "logo").
+router.post("/me/logo", authenticate, isAdmin, upload.single("logo"), validateImageBuffer, AdminController.uploadOwnLogo);
+router.delete("/me/logo", authenticate, isAdmin, AdminController.deleteOwnLogo);
 
 // Vendor logo upload/delete (multipart/form-data, field name: "logo")
 router.post(

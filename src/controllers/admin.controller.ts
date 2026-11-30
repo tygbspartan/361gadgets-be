@@ -6,6 +6,7 @@ import { parseId } from "../utils/parseId.util";
 import {
   BadRequestError,
   ConflictError,
+  ForbiddenError,
   NotFoundError,
 } from "../utils/customError.util";
 import { ROLES } from "../constants/roles.constants";
@@ -15,6 +16,8 @@ import { SettingsService } from "../services/settings.service";
 import { writeAudit } from "../utils/audit.util";
 import { parsePagination } from "../utils/pagination.util";
 import { OfferService } from "../services/offer.service";
+import { cleanMapUrl, cleanText, expandMapUrl, uniqueVendorSlug } from "../utils/vendorProfile.util";
+import { SlugUtil } from "../utils/slug.util";
 import { reassignBrandOwner } from "../utils/brandOwnership.util";
 import {
   CreateAdminRequest,
@@ -36,6 +39,11 @@ const ADMIN_SELECT = {
   isActive: true,
   isEmailVerified: true,
   createdById: true,
+  // Public profile (marketplace)
+  vendorSlug: true,
+  shopAddress: true,
+  mapUrl: true,
+  isAuthorized: true,
   createdAt: true,
   updatedAt: true,
 } as const;
@@ -53,8 +61,12 @@ export class AdminController {
         firstName,
         lastName,
         phone,
-        brandIds,
+        shopAddress,
+        mapUrl,
+        isAuthorized,
       }: CreateAdminRequest = req.body;
+      const cleanAddress = cleanText(shopAddress, 200, "Shop address");
+      const cleanMap = await expandMapUrl(cleanMapUrl(mapUrl));
 
       if (!email || !password) {
         throw new BadRequestError("Email and password are required");
@@ -79,36 +91,6 @@ export class AdminController {
         throw new ConflictError("A user with this email already exists");
       }
 
-      // Optional initial brand assignment. The picker only offers UNASSIGNED
-      // brands, so reject any id that's missing or already owned by a vendor.
-      let brandIdList: number[] = [];
-      if (brandIds !== undefined) {
-        if (!Array.isArray(brandIds)) {
-          throw new BadRequestError("brandIds must be an array of ids");
-        }
-        brandIdList = [
-          ...new Set(
-            brandIds
-              .map((v) => parseInt(String(v), 10))
-              .filter((n) => Number.isInteger(n) && n > 0),
-          ),
-        ];
-        if (brandIdList.length > 0) {
-          const brands = await prisma.brand.findMany({
-            where: { id: { in: brandIdList } },
-            select: { id: true, ownerId: true },
-          });
-          if (brands.length !== brandIdList.length) {
-            throw new BadRequestError("One or more brand ids do not exist");
-          }
-          if (brands.some((b) => b.ownerId != null)) {
-            throw new BadRequestError(
-              "One or more selected brands are already assigned to a vendor",
-            );
-          }
-        }
-      }
-
       const passwordHash = await AuthService.hashPassword(password);
 
       const admin = await prisma.$transaction(async (tx) => {
@@ -128,21 +110,16 @@ export class AdminController {
             isEmailVerified: true,
             isActive: true,
             createdById: jwtPayload.userId,
+            // Public profile: page name from the company name (or email).
+            vendorSlug: await uniqueVendorSlug(tx, companyName || firstName || email.split("@")[0]),
+            shopAddress: cleanAddress ?? null,
+            mapUrl: cleanMap ?? null,
+            isAuthorized: isAuthorized === true,
           },
           select: ADMIN_SELECT,
         });
-        if (brandIdList.length > 0) {
-          await tx.brand.updateMany({
-            where: { id: { in: brandIdList } },
-            data: { ownerId: created.id },
-          });
-        }
         return created;
       });
-
-      if (brandIdList.length > 0) {
-        await CacheService.invalidatePattern("brands:*");
-      }
 
       return ResponseUtil.success(
         res,
@@ -178,7 +155,7 @@ export class AdminController {
         where,
         select: {
           ...ADMIN_SELECT,
-          _count: { select: { ownedProducts: true, ownedDiscounts: true } },
+          _count: { select: { vendorOffers: true, ownedDiscounts: true } },
         },
         orderBy: { createdAt: "desc" },
       });
@@ -202,7 +179,7 @@ export class AdminController {
         where: { id: adminId, role: ROLES.ADMIN },
         select: {
           ...ADMIN_SELECT,
-          _count: { select: { ownedProducts: true, ownedDiscounts: true } },
+          _count: { select: { vendorOffers: true, ownedDiscounts: true } },
         },
       });
 
@@ -216,12 +193,18 @@ export class AdminController {
     }
   }
 
-  // Update a vendor's profile — superadmin only.
+  // Update a vendor's profile — superadmin only. Includes the public profile:
+  // page name, shop address, Google Maps link and the "Authorised" badge.
   static async updateAdmin(req: Request, res: Response, next: NextFunction) {
     try {
       const adminId = parseId(req.params.id);
-      const { companyName, logoUrl, firstName, lastName, phone }: UpdateAdminRequest =
+      const { companyName, logoUrl, firstName, lastName, phone, vendorSlug, shopAddress, mapUrl, isAuthorized }: UpdateAdminRequest =
         req.body;
+      const cleanAddress = cleanText(shopAddress, 200, "Shop address");
+      const cleanMap = await expandMapUrl(cleanMapUrl(mapUrl));
+      if (isAuthorized !== undefined && typeof isAuthorized !== "boolean") {
+        throw new BadRequestError("isAuthorized must be true or false");
+      }
 
       const existing = await prisma.user.findFirst({
         where: { id: adminId, role: ROLES.ADMIN },
@@ -231,9 +214,32 @@ export class AdminController {
         throw new NotFoundError("Vendor not found");
       }
 
+      // A new page name must be free (another vendor may not hold it).
+      let slug: string | undefined;
+      if (vendorSlug !== undefined) {
+        const wanted = String(vendorSlug ?? "").trim();
+        if (!wanted) throw new BadRequestError("The page name can't be empty.");
+        slug = SlugUtil.generateSlug(wanted);
+        const taken = await prisma.user.findFirst({
+          where: { vendorSlug: slug, id: { not: adminId } },
+          select: { id: true },
+        });
+        if (taken) throw new ConflictError(`The page name "${slug}" is already used by another vendor.`);
+      }
+
       const admin = await prisma.user.update({
         where: { id: adminId },
-        data: { companyName, logoUrl, firstName, lastName, phone },
+        data: {
+          companyName,
+          logoUrl,
+          firstName,
+          lastName,
+          phone,
+          vendorSlug: slug,
+          shopAddress: cleanAddress,
+          mapUrl: cleanMap,
+          isAuthorized,
+        },
         select: ADMIN_SELECT,
       });
 
@@ -305,6 +311,45 @@ export class AdminController {
   }
 
   // Upload / replace a vendor's logo file (Supabase Storage) — superadmin only.
+  // A vendor uploads or removes their OWN logo (Settings page). Same storage
+  // and old-file cleanup as the superadmin's upload below.
+  static async uploadOwnLogo(req: Request, res: Response, next: NextFunction) {
+    try {
+      const jwtPayload = (req as any).jwtPayload as JwtPayload;
+      if (jwtPayload.role !== ROLES.ADMIN) throw new ForbiddenError("Only vendors have a logo.");
+      if (!req.file) throw new BadRequestError("Logo file is required");
+      const me = await prisma.user.findUnique({ where: { id: jwtPayload.userId }, select: { logoUrl: true } });
+      if (me?.logoUrl) await StorageService.deleteImage(me.logoUrl);
+      const logoUrl = await StorageService.uploadImage(req.file, "vendors");
+      const updated = await prisma.user.update({
+        where: { id: jwtPayload.userId },
+        data: { logoUrl },
+        select: ADMIN_SELECT,
+      });
+      return ResponseUtil.success(res, updated, "Logo uploaded successfully");
+    } catch (error) {
+      next(error);
+    }
+  }
+
+  static async deleteOwnLogo(req: Request, res: Response, next: NextFunction) {
+    try {
+      const jwtPayload = (req as any).jwtPayload as JwtPayload;
+      if (jwtPayload.role !== ROLES.ADMIN) throw new ForbiddenError("Only vendors have a logo.");
+      const me = await prisma.user.findUnique({ where: { id: jwtPayload.userId }, select: { logoUrl: true } });
+      if (!me?.logoUrl) throw new BadRequestError("You don't have a logo to remove");
+      await StorageService.deleteImage(me.logoUrl);
+      const updated = await prisma.user.update({
+        where: { id: jwtPayload.userId },
+        data: { logoUrl: null },
+        select: ADMIN_SELECT,
+      });
+      return ResponseUtil.success(res, updated, "Logo removed");
+    } catch (error) {
+      next(error);
+    }
+  }
+
   static async uploadLogo(req: Request, res: Response, next: NextFunction) {
     try {
       const adminId = parseId(req.params.id);

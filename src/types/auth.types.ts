@@ -45,6 +45,9 @@ export interface UpdateProfileRequest {
   // Vendor (company) fields — ignored/harmless for customers.
   companyName?: string;
   logoUrl?: string;
+  // Vendor public profile (only applied for vendors).
+  shopAddress?: string | null;
+  mapUrl?: string | null;
 }
 
 export interface JwtPayload {
@@ -65,8 +68,10 @@ export interface CreateAdminRequest {
   firstName?: string;
   lastName?: string;
   phone?: string;
-  // Optional initial brand assignment (must be currently-unassigned brands).
-  brandIds?: number[];
+  // Public profile (marketplace)
+  shopAddress?: string;
+  mapUrl?: string;
+  isAuthorized?: boolean;
 }
 
 export interface UpdateAdminRequest {
@@ -75,6 +80,11 @@ export interface UpdateAdminRequest {
   firstName?: string;
   lastName?: string;
   phone?: string;
+  // Public profile (marketplace)
+  vendorSlug?: string;
+  shopAddress?: string | null;
+  mapUrl?: string | null;
+  isAuthorized?: boolean;
 }
 
 export interface SetAdminStatusRequest {
