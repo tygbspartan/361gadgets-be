@@ -594,7 +594,22 @@
       ],
       "metaTitle": "Redragon H376 Aurora Wired Gaming Headset Price in Nepal",
       "metaDescription": "Buy Redragon H376 Aurora Wired Gaming Headset in Nepal at 361 Gadgets. USB gaming headset with 7.1 surround, 3 EQ modes and a light 240 g build.",
-      "specSource": "https://redragonshop.com/products/aurora-h376"
+      "specSource": "https://redragonshop.com/products/aurora-h376",
+      "colors": [
+        {
+          "name": "White",
+          "hex": "#f2f2f0"
+        },
+        {
+          "name": "Pink",
+          "hex": "#f3c4d2"
+        },
+        {
+          "name": "Black",
+          "hex": "#1c1c1e"
+        }
+      ],
+      "colorSource": "Redragon store colour selector (aurora-h376); retailers H376WG white, H376PP pink"
     },
     {
       "name": "Redragon GB-94 Travel Laptop Backpack",
@@ -1116,7 +1131,18 @@
       ],
       "metaTitle": "Redragon K617 Fizz 60% Wired RGB Keyboard Price in Nepal",
       "metaDescription": "Buy Redragon K617 Fizz 60% Wired RGB Gaming Keyboard in Nepal at 361 Gadgets. Compact 60% wired RGB keyboard with hot-swappable red switches.",
-      "specSource": "https://redragonshop.com/products/fizz-k617-60-red-inner-mechanical-keyboard"
+      "specSource": "https://redragonshop.com/products/fizz-k617-60-red-inner-mechanical-keyboard",
+      "colors": [
+        {
+          "name": "White/Grey",
+          "hex": "#d9d9d9"
+        },
+        {
+          "name": "White/Pink",
+          "hex": "#f3c4d2"
+        }
+      ],
+      "colorSource": "Redragon store (redragonshop.com/products/small-mechanical-keyboard, 60-pink-mechanical-keyboard), Micro Center"
     },
     {
       "name": "Redragon K616 Fizz Pro RGB Mechanical Gaming Keyboard",
@@ -1160,7 +1186,22 @@
       "metaTitle": "Redragon K616 Fizz Pro Mechanical Keyboard Price in Nepal",
       "metaDescription": "Buy Redragon K616 Fizz Pro RGB Mechanical Gaming Keyboard in Nepal at 361 Gadgets. 60% tri-mode RGB keyboard with hot-swappable red switches.",
       "specSource": "redragonepal listing (no official page found)",
-      "note": "K616 not on Redragon global store; specs from Redragon Nepal listing"
+      "note": "K616 not on Redragon global store; specs from Redragon Nepal listing",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#1c1c1e"
+        },
+        {
+          "name": "White/Grey",
+          "hex": "#d9d9d9"
+        },
+        {
+          "name": "White/Pink",
+          "hex": "#f3c4d2"
+        }
+      ],
+      "colorSource": "Dangerfield (Redragon AU distributor) K616 listings: Black, White/Grey, White/Pink"
     },
     {
       "name": "Redragon K552RGB-2 Kumara Wired Mechanical Keyboard",
@@ -1258,7 +1299,18 @@
       ],
       "metaTitle": "Redragon K530 Pro Keyboard Blue Switch Price in Nepal",
       "metaDescription": "Buy Redragon K530 Draconic Pro 60% Tri-Mode Mechanical Keyboard (Blue Switch) in Nepal at 361 Gadgets. 60% tri-mode mechanical keyboard with clicky blue…",
-      "specSource": "https://redragonshop.com/products/draconic-k530-white"
+      "specSource": "https://redragonshop.com/products/draconic-k530-white",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#1c1c1e"
+        },
+        {
+          "name": "White",
+          "hex": "#f2f2f0"
+        }
+      ],
+      "colorSource": "Redragon store (draconic-k530-white-blue-switches), Micro Center (K530 Pro Black)"
     },
     {
       "name": "Redragon M607 Griffin 7200 DPI Gaming Mouse",
@@ -1965,7 +2017,22 @@
       ],
       "metaTitle": "Redragon M724 King 1K Hz Wired Gaming Mouse Price in Nepal",
       "metaDescription": "Buy Redragon M724 King 1K Hz Wired Gaming Mouse in Nepal at 361 Gadgets. Ultra-light 42 g wired gaming mouse with up to 12,400 DPI.",
-      "specSource": "redragonepal listing (no official page found)"
+      "specSource": "redragonepal listing (no official page found)",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#1c1c1e"
+        },
+        {
+          "name": "White",
+          "hex": "#f2f2f0"
+        },
+        {
+          "name": "Pink",
+          "hex": "#f3c4d2"
+        }
+      ],
+      "colorSource": "Galaxus/Digitec: M724-1K black, M724W-1K white, M724P-1K pink; Redragon store lists Pink"
     },
     {
       "name": "Redragon M612 Predator Gaming Mouse",
@@ -2016,7 +2083,18 @@
       ],
       "metaTitle": "Redragon M612 Predator Gaming Mouse Price in Nepal",
       "metaDescription": "Buy Redragon M612 Predator Gaming Mouse in Nepal at 361 Gadgets. Claw-grip gaming mouse with 11 programmable buttons and up to 8,000 DPI.",
-      "specSource": "redragonepal listing (no official page found)"
+      "specSource": "redragonepal listing (no official page found)",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#1c1c1e"
+        },
+        {
+          "name": "Grey/White",
+          "hex": "#cfd2d4"
+        }
+      ],
+      "colorSource": "Dangerfield (M612RGB black, M612WG white/grey), Best Buy Canada (Gray & White)"
     },
     {
       "name": "Redragon M923 Stealth Wireless Mouse",
@@ -2791,7 +2869,18 @@
       ],
       "metaTitle": "Redragon K530 Pro Keyboard Brown Switch Price in Nepal",
       "metaDescription": "Buy Redragon K530 Draconic Pro 60% Tri-Mode Mechanical Keyboard (Brown Switch) in Nepal at 361 Gadgets. 60% tri-mode mechanical keyboard with tactile brown…",
-      "specSource": "https://redragonshop.com/products/draconic-k530"
+      "specSource": "https://redragonshop.com/products/draconic-k530",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#1c1c1e"
+        },
+        {
+          "name": "White",
+          "hex": "#f2f2f0"
+        }
+      ],
+      "colorSource": "Redragon store (draconic-k530-white), Micro Center (K530 Pro Black Brown Switches)"
     },
     {
       "name": "Redragon G807 Saturn Wired Gamepad (Black)",
