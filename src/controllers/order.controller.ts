@@ -650,7 +650,7 @@ export class OrderController {
           customerEmail: order.shippingEmail,
           customerPhone: order.shippingPhone,
           items: order.items.map((item) => ({
-            name: item.productName,
+            name: item.colorName ? `${item.productName} (${item.colorName})` : item.productName,
             quantity: item.quantity,
             price: parseFloat(item.price.toString()),
           })),
