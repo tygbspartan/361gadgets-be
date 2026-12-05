@@ -18,6 +18,7 @@ import settingsRoutes from "./settings.routes";
 import offerRoutes from "./offer.routes";
 import vendorRoutes from "./vendor.routes";
 import boostRoutes from "./boost.routes";
+import guideRoutes from "./guide.routes";
 import { pingDatabase } from "../config/database.config";
 import { getRedisClient } from "../config/redis.config";
 import { StorageService } from "../services/storage.service";
@@ -98,5 +99,6 @@ router.use("/settings", settingsRoutes);
 router.use("/offers", offerRoutes);
 router.use("/vendors", vendorRoutes);
 router.use("/boosts", boostRoutes);
+router.use("/guides", guideRoutes);
 
 export default router;

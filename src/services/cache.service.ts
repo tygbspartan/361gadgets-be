@@ -3,13 +3,13 @@ import { getRedisClient } from "../config/redis.config";
 /*
  * The storefront (Next.js) caches catalog data for up to an hour (fetch cache
  * tag "catalog"), and its pages and sitemap are built from it. When products,
- * categories or brands change here, tell it to drop that cache so the change
+ * categories, brands or guides change here, tell it to drop that cache so the change
  * shows on the site and in the sitemap right away.
  *   STOREFRONT_REVALIDATE_URL  e.g. http://127.0.0.1:3001/api/revalidate
  *   REVALIDATE_SECRET          shared with the storefront
  * Unset (e.g. in tests) = skipped. Failures never break the write.
  */
-const CATALOG_PATTERN = /^(products|categories|brands):/;
+const CATALOG_PATTERN = /^(products|categories|brands|guides):/;
 async function notifyStorefront(): Promise<void> {
   const url = process.env.STOREFRONT_REVALIDATE_URL;
   const secret = process.env.REVALIDATE_SECRET;

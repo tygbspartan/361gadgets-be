@@ -4,7 +4,7 @@ import path from "path";
 import { config } from "../config/env.config";
 
 // Entity folders images are grouped under. Matches this repo's uploadable entities.
-export type UploadFolder = "products" | "brands" | "categories" | "hero" | "vendors";
+export type UploadFolder = "products" | "brands" | "categories" | "hero" | "vendors" | "guides";
 
 // One interface, two implementations (Supabase / local disk). Call sites only
 // ever touch the resolved `StorageService` at the bottom of this file — they
