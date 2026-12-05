@@ -37,7 +37,7 @@ import { config } from "../config/env.config";
 import { parsePagination } from "../utils/pagination.util";
 import { Prisma } from "@prisma/client";
 import { CacheService } from "../services/cache.service";
-import { OfferService, offerStock } from "../services/offer.service";
+import { OfferService, SELLABLE_OFFER, offerStock } from "../services/offer.service";
 
 // What checkout needs of an offer: price, stock (per colour) and its vendor.
 const CHECKOUT_OFFER_SELECT = {
@@ -47,6 +47,8 @@ const CHECKOUT_OFFER_SELECT = {
   stockQuantity: true,
   isActive: true,
   colorStocks: { select: { colorId: true, stockQuantity: true } },
+  // A deactivated vendor's offers can't be bought, even if already in a cart.
+  vendor: { select: { isActive: true } },
 } satisfies Prisma.VendorOfferSelect;
 
 /*
@@ -194,6 +196,7 @@ export class OrderController {
         stockQuantity: number;
         isActive: boolean;
         colorStocks: { colorId: number; stockQuantity: number }[];
+        vendor: { isActive: boolean };
       };
       type LineItem = {
         product: any;
@@ -328,7 +331,7 @@ export class OrderController {
             `Product "${item.product.name}" is no longer available`,
           );
         }
-        if (!item.offer || !item.offer.isActive) {
+        if (!item.offer || !item.offer.isActive || !item.offer.vendor.isActive) {
           throw new BadRequestError(
             `"${item.product.name}" is no longer available from this seller. Remove it or choose another offer.`,
           );
@@ -470,7 +473,8 @@ export class OrderController {
                 offerId,
                 colorId: item.color.id,
                 stockQuantity: { gte: item.quantity },
-                offer: { isActive: true },
+                // Re-checked inside the transaction: offer live, vendor active.
+                offer: SELLABLE_OFFER,
               },
               data: { stockQuantity: { decrement: item.quantity } },
             });
@@ -486,7 +490,7 @@ export class OrderController {
             });
           } else {
             const offerDec = await tx.vendorOffer.updateMany({
-              where: { id: offerId, isActive: true, stockQuantity: { gte: item.quantity } },
+              where: { id: offerId, ...SELLABLE_OFFER, stockQuantity: { gte: item.quantity } },
               data: { stockQuantity: { decrement: item.quantity } },
             });
             if (offerDec.count === 0) {

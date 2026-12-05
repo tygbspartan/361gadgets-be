@@ -5,18 +5,22 @@ import { parseId } from "../utils/parseId.util";
 import { BadRequestError, NotFoundError } from "../utils/customError.util";
 import { AddToCartRequest, UpdateCartItemRequest } from "../types/cart.types";
 import { JwtPayload } from "../types/auth.types";
-import { OfferService, PUBLIC_OFFER_SELECT, offerStock } from "../services/offer.service";
+import { OfferService, PUBLIC_OFFER_SELECT, PUBLIC_VENDOR_SELECT, offerStock } from "../services/offer.service";
 
 /*
  * Cart. Each line buys a product (and colour) from one vendor offer: price and
  * stock come from that offer. A line whose offer was removed or hidden stays
+ * (or whose vendor was deactivated) stays
  * in the cart flagged `unavailable` ("no longer available from this seller")
  * and is skipped at checkout.
  */
 
 const LINE_INCLUDE = {
   color: true,
-  offer: { select: PUBLIC_OFFER_SELECT },
+  // The vendor's account status too: a deactivated vendor's offers stop selling.
+  offer: {
+    select: { ...PUBLIC_OFFER_SELECT, vendor: { select: { ...PUBLIC_VENDOR_SELECT, isActive: true } } },
+  },
   product: {
     include: {
       images: { where: { isPrimary: true }, take: 1 },
@@ -36,7 +40,8 @@ const loadLine = (id: number) =>
  * reads product.price keeps showing what this line actually costs.
  */
 function presentLine(item: LineWithRelations) {
-  const offer = item.offer && item.offer.isActive && item.offer.vendor ? item.offer : null;
+  // Sellable = the offer is live and its vendor's account is active.
+  const offer = item.offer && item.offer.isActive && item.offer.vendor?.isActive ? item.offer : null;
   const unavailable = !offer || !item.product.isActive;
   const stock = offer ? offerStock(offer, item.colorId) : 0;
   const price = offer ? offer.price : item.product.price;
