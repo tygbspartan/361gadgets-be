@@ -1,0 +1,1764 @@
+{
+  "_readme": "Insta360 catalogue as sold by the official Nepal store insta360nepal.com: one product per bundle/kit/capacity, at that store's price on 2026-12-07 (originalPrice = its crossed-out regular price, X6 only). Specs from Insta360's online manual (onlinemanual.insta360.com), the store's own highlights and launch coverage; box contents per bundle from Insta360 stores and retailers (boxSource). Same shape as anker-products.json, plus countryOfOrigin, badges, faqs, boxSource. Categories: 'gimbal-cameras' does not exist yet (create it under Action & 360 Cameras). Products with a note need a check with the supplier before going live.",
+  "products": [
+    {
+      "name": "Insta360 Ace Pro 2 MM93 Edition",
+      "line": "insta360",
+      "model": "Ace Pro 2 MM93 Edition (Marc Márquez, dual battery)",
+      "category": "action-cameras",
+      "price": 96999,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "countryOfOrigin": "China",
+      "badges": [],
+      "shortDescription": "Ace Pro 2 8K action camera in the Marc Márquez edition, with 2 batteries, a 128GB card and helmet mounts.",
+      "description": "The MM93 Edition is the Ace Pro 2 made with MotoGP champion Marc Márquez, and the most complete way to start: it comes with two batteries, a 128GB microSD card, a helmet chin mount and two adhesive mounts, so you can film your first ride straight out of the box.\n\nThe Insta360 Ace Pro 2 is an action camera built for people who shoot in every kind of light. Its 1/1.3-inch sensor and Leica co-engineered F2.6 lens record up to 8K at 30fps, 4K at 60fps with Active HDR, and 4K at 120fps for slow motion, while PureVideo mode keeps night rides, festivals and indoor clips clean and bright.\n\nThe 2.5-inch flip-up touchscreen makes framing vlogs and selfies easy, and a small front screen shows your settings at a glance. The camera is waterproof to 12 m without a case (60 m with the Dive Case), works from -20°C to 45°C, and has wind reduction for its two microphones, so it is ready for treks, rafting, rides and rainy days.\n\nThe 1800mAh battery lasts up to 180 minutes in Endurance Mode and charges fully in about 47 minutes with a 30W charger. You also get 50MP photos with RAW, I-Log for colour grading, timelapse and starlapse, a dashcam mode, voice and gesture control, and the Insta360 app's AI editing. Records to a microSD card of up to 1TB (a 128GB card is included in this edition).",
+      "specifications": [
+        {
+          "key": "In the box",
+          "value": "Insta360 Ace Pro 2, wind guard (pre-installed), 2 batteries, standard mount, mic cap, USB-C cable, 128GB microSD card, Helmet Chin Mount 2.0, 2 flexible adhesive mounts, pre-printed Marc Márquez autograph card"
+        },
+        {
+          "key": "Sensor",
+          "value": "1/1.3-inch, 13.5 stops dynamic range"
+        },
+        {
+          "key": "Lens",
+          "value": "Leica co-engineered, F2.6, 157° field of view"
+        },
+        {
+          "key": "Video",
+          "value": "8K 30fps, 4K 60fps (Active HDR), 4K 120fps, 1080p 240fps"
+        },
+        {
+          "key": "Low light",
+          "value": "PureVideo mode up to 4K 60fps"
+        },
+        {
+          "key": "Photo",
+          "value": "50MP (8192 x 6144), JPG and DNG RAW"
+        },
+        {
+          "key": "Screens",
+          "value": "2.5-inch flip-up rear touchscreen and front status screen"
+        },
+        {
+          "key": "Waterproof",
+          "value": "12 m (39 ft) without a case, 60 m with Dive Case; IP5X dustproof"
+        },
+        {
+          "key": "Battery",
+          "value": "1800mAh removable, up to 180 min (1080p 24fps, Endurance Mode)"
+        },
+        {
+          "key": "Charging",
+          "value": "About 47 min to full with a 30W charger"
+        },
+        {
+          "key": "Storage",
+          "value": "128GB microSD card included; takes cards up to 1TB"
+        },
+        {
+          "key": "Audio",
+          "value": "2 microphones with wind reduction; pairs with Insta360 Mic Pro/Mic Air"
+        },
+        {
+          "key": "Connectivity",
+          "value": "Wi-Fi 2.4/5GHz, Bluetooth 5.2, USB-C (USB 3.0)"
+        },
+        {
+          "key": "Operating temperature",
+          "value": "-20°C to 45°C"
+        },
+        {
+          "key": "Size and weight",
+          "value": "71.9 x 52.2 x 38 mm, about 182 g"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What is the MM93 Edition?",
+          "answer": "A special edition of the Ace Pro 2 made with MotoGP rider Marc Márquez (#93). The camera is the same; the box adds a second battery, a 128GB microSD card, a helmet chin mount, two adhesive mounts and an autograph card."
+        },
+        {
+          "question": "Is the Insta360 Ace Pro 2 waterproof?",
+          "answer": "Yes. The camera itself is waterproof to 12 m (39 ft) with no case, which covers swimming, rafting and rain. For diving deeper, use the Insta360 Dive Case, rated to 60 m."
+        },
+        {
+          "question": "How long does the battery last?",
+          "answer": "Up to 180 minutes in Endurance Mode at 1080p 24fps. Expect less at 8K or 4K 120fps. The battery is removable, so you can carry a spare."
+        }
+      ],
+      "metaTitle": "Insta360 Ace Pro 2 MM93 Edition Price in Nepal",
+      "metaDescription": "Buy the Insta360 Ace Pro 2 MM93 Edition in Nepal at 361 Gadgets. 8K action camera with 2 batteries, a 128GB card and helmet mounts.",
+      "colors": [
+        {
+          "name": "Midnight Black",
+          "hex": "#1c1c1e"
+        }
+      ],
+      "colorSource": "Insta360 online manual: Midnight Black (standard). An Arctic White limited edition exists; add it only if you stock it.",
+      "specSource": "https://onlinemanual.insta360.com/acepro2/en-us/specs/hardware and /specs/shooting",
+      "boxSource": "Insta360 UK store and Amazon UK listing for the MM93 Edition",
+      "priceSource": "insta360nepal.com (official Nepal store), prices read 2026-12-07: Rs 96,999."
+    },
+    {
+      "name": "Insta360 Ace Pro 2 Flash Print Bundle",
+      "line": "insta360",
+      "model": "Ace Pro 2 Flash Print Bundle",
+      "category": "action-cameras",
+      "price": 103999,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "countryOfOrigin": "China",
+      "badges": [],
+      "shortDescription": "Ace Pro 2 with a pocket photo printer, Xplorer grip kit, flip screen hood and leather case.",
+      "description": "The Flash Print Bundle turns the Ace Pro 2 into an instant camera: it comes with a pocket printer that prints photos straight from the camera, plus the Xplorer Grip Pro kit for a proper camera-style hold, a flip screen hood for sunny days and a classic leather case.\n\nThe Insta360 Ace Pro 2 is an action camera built for people who shoot in every kind of light. Its 1/1.3-inch sensor and Leica co-engineered F2.6 lens record up to 8K at 30fps, 4K at 60fps with Active HDR, and 4K at 120fps for slow motion, while PureVideo mode keeps night rides, festivals and indoor clips clean and bright.\n\nThe 2.5-inch flip-up touchscreen makes framing vlogs and selfies easy, and a small front screen shows your settings at a glance. The camera is waterproof to 12 m without a case (60 m with the Dive Case), works from -20°C to 45°C, and has wind reduction for its two microphones, so it is ready for treks, rafting, rides and rainy days.\n\nThe 1800mAh battery lasts up to 180 minutes in Endurance Mode and charges fully in about 47 minutes with a 30W charger. You also get 50MP photos with RAW, I-Log for colour grading, timelapse and starlapse, a dashcam mode, voice and gesture control, and the Insta360 app's AI editing. Records to a microSD card of up to 1TB (UHS-I, V30 or faster; not included).",
+      "specifications": [
+        {
+          "key": "In the box",
+          "value": "Insta360 Ace Pro 2, wind guard (pre-installed), 2 batteries, standard mount, mic cap, USB-C cable, Xplorer Grip Pro Kit, Pocket Printer, Flip Screen Hood, Classic Leather Case"
+        },
+        {
+          "key": "Sensor",
+          "value": "1/1.3-inch, 13.5 stops dynamic range"
+        },
+        {
+          "key": "Lens",
+          "value": "Leica co-engineered, F2.6, 157° field of view"
+        },
+        {
+          "key": "Video",
+          "value": "8K 30fps, 4K 60fps (Active HDR), 4K 120fps, 1080p 240fps"
+        },
+        {
+          "key": "Low light",
+          "value": "PureVideo mode up to 4K 60fps"
+        },
+        {
+          "key": "Photo",
+          "value": "50MP (8192 x 6144), JPG and DNG RAW"
+        },
+        {
+          "key": "Screens",
+          "value": "2.5-inch flip-up rear touchscreen and front status screen"
+        },
+        {
+          "key": "Waterproof",
+          "value": "12 m (39 ft) without a case, 60 m with Dive Case; IP5X dustproof"
+        },
+        {
+          "key": "Battery",
+          "value": "1800mAh removable, up to 180 min (1080p 24fps, Endurance Mode)"
+        },
+        {
+          "key": "Charging",
+          "value": "About 47 min to full with a 30W charger"
+        },
+        {
+          "key": "Storage",
+          "value": "microSD up to 1TB (UHS-I V30 or faster, not included)"
+        },
+        {
+          "key": "Audio",
+          "value": "2 microphones with wind reduction; pairs with Insta360 Mic Pro/Mic Air"
+        },
+        {
+          "key": "Connectivity",
+          "value": "Wi-Fi 2.4/5GHz, Bluetooth 5.2, USB-C (USB 3.0)"
+        },
+        {
+          "key": "Operating temperature",
+          "value": "-20°C to 45°C"
+        },
+        {
+          "key": "Size and weight",
+          "value": "71.9 x 52.2 x 38 mm, about 182 g"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What can the pocket printer do?",
+          "answer": "It prints photos from the Ace Pro 2 on the spot, like an instant camera, so you can hand out prints on trips and at events."
+        },
+        {
+          "question": "Is the Insta360 Ace Pro 2 waterproof?",
+          "answer": "Yes. The camera itself is waterproof to 12 m (39 ft) with no case, which covers swimming, rafting and rain. For diving deeper, use the Insta360 Dive Case, rated to 60 m."
+        },
+        {
+          "question": "Does the Ace Pro 2 come with a memory card?",
+          "answer": "No. It has no built-in storage, so you need a microSD card up to 1TB rated UHS-I, V30 or faster. A 128GB card holds a few hours of 4K footage."
+        },
+        {
+          "question": "How long does the battery last?",
+          "answer": "Up to 180 minutes in Endurance Mode at 1080p 24fps. Expect less at 8K or 4K 120fps. The battery is removable, so you can carry a spare."
+        }
+      ],
+      "metaTitle": "Insta360 Ace Pro 2 Flash Print Bundle Price in Nepal",
+      "metaDescription": "Buy the Insta360 Ace Pro 2 Flash Print Bundle in Nepal at 361 Gadgets. 8K action camera with a pocket photo printer, grip kit and leather case.",
+      "colors": [
+        {
+          "name": "Midnight Black",
+          "hex": "#1c1c1e"
+        }
+      ],
+      "colorSource": "Insta360 online manual: Midnight Black (standard). An Arctic White limited edition exists; add it only if you stock it.",
+      "specSource": "https://onlinemanual.insta360.com/acepro2/en-us/specs/hardware and /specs/shooting",
+      "boxSource": "Insta360 launch announcement (PR Newswire) and Insta360 store, Ace Pro 2 Xplorer & Videography Bundles",
+      "priceSource": "insta360nepal.com (official Nepal store), prices read 2026-12-07: Rs 1,03,999."
+    },
+    {
+      "name": "Insta360 Ace Pro 2 Videography Bundle Limited Edition",
+      "line": "insta360",
+      "model": "Ace Pro 2 Videography Bundle (Limited Edition)",
+      "category": "action-cameras",
+      "price": 104999,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "countryOfOrigin": "China",
+      "badges": [],
+      "shortDescription": "Ace Pro 2 with the Xplorer grip kit, flip screen hood, Cinematic Lens and Black Mist filter for a film look.",
+      "description": "The Videography Bundle (Limited Edition) is for creators who want a more cinematic look from a small camera. It adds the Xplorer Grip Pro kit for a steady, camera-style hold, a flip screen hood, the Cinematic Lens and a Black Mist filter that softens highlights for a film-like feel.\n\nThe Insta360 Ace Pro 2 is an action camera built for people who shoot in every kind of light. Its 1/1.3-inch sensor and Leica co-engineered F2.6 lens record up to 8K at 30fps, 4K at 60fps with Active HDR, and 4K at 120fps for slow motion, while PureVideo mode keeps night rides, festivals and indoor clips clean and bright.\n\nThe 2.5-inch flip-up touchscreen makes framing vlogs and selfies easy, and a small front screen shows your settings at a glance. The camera is waterproof to 12 m without a case (60 m with the Dive Case), works from -20°C to 45°C, and has wind reduction for its two microphones, so it is ready for treks, rafting, rides and rainy days.\n\nThe 1800mAh battery lasts up to 180 minutes in Endurance Mode and charges fully in about 47 minutes with a 30W charger. You also get 50MP photos with RAW, I-Log for colour grading, timelapse and starlapse, a dashcam mode, voice and gesture control, and the Insta360 app's AI editing. Records to a microSD card of up to 1TB (UHS-I, V30 or faster; not included).",
+      "specifications": [
+        {
+          "key": "In the box",
+          "value": "Insta360 Ace Pro 2, wind guard (pre-installed), 2 batteries, standard mount, mic cap, USB-C cable, Xplorer Grip Pro Kit, Flip Screen Hood, Cinematic Lens, Black Mist Filter"
+        },
+        {
+          "key": "Sensor",
+          "value": "1/1.3-inch, 13.5 stops dynamic range"
+        },
+        {
+          "key": "Lens",
+          "value": "Leica co-engineered, F2.6, 157° field of view"
+        },
+        {
+          "key": "Video",
+          "value": "8K 30fps, 4K 60fps (Active HDR), 4K 120fps, 1080p 240fps"
+        },
+        {
+          "key": "Low light",
+          "value": "PureVideo mode up to 4K 60fps"
+        },
+        {
+          "key": "Photo",
+          "value": "50MP (8192 x 6144), JPG and DNG RAW"
+        },
+        {
+          "key": "Screens",
+          "value": "2.5-inch flip-up rear touchscreen and front status screen"
+        },
+        {
+          "key": "Waterproof",
+          "value": "12 m (39 ft) without a case, 60 m with Dive Case; IP5X dustproof"
+        },
+        {
+          "key": "Battery",
+          "value": "1800mAh removable, up to 180 min (1080p 24fps, Endurance Mode)"
+        },
+        {
+          "key": "Charging",
+          "value": "About 47 min to full with a 30W charger"
+        },
+        {
+          "key": "Storage",
+          "value": "microSD up to 1TB (UHS-I V30 or faster, not included)"
+        },
+        {
+          "key": "Audio",
+          "value": "2 microphones with wind reduction; pairs with Insta360 Mic Pro/Mic Air"
+        },
+        {
+          "key": "Connectivity",
+          "value": "Wi-Fi 2.4/5GHz, Bluetooth 5.2, USB-C (USB 3.0)"
+        },
+        {
+          "key": "Operating temperature",
+          "value": "-20°C to 45°C"
+        },
+        {
+          "key": "Size and weight",
+          "value": "71.9 x 52.2 x 38 mm, about 182 g"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is the Insta360 Ace Pro 2 waterproof?",
+          "answer": "Yes. The camera itself is waterproof to 12 m (39 ft) with no case, which covers swimming, rafting and rain. For diving deeper, use the Insta360 Dive Case, rated to 60 m."
+        },
+        {
+          "question": "Does the Ace Pro 2 come with a memory card?",
+          "answer": "No. It has no built-in storage, so you need a microSD card up to 1TB rated UHS-I, V30 or faster. A 128GB card holds a few hours of 4K footage."
+        },
+        {
+          "question": "How long does the battery last?",
+          "answer": "Up to 180 minutes in Endurance Mode at 1080p 24fps. Expect less at 8K or 4K 120fps. The battery is removable, so you can carry a spare."
+        }
+      ],
+      "metaTitle": "Insta360 Ace Pro 2 Videography Bundle Limited Edition",
+      "metaDescription": "Buy the Insta360 Ace Pro 2 Videography Bundle Limited Edition in Nepal at 361 Gadgets. 8K action camera with a Cinematic Lens, Black Mist filter and grip kit.",
+      "colors": [
+        {
+          "name": "Midnight Black",
+          "hex": "#1c1c1e"
+        }
+      ],
+      "colorSource": "Insta360 online manual: Midnight Black (standard). An Arctic White limited edition exists; add it only if you stock it.",
+      "specSource": "https://onlinemanual.insta360.com/acepro2/en-us/specs/hardware and /specs/shooting",
+      "boxSource": "Insta360 launch announcement and Insta360 store (store listing adds the Black Mist Filter)",
+      "priceSource": "insta360nepal.com (official Nepal store), prices read 2026-12-07: Rs 1,04,999.",
+      "note": "Launch coverage lists the grip kit, hood and Cinematic Lens; Insta360's store also lists a Black Mist Filter. Confirm the box with your supplier."
+    },
+    {
+      "name": "Insta360 Ace Pro 2 Ultimate Videography Bundle",
+      "line": "insta360",
+      "model": "Ace Pro 2 Ultimate Videography Bundle",
+      "category": "action-cameras",
+      "price": 139599,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "countryOfOrigin": "China",
+      "badges": [],
+      "shortDescription": "Ace Pro 2 with three add-on lenses (Cinematic, Close-Up, Ultra Wide), the Xplorer grip kit and flip screen hood.",
+      "description": "The Ultimate Videography Bundle is the full creator kit. Along with the Xplorer Grip Pro kit and flip screen hood, it includes three add-on lenses: the Cinematic Lens for a film look, the Close-Up Lens for food, products and details, and the Ultra Wide Lens for big landscapes and tight spaces.\n\nThe Insta360 Ace Pro 2 is an action camera built for people who shoot in every kind of light. Its 1/1.3-inch sensor and Leica co-engineered F2.6 lens record up to 8K at 30fps, 4K at 60fps with Active HDR, and 4K at 120fps for slow motion, while PureVideo mode keeps night rides, festivals and indoor clips clean and bright.\n\nThe 2.5-inch flip-up touchscreen makes framing vlogs and selfies easy, and a small front screen shows your settings at a glance. The camera is waterproof to 12 m without a case (60 m with the Dive Case), works from -20°C to 45°C, and has wind reduction for its two microphones, so it is ready for treks, rafting, rides and rainy days.\n\nThe 1800mAh battery lasts up to 180 minutes in Endurance Mode and charges fully in about 47 minutes with a 30W charger. You also get 50MP photos with RAW, I-Log for colour grading, timelapse and starlapse, a dashcam mode, voice and gesture control, and the Insta360 app's AI editing. Records to a microSD card of up to 1TB (UHS-I, V30 or faster; not included).",
+      "specifications": [
+        {
+          "key": "In the box",
+          "value": "Insta360 Ace Pro 2, wind guard (pre-installed), 2 batteries, standard mount, mic cap, USB-C cable, Xplorer Grip Pro Kit, Flip Screen Hood, Cinematic Lens, Close-Up Lens, Ultra Wide Lens"
+        },
+        {
+          "key": "Sensor",
+          "value": "1/1.3-inch, 13.5 stops dynamic range"
+        },
+        {
+          "key": "Lens",
+          "value": "Leica co-engineered, F2.6, 157° field of view"
+        },
+        {
+          "key": "Video",
+          "value": "8K 30fps, 4K 60fps (Active HDR), 4K 120fps, 1080p 240fps"
+        },
+        {
+          "key": "Low light",
+          "value": "PureVideo mode up to 4K 60fps"
+        },
+        {
+          "key": "Photo",
+          "value": "50MP (8192 x 6144), JPG and DNG RAW"
+        },
+        {
+          "key": "Screens",
+          "value": "2.5-inch flip-up rear touchscreen and front status screen"
+        },
+        {
+          "key": "Waterproof",
+          "value": "12 m (39 ft) without a case, 60 m with Dive Case; IP5X dustproof"
+        },
+        {
+          "key": "Battery",
+          "value": "1800mAh removable, up to 180 min (1080p 24fps, Endurance Mode)"
+        },
+        {
+          "key": "Charging",
+          "value": "About 47 min to full with a 30W charger"
+        },
+        {
+          "key": "Storage",
+          "value": "microSD up to 1TB (UHS-I V30 or faster, not included)"
+        },
+        {
+          "key": "Audio",
+          "value": "2 microphones with wind reduction; pairs with Insta360 Mic Pro/Mic Air"
+        },
+        {
+          "key": "Connectivity",
+          "value": "Wi-Fi 2.4/5GHz, Bluetooth 5.2, USB-C (USB 3.0)"
+        },
+        {
+          "key": "Operating temperature",
+          "value": "-20°C to 45°C"
+        },
+        {
+          "key": "Size and weight",
+          "value": "71.9 x 52.2 x 38 mm, about 182 g"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is the Insta360 Ace Pro 2 waterproof?",
+          "answer": "Yes. The camera itself is waterproof to 12 m (39 ft) with no case, which covers swimming, rafting and rain. For diving deeper, use the Insta360 Dive Case, rated to 60 m."
+        },
+        {
+          "question": "Does the Ace Pro 2 come with a memory card?",
+          "answer": "No. It has no built-in storage, so you need a microSD card up to 1TB rated UHS-I, V30 or faster. A 128GB card holds a few hours of 4K footage."
+        },
+        {
+          "question": "How long does the battery last?",
+          "answer": "Up to 180 minutes in Endurance Mode at 1080p 24fps. Expect less at 8K or 4K 120fps. The battery is removable, so you can carry a spare."
+        }
+      ],
+      "metaTitle": "Insta360 Ace Pro 2 Ultimate Videography Bundle in Nepal",
+      "metaDescription": "Buy the Insta360 Ace Pro 2 Ultimate Videography Bundle in Nepal at 361 Gadgets. 8K action camera with Cinematic, Close-Up and Ultra Wide lenses and grip kit.",
+      "colors": [
+        {
+          "name": "Midnight Black",
+          "hex": "#1c1c1e"
+        }
+      ],
+      "colorSource": "Insta360 online manual: Midnight Black (standard). An Arctic White limited edition exists; add it only if you stock it.",
+      "specSource": "https://onlinemanual.insta360.com/acepro2/en-us/specs/hardware and /specs/shooting",
+      "boxSource": "Insta360 launch announcement and Canon Rumors coverage of the videography bundles",
+      "priceSource": "insta360nepal.com (official Nepal store), prices read 2026-12-07: Rs 1,39,599."
+    },
+    {
+      "name": "Insta360 X6 Standard Bundle",
+      "line": "insta360",
+      "model": "X6 Standard Bundle",
+      "category": "360-cameras",
+      "price": 129999,
+      "originalPrice": 130699,
+      "warranty": "1 year",
+      "countryOfOrigin": "China",
+      "badges": [
+        "New"
+      ],
+      "shortDescription": "Flagship 8K 360 camera with two 1/1.1-inch sensors, 8K 50fps, Dolby Vision and 47GB built in.",
+      "description": "The Standard Bundle is the X6 on its own with one Xtreme Battery, for people who already have a selfie stick and mounts, or want to pick their own accessories.\n\nThe Insta360 X6 records everything around you in 360 degrees, so you never miss the shot: film first, then choose the angle later in the Insta360 app. Two large 1/1.1-inch sensors capture 8K 360 video at up to 50fps, with 10-bit colour, in-camera Dolby Vision and I-Log, and PureVideo for clean footage after dark.\n\nIt also works as a normal camera. Single-lens mode records flat video up to 5K 60fps and 4K slow motion, and InstaFrame 2.0 tracks people, pets and vehicles to give you a ready-to-share flat 4K clip alongside the 360 file. With an invisible selfie stick (sold separately) you get the famous drone-like third-person view on treks, rides and trips.\n\nThe X6 is waterproof to 20 m without a case and dustproof (IP6X), with a 2.32-inch OLED screen that stays readable in sun. The 2600mAh battery records about 140 minutes of 8K 30fps and charges fully in about 35 minutes. It has 64GB built in (47GB usable) plus a microSD slot up to 1TB, Wi-Fi 6 for fast transfers, and connects two Insta360 Mic Pro or Mic Air microphones directly.",
+      "specifications": [
+        {
+          "key": "In the box",
+          "value": "Insta360 X6, Xtreme Battery (2600mAh), USB-C cable, protective pouch"
+        },
+        {
+          "key": "Sensors",
+          "value": "2 x 1/1.1-inch"
+        },
+        {
+          "key": "Aperture",
+          "value": "F2.0"
+        },
+        {
+          "key": "360 video",
+          "value": "8K up to 50fps, 6K up to 60fps; 10-bit, Dolby Vision, I-Log"
+        },
+        {
+          "key": "Single-lens video",
+          "value": "Up to 5K 60fps; 4K 120fps slow motion"
+        },
+        {
+          "key": "Photo",
+          "value": "120MP 360 photos"
+        },
+        {
+          "key": "Screen",
+          "value": "2.32-inch OLED touchscreen"
+        },
+        {
+          "key": "Waterproof",
+          "value": "20 m (66 ft) without a case, 60 m with Dive Case; IP6X dustproof"
+        },
+        {
+          "key": "Battery",
+          "value": "2600mAh, about 140 min at 8K 30fps"
+        },
+        {
+          "key": "Charging",
+          "value": "About 35 min to full with a 30W charger"
+        },
+        {
+          "key": "Storage",
+          "value": "64GB built in (47GB usable) + microSD up to 1TB"
+        },
+        {
+          "key": "Audio",
+          "value": "Windproof 360 microphones; direct connect for 2 Insta360 Mic Pro/Mic Air"
+        },
+        {
+          "key": "Connectivity",
+          "value": "Wi-Fi 6, Bluetooth 5.3, USB-C (USB 3.1)"
+        },
+        {
+          "key": "Operating temperature",
+          "value": "-20°C to 40°C"
+        },
+        {
+          "key": "Size and weight",
+          "value": "50 x 100 x 40 mm, about 196 g"
+        },
+        {
+          "key": "Lenses",
+          "value": "Replaceable lenses"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What is the difference between 360 and single-lens mode?",
+          "answer": "360 mode records all directions at once, so you choose the angle later in the Insta360 app. Single-lens mode uses one lens like a normal action camera and gives you a flat video straight away, up to 5K 60fps."
+        },
+        {
+          "question": "Do I need a memory card for the Insta360 X6?",
+          "answer": "Not to start. It has 64GB built in (47GB usable). For long trips add a microSD card up to 1TB, rated UHS-I, V30 or faster."
+        },
+        {
+          "question": "Is the Insta360 X6 waterproof?",
+          "answer": "Yes, to 20 m without a case. For diving deeper, use the Insta360 Invisible Dive Case, rated to 60 m."
+        },
+        {
+          "question": "Is the invisible selfie stick included?",
+          "answer": "Not in the Standard Bundle. Any Insta360 invisible selfie stick works, and it disappears from the 360 footage automatically."
+        }
+      ],
+      "metaTitle": "Insta360 X6 Standard Bundle Price in Nepal",
+      "metaDescription": "Buy the Insta360 X6 Standard Bundle in Nepal at 361 Gadgets. Flagship 8K 360 camera with two 1/1.1-inch sensors, Dolby Vision and 47GB built in.",
+      "colors": [
+        {
+          "name": "Midnight Black",
+          "hex": "#1c1c1e"
+        }
+      ],
+      "colorSource": "Insta360 online manual X6 hardware specs: Midnight Black and Arctic White (both released 2026-08-12).",
+      "specSource": "https://onlinemanual.insta360.com/x6/en-us/specs/hardware; video modes from DPReview, Digital Camera World and Tom's Guide launch coverage",
+      "boxSource": "Insta360 Malaysia and New Zealand stores; UK retailers (some regions add a lens cap)",
+      "priceSource": "insta360nepal.com (official Nepal store), prices read 2026-12-07: Rs 1,29,999 (regular Rs 1,30,699).",
+      "note": "Box contents vary by region; confirm with your supplier."
+    },
+    {
+      "name": "Insta360 X6 Essentials Bundle",
+      "line": "insta360",
+      "model": "X6 Essentials Bundle",
+      "category": "360-cameras",
+      "price": 141999,
+      "originalPrice": 142299,
+      "warranty": "1 year",
+      "countryOfOrigin": "China",
+      "badges": [
+        "New"
+      ],
+      "shortDescription": "Flagship 8K 360 camera with two 1/1.1-inch sensors, 8K 50fps, Dolby Vision and 47GB built in, with a second battery, fast charge case and invisible selfie stick.",
+      "description": "The Essentials Bundle has everything most people buy anyway: a second Xtreme Battery and the Utility Fast Charge Case to charge both on the go, the 114 cm invisible selfie stick for the drone-like third-person view, and a lens cap.\n\nThe Insta360 X6 records everything around you in 360 degrees, so you never miss the shot: film first, then choose the angle later in the Insta360 app. Two large 1/1.1-inch sensors capture 8K 360 video at up to 50fps, with 10-bit colour, in-camera Dolby Vision and I-Log, and PureVideo for clean footage after dark.\n\nIt also works as a normal camera. Single-lens mode records flat video up to 5K 60fps and 4K slow motion, and InstaFrame 2.0 tracks people, pets and vehicles to give you a ready-to-share flat 4K clip alongside the 360 file. With the included invisible selfie stick you get the famous drone-like third-person view on treks, rides and trips.\n\nThe X6 is waterproof to 20 m without a case and dustproof (IP6X), with a 2.32-inch OLED screen that stays readable in sun. The 2600mAh battery records about 140 minutes of 8K 30fps and charges fully in about 35 minutes. It has 64GB built in (47GB usable) plus a microSD slot up to 1TB, Wi-Fi 6 for fast transfers, and connects two Insta360 Mic Pro or Mic Air microphones directly.",
+      "specifications": [
+        {
+          "key": "In the box",
+          "value": "Insta360 X6, 2 Xtreme Batteries, Utility Fast Charge Case, 114 cm Invisible Selfie Stick, lens cap, USB-C cable, protective pouch, lens cloth"
+        },
+        {
+          "key": "Sensors",
+          "value": "2 x 1/1.1-inch"
+        },
+        {
+          "key": "Aperture",
+          "value": "F2.0"
+        },
+        {
+          "key": "360 video",
+          "value": "8K up to 50fps, 6K up to 60fps; 10-bit, Dolby Vision, I-Log"
+        },
+        {
+          "key": "Single-lens video",
+          "value": "Up to 5K 60fps; 4K 120fps slow motion"
+        },
+        {
+          "key": "Photo",
+          "value": "120MP 360 photos"
+        },
+        {
+          "key": "Screen",
+          "value": "2.32-inch OLED touchscreen"
+        },
+        {
+          "key": "Waterproof",
+          "value": "20 m (66 ft) without a case, 60 m with Dive Case; IP6X dustproof"
+        },
+        {
+          "key": "Battery",
+          "value": "2600mAh, about 140 min at 8K 30fps"
+        },
+        {
+          "key": "Charging",
+          "value": "About 35 min to full with a 30W charger"
+        },
+        {
+          "key": "Storage",
+          "value": "64GB built in (47GB usable) + microSD up to 1TB"
+        },
+        {
+          "key": "Audio",
+          "value": "Windproof 360 microphones; direct connect for 2 Insta360 Mic Pro/Mic Air"
+        },
+        {
+          "key": "Connectivity",
+          "value": "Wi-Fi 6, Bluetooth 5.3, USB-C (USB 3.1)"
+        },
+        {
+          "key": "Operating temperature",
+          "value": "-20°C to 40°C"
+        },
+        {
+          "key": "Size and weight",
+          "value": "50 x 100 x 40 mm, about 196 g"
+        },
+        {
+          "key": "Lenses",
+          "value": "Replaceable lenses"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is the invisible selfie stick included?",
+          "answer": "Yes, the Essentials Bundle includes the 114 cm Invisible Selfie Stick, which disappears from your 360 footage automatically."
+        },
+        {
+          "question": "What is the difference between 360 and single-lens mode?",
+          "answer": "360 mode records all directions at once, so you choose the angle later in the Insta360 app. Single-lens mode uses one lens like a normal action camera and gives you a flat video straight away, up to 5K 60fps."
+        },
+        {
+          "question": "Do I need a memory card for the Insta360 X6?",
+          "answer": "Not to start. It has 64GB built in (47GB usable). For long trips add a microSD card up to 1TB, rated UHS-I, V30 or faster."
+        },
+        {
+          "question": "Is the Insta360 X6 waterproof?",
+          "answer": "Yes, to 20 m without a case. For diving deeper, use the Insta360 Invisible Dive Case, rated to 60 m."
+        }
+      ],
+      "metaTitle": "Insta360 X6 Essentials Bundle Price in Nepal",
+      "metaDescription": "Buy the Insta360 X6 Essentials Bundle in Nepal at 361 Gadgets. 8K 360 camera with 2 batteries, a fast charge case and invisible selfie stick.",
+      "colors": [
+        {
+          "name": "Midnight Black",
+          "hex": "#1c1c1e"
+        }
+      ],
+      "colorSource": "Insta360 online manual X6 hardware specs: Midnight Black and Arctic White (both released 2026-08-12).",
+      "specSource": "https://onlinemanual.insta360.com/x6/en-us/specs/hardware; video modes from DPReview, Digital Camera World and Tom's Guide launch coverage",
+      "boxSource": "Insta360 India store and Amazon listing for the X6 Essentials Bundle",
+      "priceSource": "insta360nepal.com (official Nepal store), prices read 2026-12-07: Rs 1,41,999 (regular Rs 1,42,299)."
+    },
+    {
+      "name": "Insta360 X6 Travel Bundle",
+      "line": "insta360",
+      "model": "X6 Travel Bundle",
+      "category": "360-cameras",
+      "price": 139499,
+      "originalPrice": 139800,
+      "warranty": "1 year",
+      "countryOfOrigin": "China",
+      "badges": [
+        "New"
+      ],
+      "shortDescription": "Flagship 8K 360 camera with two 1/1.1-inch sensors, 8K 50fps, Dolby Vision and 47GB built in, with a pocket folding selfie stick, remote and protective case.",
+      "description": "The Travel Bundle is built to pack light: a folding invisible selfie stick that fits in a pocket, a remote to start and stop recording from the stick, and a protective case for the camera.\n\nThe Insta360 X6 records everything around you in 360 degrees, so you never miss the shot: film first, then choose the angle later in the Insta360 app. Two large 1/1.1-inch sensors capture 8K 360 video at up to 50fps, with 10-bit colour, in-camera Dolby Vision and I-Log, and PureVideo for clean footage after dark.\n\nIt also works as a normal camera. Single-lens mode records flat video up to 5K 60fps and 4K slow motion, and InstaFrame 2.0 tracks people, pets and vehicles to give you a ready-to-share flat 4K clip alongside the 360 file. With the included folding invisible selfie stick you get the famous drone-like third-person view on treks, rides and trips.\n\nThe X6 is waterproof to 20 m without a case and dustproof (IP6X), with a 2.32-inch OLED screen that stays readable in sun. The 2600mAh battery records about 140 minutes of 8K 30fps and charges fully in about 35 minutes. It has 64GB built in (47GB usable) plus a microSD slot up to 1TB, Wi-Fi 6 for fast transfers, and connects two Insta360 Mic Pro or Mic Air microphones directly.",
+      "specifications": [
+        {
+          "key": "In the box",
+          "value": "Insta360 X6, Xtreme Battery (2600mAh), USB-C cable, protective pouch, pocket folding invisible selfie stick, remote, camera protective case"
+        },
+        {
+          "key": "Sensors",
+          "value": "2 x 1/1.1-inch"
+        },
+        {
+          "key": "Aperture",
+          "value": "F2.0"
+        },
+        {
+          "key": "360 video",
+          "value": "8K up to 50fps, 6K up to 60fps; 10-bit, Dolby Vision, I-Log"
+        },
+        {
+          "key": "Single-lens video",
+          "value": "Up to 5K 60fps; 4K 120fps slow motion"
+        },
+        {
+          "key": "Photo",
+          "value": "120MP 360 photos"
+        },
+        {
+          "key": "Screen",
+          "value": "2.32-inch OLED touchscreen"
+        },
+        {
+          "key": "Waterproof",
+          "value": "20 m (66 ft) without a case, 60 m with Dive Case; IP6X dustproof"
+        },
+        {
+          "key": "Battery",
+          "value": "2600mAh, about 140 min at 8K 30fps"
+        },
+        {
+          "key": "Charging",
+          "value": "About 35 min to full with a 30W charger"
+        },
+        {
+          "key": "Storage",
+          "value": "64GB built in (47GB usable) + microSD up to 1TB"
+        },
+        {
+          "key": "Audio",
+          "value": "Windproof 360 microphones; direct connect for 2 Insta360 Mic Pro/Mic Air"
+        },
+        {
+          "key": "Connectivity",
+          "value": "Wi-Fi 6, Bluetooth 5.3, USB-C (USB 3.1)"
+        },
+        {
+          "key": "Operating temperature",
+          "value": "-20°C to 40°C"
+        },
+        {
+          "key": "Size and weight",
+          "value": "50 x 100 x 40 mm, about 196 g"
+        },
+        {
+          "key": "Lenses",
+          "value": "Replaceable lenses"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What is the difference between 360 and single-lens mode?",
+          "answer": "360 mode records all directions at once, so you choose the angle later in the Insta360 app. Single-lens mode uses one lens like a normal action camera and gives you a flat video straight away, up to 5K 60fps."
+        },
+        {
+          "question": "Do I need a memory card for the Insta360 X6?",
+          "answer": "Not to start. It has 64GB built in (47GB usable). For long trips add a microSD card up to 1TB, rated UHS-I, V30 or faster."
+        },
+        {
+          "question": "Is the Insta360 X6 waterproof?",
+          "answer": "Yes, to 20 m without a case. For diving deeper, use the Insta360 Invisible Dive Case, rated to 60 m."
+        }
+      ],
+      "metaTitle": "Insta360 X6 Travel Bundle Price in Nepal",
+      "metaDescription": "Buy the Insta360 X6 Travel Bundle in Nepal at 361 Gadgets. 8K 360 camera with a pocket folding selfie stick, remote and protective case.",
+      "colors": [
+        {
+          "name": "Midnight Black",
+          "hex": "#1c1c1e"
+        }
+      ],
+      "colorSource": "Insta360 online manual X6 hardware specs: Midnight Black and Arctic White (both released 2026-08-12).",
+      "specSource": "https://onlinemanual.insta360.com/x6/en-us/specs/hardware; video modes from DPReview, Digital Camera World and Tom's Guide launch coverage",
+      "boxSource": "Allaboucam bundle guide (only one source found)",
+      "priceSource": "insta360nepal.com (official Nepal store), prices read 2026-12-07: Rs 1,39,499 (regular Rs 1,39,800).",
+      "note": "Box contents come from a single source; confirm with your supplier before publishing."
+    },
+    {
+      "name": "Insta360 X6 Motorcycle Bundle",
+      "line": "insta360",
+      "model": "X6 Motorcycle Bundle",
+      "category": "360-cameras",
+      "price": 149999,
+      "originalPrice": 150150,
+      "warranty": "1 year",
+      "countryOfOrigin": "China",
+      "badges": [
+        "New"
+      ],
+      "shortDescription": "Flagship 8K 360 camera with two 1/1.1-inch sensors, 8K 50fps, Dolby Vision and 47GB built in, with a heavy-duty clamp and mounts for filming rides.",
+      "description": "The Motorcycle Bundle is for riders. It comes with a heavy-duty clamp for handlebars and frames, flexible adhesive mounts for your helmet, an all-weather USB charging cover so you can charge while riding, and a 128GB memory card, ready for Mugling, Mustang or the ring road.\n\nThe Insta360 X6 records everything around you in 360 degrees, so you never miss the shot: film first, then choose the angle later in the Insta360 app. Two large 1/1.1-inch sensors capture 8K 360 video at up to 50fps, with 10-bit colour, in-camera Dolby Vision and I-Log, and PureVideo for clean footage after dark.\n\nIt also works as a normal camera. Single-lens mode records flat video up to 5K 60fps and 4K slow motion, and InstaFrame 2.0 tracks people, pets and vehicles to give you a ready-to-share flat 4K clip alongside the 360 file. With an invisible selfie stick (sold separately) you get the famous drone-like third-person view on treks, rides and trips.\n\nThe X6 is waterproof to 20 m without a case and dustproof (IP6X), with a 2.32-inch OLED screen that stays readable in sun. The 2600mAh battery records about 140 minutes of 8K 30fps and charges fully in about 35 minutes. It has 64GB built in (47GB usable) plus a microSD slot up to 1TB, Wi-Fi 6 for fast transfers, and connects two Insta360 Mic Pro or Mic Air microphones directly.",
+      "specifications": [
+        {
+          "key": "In the box",
+          "value": "Insta360 X6, Xtreme Battery (2600mAh), USB-C cable, protective pouch, heavy-duty clamp mount, 2 flexible adhesive mounts, all-weather USB charging cover, mounting hardware, 128GB microSD card"
+        },
+        {
+          "key": "Sensors",
+          "value": "2 x 1/1.1-inch"
+        },
+        {
+          "key": "Aperture",
+          "value": "F2.0"
+        },
+        {
+          "key": "360 video",
+          "value": "8K up to 50fps, 6K up to 60fps; 10-bit, Dolby Vision, I-Log"
+        },
+        {
+          "key": "Single-lens video",
+          "value": "Up to 5K 60fps; 4K 120fps slow motion"
+        },
+        {
+          "key": "Photo",
+          "value": "120MP 360 photos"
+        },
+        {
+          "key": "Screen",
+          "value": "2.32-inch OLED touchscreen"
+        },
+        {
+          "key": "Waterproof",
+          "value": "20 m (66 ft) without a case, 60 m with Dive Case; IP6X dustproof"
+        },
+        {
+          "key": "Battery",
+          "value": "2600mAh, about 140 min at 8K 30fps"
+        },
+        {
+          "key": "Charging",
+          "value": "About 35 min to full with a 30W charger"
+        },
+        {
+          "key": "Storage",
+          "value": "64GB built in (47GB usable) + microSD up to 1TB"
+        },
+        {
+          "key": "Audio",
+          "value": "Windproof 360 microphones; direct connect for 2 Insta360 Mic Pro/Mic Air"
+        },
+        {
+          "key": "Connectivity",
+          "value": "Wi-Fi 6, Bluetooth 5.3, USB-C (USB 3.1)"
+        },
+        {
+          "key": "Operating temperature",
+          "value": "-20°C to 40°C"
+        },
+        {
+          "key": "Size and weight",
+          "value": "50 x 100 x 40 mm, about 196 g"
+        },
+        {
+          "key": "Lenses",
+          "value": "Replaceable lenses"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What is the difference between 360 and single-lens mode?",
+          "answer": "360 mode records all directions at once, so you choose the angle later in the Insta360 app. Single-lens mode uses one lens like a normal action camera and gives you a flat video straight away, up to 5K 60fps."
+        },
+        {
+          "question": "Do I need a memory card for the Insta360 X6?",
+          "answer": "Not to start. It has 64GB built in (47GB usable). For long trips add a microSD card up to 1TB, rated UHS-I, V30 or faster."
+        },
+        {
+          "question": "Is the Insta360 X6 waterproof?",
+          "answer": "Yes, to 20 m without a case. For diving deeper, use the Insta360 Invisible Dive Case, rated to 60 m."
+        },
+        {
+          "question": "Is the invisible selfie stick included?",
+          "answer": "Not in the Standard Bundle. Any Insta360 invisible selfie stick works, and it disappears from the 360 footage automatically."
+        }
+      ],
+      "metaTitle": "Insta360 X6 Motorcycle Bundle Price in Nepal",
+      "metaDescription": "Buy the Insta360 X6 Motorcycle Bundle in Nepal at 361 Gadgets. 8K 360 camera with a heavy-duty clamp, helmet mounts and a 128GB card for rides.",
+      "colors": [
+        {
+          "name": "Midnight Black",
+          "hex": "#1c1c1e"
+        }
+      ],
+      "colorSource": "Insta360 online manual X6 hardware specs: Midnight Black and Arctic White (both released 2026-08-12).",
+      "specSource": "https://onlinemanual.insta360.com/x6/en-us/specs/hardware; video modes from DPReview, Digital Camera World and Tom's Guide launch coverage",
+      "boxSource": "Adventure Bike Rider and PB Tech; other sources list a selfie stick instead of the adhesive mounts",
+      "priceSource": "insta360nepal.com (official Nepal store), prices read 2026-12-07: Rs 1,49,999 (regular Rs 1,50,150).",
+      "note": "Sources disagree on this bundle (selfie stick vs adhesive mounts and card). Confirm with your supplier."
+    },
+    {
+      "name": "Insta360 GO 3S Retro Bundle",
+      "line": "insta360",
+      "model": "GO 3S Retro Bundle (Special Edition)",
+      "category": "action-cameras",
+      "price": 50999,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "countryOfOrigin": "China",
+      "badges": [],
+      "shortDescription": "The tiny 39 g 4K GO 3S in a retro film-camera style, with an optical viewfinder and battery pack.",
+      "description": "The Retro Bundle dresses the GO 3S up as a vintage film camera. Instead of the Action Pod, it comes with a retro waist-level optical viewfinder, a battery pack that adds a full charge (about 76 minutes of recording in total), a custom NFC skin and a strap, so it hangs around your neck and shoots like a classic camera.\n\nThe Insta360 GO 3S is a tiny 4K camera that weighs just 39 g, so you can wear it instead of holding it. Clip it to your shirt with the magnetic pendant, stick it on a helmet, cap, dashboard or fridge, or stand it on the Pivot Stand, and record hands-free POV clips while you cook, ride, play with your kids or walk through Thamel.\n\nIt records 4K at 30fps with FlowState stabilisation.\n\nThe camera is waterproof to 10 m on its own, works from -20°C to 40°C, and has Apple Find My built in so you can locate it if it goes missing. Storage is built in, so no memory card is needed. ",
+      "specifications": [
+        {
+          "key": "In the box",
+          "value": "Insta360 GO 3S, lens guard (pre-installed), Retro Viewfinder, Battery Pack, NFC custom skin, strap, Magnet Pendant, USB-C to USB-A cable"
+        },
+        {
+          "key": "Sensor",
+          "value": "1/2.3-inch"
+        },
+        {
+          "key": "Lens",
+          "value": "F2.8, 16mm equivalent"
+        },
+        {
+          "key": "Video",
+          "value": "4K 30fps, 2.7K and 1080p up to 50fps; FlowState stabilisation"
+        },
+        {
+          "key": "Photo",
+          "value": "12MP (4000 x 3000), JPG and DNG"
+        },
+        {
+          "key": "Storage",
+          "value": "Built in (no memory card slot)"
+        },
+        {
+          "key": "Waterproof",
+          "value": "Camera 10 m (33 ft), IPX8"
+        },
+        {
+          "key": "Battery",
+          "value": "Camera 310mAh, about 38 min; about 76 min with the Battery Pack"
+        },
+        {
+          "key": "Charging",
+          "value": "Camera about 35 min to full (30W charger)"
+        },
+        {
+          "key": "Extras",
+          "value": "Apple Find My, 360 Horizon Lock (FreeFrame mode), retro optical viewfinder"
+        },
+        {
+          "key": "Connectivity",
+          "value": "Wi-Fi 5GHz, Bluetooth 5.0"
+        },
+        {
+          "key": "Operating temperature",
+          "value": "-20°C to 40°C"
+        },
+        {
+          "key": "Size and weight",
+          "value": "Camera 25.6 x 54.4 x 24.8 mm, 39.1 g"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does the Retro Bundle include the Action Pod?",
+          "answer": "No. It has a Battery Pack and an optical viewfinder instead, so there is no flip screen. Use the Insta360 app on your phone to preview and change settings."
+        },
+        {
+          "question": "Does the GO 3S need a memory card?",
+          "answer": "No. This version has 128GB of storage built in, and there is no memory card slot."
+        }
+      ],
+      "metaTitle": "Insta360 GO 3S Retro Bundle Price in Nepal",
+      "metaDescription": "Buy the Insta360 GO 3S Retro Bundle in Nepal at 361 Gadgets. Tiny 4K camera in a retro film-camera style with an optical viewfinder.",
+      "colors": [
+        {
+          "name": "Classic Red",
+          "hex": "#a8322d"
+        },
+        {
+          "name": "Classic White",
+          "hex": "#efe9de"
+        }
+      ],
+      "colorSource": "insta360nepal.com options: Classic Red and Classic White (Insta360 calls the white 'Canvas White').",
+      "specSource": "https://onlinemanual.insta360.com/go3s/en-us/specs/hardware and /specs/shooting; bundle contents from the Insta360 store",
+      "boxSource": "Insta360 online manual, GO 3S Retro Bundle (Special Edition)",
+      "priceSource": "insta360nepal.com (official Nepal store), prices read 2026-12-07: Rs 50,999.",
+      "note": "Storage size isn't stated on insta360nepal.com; check whether these units are 64GB or 128GB."
+    },
+    {
+      "name": "Insta360 GO 3S Motorcycle In-Helmet POV Bundle",
+      "line": "insta360",
+      "model": "GO 3S Motorcycle In-Helmet POV Bundle (128GB)",
+      "category": "action-cameras",
+      "price": 73999,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "countryOfOrigin": "China",
+      "badges": [],
+      "shortDescription": "The tiny 39 g 4K GO 3S with an in-helmet mount and mic wind muff for true rider's-eye footage.",
+      "description": "The Motorcycle In-Helmet POV Bundle puts the camera inside your helmet, right at eye level, for footage that shows exactly what you saw on the ride. It adds the In-Helmet POV Mount and a mic wind muff to the full GO 3S kit with the Action Pod.\n\nThe Insta360 GO 3S is a tiny 4K camera that weighs just 39 g, so you can wear it instead of holding it. Clip it to your shirt with the magnetic pendant, stick it on a helmet, cap, dashboard or fridge, or stand it on the Pivot Stand, and record hands-free POV clips while you cook, ride, play with your kids or walk through Thamel.\n\nPut it in the Action Pod and it becomes a normal action camera with a flip-up touchscreen and longer battery life: about 38 minutes on the camera alone and up to 140 minutes with the Action Pod. It records 4K at 30fps with FlowState stabilisation, and 360 Horizon Lock keeps the horizon level in FreeFrame mode.\n\nThe camera is waterproof to 10 m on its own (the Action Pod is splash-resistant only), works from -20°C to 40°C, and has Apple Find My built in so you can locate it if it goes missing. This is the 128GB version: storage is built in, so no memory card is needed. ",
+      "specifications": [
+        {
+          "key": "In the box",
+          "value": "Insta360 GO 3S (128GB, Midnight Black), lens guard, Action Pod, Magnet Pendant, Pivot Stand, Easy Clip, In-Helmet POV Mount, GO 3S Mic Wind Muff"
+        },
+        {
+          "key": "Sensor",
+          "value": "1/2.3-inch"
+        },
+        {
+          "key": "Lens",
+          "value": "F2.8, 16mm equivalent"
+        },
+        {
+          "key": "Video",
+          "value": "4K 30fps, 2.7K and 1080p up to 50fps; FlowState stabilisation"
+        },
+        {
+          "key": "Photo",
+          "value": "12MP (4000 x 3000), JPG and DNG"
+        },
+        {
+          "key": "Storage",
+          "value": "128GB built in (no memory card slot)"
+        },
+        {
+          "key": "Waterproof",
+          "value": "Camera 10 m (33 ft), IPX8; Action Pod splash-resistant (IPX4); 60 m with Dive Case"
+        },
+        {
+          "key": "Battery",
+          "value": "Camera 310mAh, about 38 min; with Action Pod (1270mAh) up to 140 min"
+        },
+        {
+          "key": "Charging",
+          "value": "Camera about 35 min, Action Pod about 65 min to full (30W charger)"
+        },
+        {
+          "key": "Mounting",
+          "value": "Magnetic: Magnet Pendant, Pivot Stand, Easy Clip included"
+        },
+        {
+          "key": "Extras",
+          "value": "Apple Find My, 360 Horizon Lock (FreeFrame mode), flip-up touchscreen on the Action Pod"
+        },
+        {
+          "key": "Connectivity",
+          "value": "Wi-Fi 5GHz, Bluetooth 5.0"
+        },
+        {
+          "key": "Operating temperature",
+          "value": "-20°C to 40°C"
+        },
+        {
+          "key": "Size and weight",
+          "value": "Camera 25.6 x 54.4 x 24.8 mm, 39.1 g; Action Pod 96.3 g"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does the GO 3S fit inside any helmet?",
+          "answer": "It fits most full-face and modular helmets: the In-Helmet POV Mount holds it at eye level inside the visor. Check there is a little space between your chin guard and face."
+        },
+        {
+          "question": "Can the Insta360 GO 3S go underwater?",
+          "answer": "The camera alone is waterproof to 10 m, so it is fine for swimming. The Action Pod is only splash-resistant, so take the camera out of it before going in the water."
+        },
+        {
+          "question": "Does the GO 3S need a memory card?",
+          "answer": "No. This version has 128GB of storage built in, and there is no memory card slot."
+        },
+        {
+          "question": "How long does the GO 3S battery last?",
+          "answer": "About 38 minutes of recording on the camera alone, and up to 140 minutes when it sits in the Action Pod, which charges it."
+        }
+      ],
+      "metaTitle": "Insta360 GO 3S Motorcycle In-Helmet POV Bundle in Nepal",
+      "metaDescription": "Buy the Insta360 GO 3S Motorcycle In-Helmet POV Bundle in Nepal at 361 Gadgets. Tiny 4K camera with an in-helmet mount and wind muff for rider's-eye POV.",
+      "colors": [
+        {
+          "name": "Midnight Black",
+          "hex": "#1c1c1e"
+        }
+      ],
+      "colorSource": "Insta360 launch blog: the bundle comes in black.",
+      "specSource": "https://onlinemanual.insta360.com/go3s/en-us/specs/hardware and /specs/shooting; bundle contents from the Insta360 store",
+      "boxSource": "Insta360 store listing for the Motorcycle In-Helmet POV Bundle (Special Edition)",
+      "priceSource": "insta360nepal.com (official Nepal store), prices read 2026-12-07: Rs 73,999."
+    },
+    {
+      "name": "Insta360 Mic Pro (1 TX + 1 RX)",
+      "line": "insta360",
+      "model": "Mic Pro, 1 transmitter + 1 receiver",
+      "category": "camera-accessories",
+      "price": 35500,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "countryOfOrigin": "China",
+      "badges": [
+        "New"
+      ],
+      "shortDescription": "One-person wireless mic kit with an E-Ink screen, noise cancelling and 32GB backup recording.",
+      "description": "This is the one-person kit: one transmitter and one receiver, ideal for solo vlogs, reels and tutorials.\n\nThe Insta360 Mic Pro is a wireless microphone kit for interviews, vlogs, podcasts and two-person videos. Each transmitter has three microphones and lets you choose the pickup pattern (omnidirectional, cardioid, super-directional or figure-8), with two levels of noise cancellation to cut traffic and crowd noise.\n\nEach transmitter has a customisable colour E-Ink display, so you can show your logo or name on camera, and 32GB of internal recording as a backup in case the wireless signal drops. The receiver has a 1.09-inch AMOLED screen and connects to phones and computers over USB-C, or to cameras over 3.5 mm. The range is up to 400 m in open space.\n\nWith Insta360 cameras (X6, X5, Ace Pro 2, GO Ultra) the transmitters connect directly over Bluetooth, no receiver needed. Each transmitter runs about 10 hours on a charge. Note that it is not waterproof.",
+      "specifications": [
+        {
+          "key": "In the box",
+          "value": "1 transmitter, 1 receiver, USB-C phone adapter, button magnet, clip, windshield, carry pouch, 3.5 mm camera audio cable"
+        },
+        {
+          "key": "Microphones",
+          "value": "3-mic array per transmitter"
+        },
+        {
+          "key": "Pickup patterns",
+          "value": "Omnidirectional, cardioid, super-directional, figure-8"
+        },
+        {
+          "key": "Noise cancellation",
+          "value": "2 levels; auto gain"
+        },
+        {
+          "key": "Backup recording",
+          "value": "32GB internal per transmitter, 32-bit float"
+        },
+        {
+          "key": "Displays",
+          "value": "Transmitter 1.22-inch colour E-Ink (customisable); receiver 1.09-inch AMOLED"
+        },
+        {
+          "key": "Range",
+          "value": "Up to 400 m (open space)"
+        },
+        {
+          "key": "Battery",
+          "value": "Transmitter about 10 h, receiver about 11 h"
+        },
+        {
+          "key": "Charging",
+          "value": "About 60 min to full (USB-C)"
+        },
+        {
+          "key": "Outputs",
+          "value": "USB-C and 3.5 mm on the receiver; Bluetooth 5.4 direct connect to Insta360 cameras"
+        },
+        {
+          "key": "Compatible cameras (direct)",
+          "value": "Insta360 X6, X5, X4, Ace Pro 2, GO Ultra"
+        },
+        {
+          "key": "Operating temperature",
+          "value": "-10°C to 45°C; not waterproof"
+        },
+        {
+          "key": "Weight",
+          "value": "Transmitter 19.7 g, receiver 29.8 g"
+        },
+        {
+          "key": "Multi-camera",
+          "value": "Up to 2 transmitters and 4 receivers"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does the Insta360 Mic Pro work with my phone?",
+          "answer": "Yes. Plug the receiver into a USB-C phone, laptop or tablet and it works as a microphone. With Insta360 cameras the transmitters connect directly over Bluetooth, without the receiver."
+        },
+        {
+          "question": "Can I use it with a DSLR or mirrorless camera?",
+          "answer": "Yes, connect the receiver to the camera's 3.5 mm mic input."
+        },
+        {
+          "question": "What happens if the wireless signal drops?",
+          "answer": "Each transmitter can also record to its own 32GB memory, so you still have the audio as a backup."
+        }
+      ],
+      "metaTitle": "Insta360 Mic Pro (1 TX + 1 RX) Price in Nepal",
+      "metaDescription": "Buy the Insta360 Mic Pro (1 TX + 1 RX) in Nepal at 361 Gadgets. One-person wireless mic with E-Ink screen, noise cancelling and backup recording.",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#1c1c1e"
+        }
+      ],
+      "colorSource": "Insta360 online manual Mic series FAQ: bundled kits come in black only (white is for single transmitters).",
+      "specSource": "https://onlinemanual.insta360.com/micpro/en-us/specs/hardware",
+      "boxSource": "JB Hi-Fi listing for the Mic Pro 1 TX + 1 RX (no charging case in this kit)",
+      "priceSource": "insta360nepal.com (official Nepal store), prices read 2026-12-07: Rs 35,500.",
+      "note": "The charging case is sold separately for this kit as far as sources show; confirm with your supplier."
+    },
+    {
+      "name": "Insta360 Mic Pro (2 TX + 1 RX)",
+      "line": "insta360",
+      "model": "Mic Pro, 2 transmitters + 1 receiver",
+      "category": "camera-accessories",
+      "price": 60300,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "countryOfOrigin": "China",
+      "badges": [
+        "New"
+      ],
+      "shortDescription": "Two-person wireless mic kit with E-Ink screens, charging case, noise cancelling and 32GB backup recording.",
+      "description": "This is the two-person kit: two transmitters and one receiver in a charging case, for interviews, podcasts and couple or duo videos.\n\nThe Insta360 Mic Pro is a wireless microphone kit for interviews, vlogs, podcasts and two-person videos. Each transmitter has three microphones and lets you choose the pickup pattern (omnidirectional, cardioid, super-directional or figure-8), with two levels of noise cancellation to cut traffic and crowd noise.\n\nEach transmitter has a customisable colour E-Ink display, so you can show your logo or name on camera, and 32GB of internal recording as a backup in case the wireless signal drops. The receiver has a 1.09-inch AMOLED screen and connects to phones and computers over USB-C, or to cameras over 3.5 mm. The range is up to 400 m in open space.\n\nWith Insta360 cameras (X6, X5, Ace Pro 2, GO Ultra) the transmitters connect directly over Bluetooth, no receiver needed. Each transmitter runs about 10 hours, and the charging case gives about 30 hours in total. Note that it is not waterproof.",
+      "specifications": [
+        {
+          "key": "In the box",
+          "value": "2 transmitters, 1 receiver, charging case, USB-C phone adapter, button magnets, clips, windshields, 3.5 mm camera audio cable"
+        },
+        {
+          "key": "Microphones",
+          "value": "3-mic array per transmitter"
+        },
+        {
+          "key": "Pickup patterns",
+          "value": "Omnidirectional, cardioid, super-directional, figure-8"
+        },
+        {
+          "key": "Noise cancellation",
+          "value": "2 levels; auto gain"
+        },
+        {
+          "key": "Backup recording",
+          "value": "32GB internal per transmitter, 32-bit float"
+        },
+        {
+          "key": "Displays",
+          "value": "Transmitter 1.22-inch colour E-Ink (customisable); receiver 1.09-inch AMOLED"
+        },
+        {
+          "key": "Range",
+          "value": "Up to 400 m (open space)"
+        },
+        {
+          "key": "Battery",
+          "value": "Transmitter about 10 h, receiver about 11 h; about 30 h with the charging case"
+        },
+        {
+          "key": "Charging",
+          "value": "About 60 min to full; case about 2 h (USB-C)"
+        },
+        {
+          "key": "Outputs",
+          "value": "USB-C and 3.5 mm on the receiver; Bluetooth 5.4 direct connect to Insta360 cameras"
+        },
+        {
+          "key": "Compatible cameras (direct)",
+          "value": "Insta360 X6, X5, X4, Ace Pro 2, GO Ultra"
+        },
+        {
+          "key": "Operating temperature",
+          "value": "-10°C to 45°C; not waterproof"
+        },
+        {
+          "key": "Weight",
+          "value": "Transmitter 19.7 g, receiver 29.8 g, case 174 g"
+        },
+        {
+          "key": "Multi-camera",
+          "value": "Up to 2 transmitters and 4 receivers"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does the Insta360 Mic Pro work with my phone?",
+          "answer": "Yes. Plug the receiver into a USB-C phone, laptop or tablet and it works as a microphone. With Insta360 cameras the transmitters connect directly over Bluetooth, without the receiver."
+        },
+        {
+          "question": "Can I use it with a DSLR or mirrorless camera?",
+          "answer": "Yes, connect the receiver to the camera's 3.5 mm mic input."
+        },
+        {
+          "question": "What happens if the wireless signal drops?",
+          "answer": "Each transmitter can also record to its own 32GB memory, so you still have the audio as a backup."
+        }
+      ],
+      "metaTitle": "Insta360 Mic Pro (2 TX + 1 RX) Price in Nepal",
+      "metaDescription": "Buy the Insta360 Mic Pro (2 TX + 1 RX) in Nepal at 361 Gadgets. Two-person wireless mic kit with E-Ink screens, charging case and backup recording.",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#1c1c1e"
+        }
+      ],
+      "colorSource": "Insta360 online manual Mic series FAQ: bundled kits come in black only (white is for single transmitters).",
+      "specSource": "https://onlinemanual.insta360.com/micpro/en-us/specs/hardware",
+      "boxSource": "Insta360 manual (2 TX + 1 RX with charging case); accessory list as for the 1 TX kit",
+      "priceSource": "insta360nepal.com (official Nepal store), prices read 2026-12-07: Rs 60,300."
+    },
+    {
+      "name": "Insta360 Luna Ultra Standard Bundle",
+      "line": "insta360",
+      "model": "Luna Ultra Standard Bundle",
+      "category": "gimbal-cameras",
+      "price": 128999,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "countryOfOrigin": "China",
+      "badges": [
+        "New"
+      ],
+      "shortDescription": "Dual-camera pocket gimbal with a 1-inch sensor, 60mm telephoto and 8K Dolby Vision video.",
+      "description": "The Standard Bundle is the Luna Ultra with its basic accessories: a protective cover, wind guard, a 1/4-inch thread handle for tripods and a wrist strap.\n\nThe Insta360 Luna Ultra is a pocket gimbal camera with two cameras. The main camera has a 1-inch sensor and a Leica co-engineered 20mm F1.8 lens for wide vlogs, low-light streets and natural background blur. The second is a 60mm F2.0 telephoto camera for close-ups, portraits and details from a distance, something single-lens pocket cameras can't do.\n\nIt records up to 8K at 30fps with Dolby Vision, 4K at 60fps in PureVideo for night scenes, and 4K at 120fps for slow motion, with 10-bit colour for grading. The 3-axis gimbal keeps footage smooth while you walk, and the 2-inch OLED touchscreen detaches to work as a wireless remote.\n\nFour microphones (three on the camera, one on the remote) record clear voice, and it connects to Insta360 wireless mics. The battery lasts up to 240 minutes (1080p 24fps) and charges to 80% in about 23 minutes. Storage is 47GB built in plus a microSD slot up to 2TB. It weighs about 233 g.",
+      "specifications": [
+        {
+          "key": "In the box",
+          "value": "Insta360 Luna Ultra, protective cover, wind guard, 1/4-inch thread handle, wrist strap"
+        },
+        {
+          "key": "Cameras",
+          "value": "Main: 1-inch sensor, 20mm F1.8 (Leica co-engineered); Telephoto: 1/1.3-inch, 60mm F2.0"
+        },
+        {
+          "key": "Zoom",
+          "value": "Up to 15x (6x lossless)"
+        },
+        {
+          "key": "Gimbal",
+          "value": "3-axis mechanical (pan, tilt, roll)"
+        },
+        {
+          "key": "Video",
+          "value": "8K 30fps (Dolby Vision), 4K 60fps PureVideo, 4K 120fps, 1080p 240fps; 10-bit"
+        },
+        {
+          "key": "Photo",
+          "value": "50MP main camera; 200MP panorama"
+        },
+        {
+          "key": "Screen",
+          "value": "2-inch OLED detachable touchscreen remote, 1000 nits"
+        },
+        {
+          "key": "Audio",
+          "value": "4 microphones (3 on camera, 1 on remote); Insta360 wireless mic support"
+        },
+        {
+          "key": "Battery",
+          "value": "1550mAh, up to 240 min (1080p 24fps); remote 210mAh"
+        },
+        {
+          "key": "Charging",
+          "value": "About 23 min to 80%, 38 min to full (45W charger)"
+        },
+        {
+          "key": "Storage",
+          "value": "47GB built in + microSD up to 2TB"
+        },
+        {
+          "key": "Connectivity",
+          "value": "Wi-Fi 6, Bluetooth, USB-C (USB 3.0)"
+        },
+        {
+          "key": "Operating temperature",
+          "value": "0°C to 40°C; not waterproof"
+        },
+        {
+          "key": "Size and weight",
+          "value": "52.4 x 169.9 x 38.5 mm, about 233 g"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What does the second camera on the Luna Ultra do?",
+          "answer": "It is a 60mm telephoto camera, about 3x closer than the main lens. Use it for portraits, food close-ups and subjects you can't walk up to."
+        },
+        {
+          "question": "Luna Ultra or Luna Pro?",
+          "answer": "Both share the same 1-inch main camera, gimbal, screen and battery. Pick the Ultra if you want the telephoto camera for close-ups; otherwise the Luna Pro costs less."
+        },
+        {
+          "question": "Is the Luna Ultra waterproof?",
+          "answer": "No. It is not waterproof or splash-proof, so keep it dry."
+        }
+      ],
+      "metaTitle": "Insta360 Luna Ultra Standard Bundle Price in Nepal",
+      "metaDescription": "Buy the Insta360 Luna Ultra Standard Bundle in Nepal at 361 Gadgets. Dual-camera pocket gimbal with a 1-inch sensor, 15x zoom and 8K Dolby Vision.",
+      "colors": [
+        {
+          "name": "Cosmic Black",
+          "hex": "#1c1c1e"
+        },
+        {
+          "name": "Stellar White",
+          "hex": "#eeeeec"
+        }
+      ],
+      "colorSource": "Insta360 online manual Luna series hardware specs: Cosmic Black and Stellar White.",
+      "specSource": "https://onlinemanual.insta360.com/lunapro/en-us/specs/hardware (Luna series table); video from Insta360's Luna Ultra spec sheet as quoted in reviews",
+      "boxSource": "Insta360 official store, Luna Ultra Standard Bundle",
+      "priceSource": "insta360nepal.com (official Nepal store), prices read 2026-12-07: Rs 1,28,999."
+    },
+    {
+      "name": "Insta360 Luna Ultra Fill Light Bundle",
+      "line": "insta360",
+      "model": "Luna Ultra Fill Light Bundle",
+      "category": "gimbal-cameras",
+      "price": 148499,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "countryOfOrigin": "China",
+      "badges": [
+        "New"
+      ],
+      "shortDescription": "Dual-camera pocket gimbal with a 1-inch sensor, 60mm telephoto and 8K Dolby Vision video, with a magnetic mini fill light and Black Mist filter.",
+      "description": "The Fill Light Bundle adds the magnetic Mini Fill Light, which clips on behind the lenses to light your face in dark cafés, at night and indoors, and a Black Mist filter for a softer, cinematic look.\n\nThe Insta360 Luna Ultra is a pocket gimbal camera with two cameras. The main camera has a 1-inch sensor and a Leica co-engineered 20mm F1.8 lens for wide vlogs, low-light streets and natural background blur. The second is a 60mm F2.0 telephoto camera for close-ups, portraits and details from a distance, something single-lens pocket cameras can't do.\n\nIt records up to 8K at 30fps with Dolby Vision, 4K at 60fps in PureVideo for night scenes, and 4K at 120fps for slow motion, with 10-bit colour for grading. The 3-axis gimbal keeps footage smooth while you walk, and the 2-inch OLED touchscreen detaches to work as a wireless remote.\n\nFour microphones (three on the camera, one on the remote) record clear voice, and it connects to Insta360 wireless mics. The battery lasts up to 240 minutes (1080p 24fps) and charges to 80% in about 23 minutes. Storage is 47GB built in plus a microSD slot up to 2TB. It weighs about 233 g.",
+      "specifications": [
+        {
+          "key": "In the box",
+          "value": "Insta360 Luna Ultra, protective cover, wind guard, 1/4-inch thread handle, wrist strap, Mini Fill Light, Black Mist Filter"
+        },
+        {
+          "key": "Cameras",
+          "value": "Main: 1-inch sensor, 20mm F1.8 (Leica co-engineered); Telephoto: 1/1.3-inch, 60mm F2.0"
+        },
+        {
+          "key": "Zoom",
+          "value": "Up to 15x (6x lossless)"
+        },
+        {
+          "key": "Gimbal",
+          "value": "3-axis mechanical (pan, tilt, roll)"
+        },
+        {
+          "key": "Video",
+          "value": "8K 30fps (Dolby Vision), 4K 60fps PureVideo, 4K 120fps, 1080p 240fps; 10-bit"
+        },
+        {
+          "key": "Photo",
+          "value": "50MP main camera; 200MP panorama"
+        },
+        {
+          "key": "Screen",
+          "value": "2-inch OLED detachable touchscreen remote, 1000 nits"
+        },
+        {
+          "key": "Audio",
+          "value": "4 microphones (3 on camera, 1 on remote); Insta360 wireless mic support"
+        },
+        {
+          "key": "Battery",
+          "value": "1550mAh, up to 240 min (1080p 24fps); remote 210mAh"
+        },
+        {
+          "key": "Charging",
+          "value": "About 23 min to 80%, 38 min to full (45W charger)"
+        },
+        {
+          "key": "Storage",
+          "value": "47GB built in + microSD up to 2TB"
+        },
+        {
+          "key": "Connectivity",
+          "value": "Wi-Fi 6, Bluetooth, USB-C (USB 3.0)"
+        },
+        {
+          "key": "Operating temperature",
+          "value": "0°C to 40°C; not waterproof"
+        },
+        {
+          "key": "Size and weight",
+          "value": "52.4 x 169.9 x 38.5 mm, about 233 g"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What does the second camera on the Luna Ultra do?",
+          "answer": "It is a 60mm telephoto camera, about 3x closer than the main lens. Use it for portraits, food close-ups and subjects you can't walk up to."
+        },
+        {
+          "question": "Luna Ultra or Luna Pro?",
+          "answer": "Both share the same 1-inch main camera, gimbal, screen and battery. Pick the Ultra if you want the telephoto camera for close-ups; otherwise the Luna Pro costs less."
+        },
+        {
+          "question": "Is the Luna Ultra waterproof?",
+          "answer": "No. It is not waterproof or splash-proof, so keep it dry."
+        }
+      ],
+      "metaTitle": "Insta360 Luna Ultra Fill Light Bundle Price in Nepal",
+      "metaDescription": "Buy the Insta360 Luna Ultra Fill Light Bundle in Nepal at 361 Gadgets. Dual-camera pocket gimbal with a mini fill light, Black Mist filter and 8K video.",
+      "colors": [
+        {
+          "name": "Cosmic Black",
+          "hex": "#1c1c1e"
+        },
+        {
+          "name": "Stellar White",
+          "hex": "#eeeeec"
+        }
+      ],
+      "colorSource": "Insta360 online manual Luna series hardware specs: Cosmic Black and Stellar White.",
+      "specSource": "https://onlinemanual.insta360.com/lunapro/en-us/specs/hardware (Luna series table); video from Insta360's Luna Ultra spec sheet as quoted in reviews",
+      "boxSource": "B&H and Insta360 store listings for the Luna Ultra Fill Light Bundle",
+      "priceSource": "insta360nepal.com (official Nepal store), prices read 2026-12-07: Rs 1,48,499."
+    },
+    {
+      "name": "Insta360 Luna Ultra Creator Bundle",
+      "line": "insta360",
+      "model": "Luna Ultra Creator Bundle",
+      "category": "gimbal-cameras",
+      "price": 163999,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "countryOfOrigin": "China",
+      "badges": [
+        "New"
+      ],
+      "shortDescription": "Dual-camera pocket gimbal with a 1-inch sensor, 60mm telephoto and 8K Dolby Vision video, with a Mic Pro transmitter, wide-angle lens, battery handle and bag.",
+      "description": "The Creator Bundle is the complete vlogging kit: a Mic Pro wireless transmitter that connects straight to the camera for clear voice, a wide-angle lens for group shots and tight rooms, a battery handle for longer shoots and a carry bag.\n\nThe Insta360 Luna Ultra is a pocket gimbal camera with two cameras. The main camera has a 1-inch sensor and a Leica co-engineered 20mm F1.8 lens for wide vlogs, low-light streets and natural background blur. The second is a 60mm F2.0 telephoto camera for close-ups, portraits and details from a distance, something single-lens pocket cameras can't do.\n\nIt records up to 8K at 30fps with Dolby Vision, 4K at 60fps in PureVideo for night scenes, and 4K at 120fps for slow motion, with 10-bit colour for grading. The 3-axis gimbal keeps footage smooth while you walk, and the 2-inch OLED touchscreen detaches to work as a wireless remote.\n\nFour microphones (three on the camera, one on the remote) record clear voice, and it connects to Insta360 wireless mics. The battery lasts up to 240 minutes (1080p 24fps) and charges to 80% in about 23 minutes. Storage is 47GB built in plus a microSD slot up to 2TB. It weighs about 233 g.",
+      "specifications": [
+        {
+          "key": "In the box",
+          "value": "Insta360 Luna Ultra, protective cover, wind guard, 1/4-inch thread handle, wrist strap, Mic Pro transmitter, Wide-Angle Lens for Luna Ultra, Battery Handle, carry bag"
+        },
+        {
+          "key": "Cameras",
+          "value": "Main: 1-inch sensor, 20mm F1.8 (Leica co-engineered); Telephoto: 1/1.3-inch, 60mm F2.0"
+        },
+        {
+          "key": "Zoom",
+          "value": "Up to 15x (6x lossless)"
+        },
+        {
+          "key": "Gimbal",
+          "value": "3-axis mechanical (pan, tilt, roll)"
+        },
+        {
+          "key": "Video",
+          "value": "8K 30fps (Dolby Vision), 4K 60fps PureVideo, 4K 120fps, 1080p 240fps; 10-bit"
+        },
+        {
+          "key": "Photo",
+          "value": "50MP main camera; 200MP panorama"
+        },
+        {
+          "key": "Screen",
+          "value": "2-inch OLED detachable touchscreen remote, 1000 nits"
+        },
+        {
+          "key": "Audio",
+          "value": "4 microphones (3 on camera, 1 on remote); Insta360 wireless mic support"
+        },
+        {
+          "key": "Battery",
+          "value": "1550mAh, up to 240 min (1080p 24fps); remote 210mAh"
+        },
+        {
+          "key": "Charging",
+          "value": "About 23 min to 80%, 38 min to full (45W charger)"
+        },
+        {
+          "key": "Storage",
+          "value": "47GB built in + microSD up to 2TB"
+        },
+        {
+          "key": "Connectivity",
+          "value": "Wi-Fi 6, Bluetooth, USB-C (USB 3.0)"
+        },
+        {
+          "key": "Operating temperature",
+          "value": "0°C to 40°C; not waterproof"
+        },
+        {
+          "key": "Size and weight",
+          "value": "52.4 x 169.9 x 38.5 mm, about 233 g"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What does the second camera on the Luna Ultra do?",
+          "answer": "It is a 60mm telephoto camera, about 3x closer than the main lens. Use it for portraits, food close-ups and subjects you can't walk up to."
+        },
+        {
+          "question": "Luna Ultra or Luna Pro?",
+          "answer": "Both share the same 1-inch main camera, gimbal, screen and battery. Pick the Ultra if you want the telephoto camera for close-ups; otherwise the Luna Pro costs less."
+        },
+        {
+          "question": "Is the Luna Ultra waterproof?",
+          "answer": "No. It is not waterproof or splash-proof, so keep it dry."
+        }
+      ],
+      "metaTitle": "Insta360 Luna Ultra Creator Bundle Price in Nepal",
+      "metaDescription": "Buy the Insta360 Luna Ultra Creator Bundle in Nepal at 361 Gadgets. Dual-camera pocket gimbal with a Mic Pro transmitter, wide lens and battery handle.",
+      "colors": [
+        {
+          "name": "Cosmic Black",
+          "hex": "#1c1c1e"
+        },
+        {
+          "name": "Stellar White",
+          "hex": "#eeeeec"
+        }
+      ],
+      "colorSource": "Insta360 online manual Luna series hardware specs: Cosmic Black and Stellar White.",
+      "specSource": "https://onlinemanual.insta360.com/lunapro/en-us/specs/hardware (Luna series table); video from Insta360's Luna Ultra spec sheet as quoted in reviews",
+      "boxSource": "Insta360 official store, Luna Ultra Creator Bundle",
+      "priceSource": "insta360nepal.com (official Nepal store), prices read 2026-12-07: Rs 1,63,999."
+    },
+    {
+      "name": "Insta360 microSD Card 128GB",
+      "line": "insta360",
+      "model": "Insta360 microSD, 128GB",
+      "category": "memory-cards",
+      "price": 13399,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "countryOfOrigin": "China",
+      "badges": [],
+      "shortDescription": "Insta360's own 128GB V30 A2 microSD card, up to 90MB/s, for 4K, 5.7K and 8K recording.",
+      "description": "128GB holds roughly 2 to 3 hours of 4K video, depending on the mode.\n\nThe official Insta360 microSD card is the simple way to make sure your camera records without stopping. It is rated UHS-I, U3, V30 and A2, the speed Insta360 asks for in its cameras, so it keeps up with high-bitrate 4K, 5.7K and 8K video.\n\nIt reads and writes at up to 90MB/s, so copying a day of footage to your laptop is quick. Format it in the camera before first use. (The GO 3S has built-in storage and doesn't take a card.)",
+      "specifications": [
+        {
+          "key": "In the box",
+          "value": "Insta360 128GB microSD card"
+        },
+        {
+          "key": "Capacity",
+          "value": "128GB"
+        },
+        {
+          "key": "Type",
+          "value": "microSDXC"
+        },
+        {
+          "key": "Speed class",
+          "value": "UHS-I, U3, V30, A2"
+        },
+        {
+          "key": "Works with",
+          "value": "Insta360 X6, X5, X4, Ace Pro 2, Ace Pro, Luna Pro, Luna Ultra; any device that takes microSD"
+        },
+        {
+          "key": "Format",
+          "value": "exFAT (format in the camera before first use)"
+        },
+        {
+          "key": "Speed",
+          "value": "Read and write up to 90MB/s"
+        },
+        {
+          "key": "Operating temperature",
+          "value": "-25°C to 85°C"
+        },
+        {
+          "key": "Size and weight",
+          "value": "15 x 11 x 1 mm, 0.5 g"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How much video does 128GB hold?",
+          "answer": "Roughly 2 to 3 hours of 4K or 5.7K video, depending on the mode and bitrate. 8K uses more."
+        },
+        {
+          "question": "Does this card work with the Insta360 X6 and Ace Pro 2?",
+          "answer": "Yes. It meets the UHS-I V30 speed Insta360 recommends for 8K and 4K recording."
+        }
+      ],
+      "metaTitle": "Insta360 microSD Card 128GB Price in Nepal",
+      "metaDescription": "Buy the Insta360 microSD Card 128GB in Nepal at 361 Gadgets. 128GB V30 A2 card, up to 90MB/s, for the X6, X5, Ace Pro 2 and Luna.",
+      "colors": [],
+      "colorSource": "Single design, no colour options.",
+      "specSource": "Insta360 store (store.insta360.com/product/memory_card) and Insta360 support microSD requirements (UHS-I, V30, exFAT)",
+      "boxSource": "insta360nepal.com",
+      "priceSource": "insta360nepal.com (official Nepal store), prices read 2026-12-07: Rs 13,399."
+    },
+    {
+      "name": "Insta360 microSD Card 256GB",
+      "line": "insta360",
+      "model": "Insta360 microSD, 256GB",
+      "category": "memory-cards",
+      "price": 19399,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "countryOfOrigin": "China",
+      "badges": [],
+      "shortDescription": "Insta360's own 256GB V30 A2 microSD card, up to 90MB/s, for 4K, 5.7K and 8K recording.",
+      "description": "256GB holds roughly 5 to 6 hours of 4K video, depending on the mode.\n\nThe official Insta360 microSD card is the simple way to make sure your camera records without stopping. It is rated UHS-I, U3, V30 and A2, the speed Insta360 asks for in its cameras, so it keeps up with high-bitrate 4K, 5.7K and 8K video.\n\nIt reads and writes at up to 90MB/s, so copying a day of footage to your laptop is quick. Format it in the camera before first use. (The GO 3S has built-in storage and doesn't take a card.)",
+      "specifications": [
+        {
+          "key": "In the box",
+          "value": "Insta360 256GB microSD card"
+        },
+        {
+          "key": "Capacity",
+          "value": "256GB"
+        },
+        {
+          "key": "Type",
+          "value": "microSDXC"
+        },
+        {
+          "key": "Speed class",
+          "value": "UHS-I, U3, V30, A2"
+        },
+        {
+          "key": "Works with",
+          "value": "Insta360 X6, X5, X4, Ace Pro 2, Ace Pro, Luna Pro, Luna Ultra; any device that takes microSD"
+        },
+        {
+          "key": "Format",
+          "value": "exFAT (format in the camera before first use)"
+        },
+        {
+          "key": "Speed",
+          "value": "Read and write up to 90MB/s"
+        },
+        {
+          "key": "Operating temperature",
+          "value": "-25°C to 85°C"
+        },
+        {
+          "key": "Size and weight",
+          "value": "15 x 11 x 1 mm, 0.5 g"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How much video does 256GB hold?",
+          "answer": "Roughly 5 to 6 hours of 4K or 5.7K video, depending on the mode and bitrate. 8K uses more."
+        },
+        {
+          "question": "Does this card work with the Insta360 X6 and Ace Pro 2?",
+          "answer": "Yes. It meets the UHS-I V30 speed Insta360 recommends for 8K and 4K recording."
+        }
+      ],
+      "metaTitle": "Insta360 microSD Card 256GB Price in Nepal",
+      "metaDescription": "Buy the Insta360 microSD Card 256GB in Nepal at 361 Gadgets. 256GB V30 A2 card, up to 90MB/s, for the X6, X5, Ace Pro 2 and Luna.",
+      "colors": [],
+      "colorSource": "Single design, no colour options.",
+      "specSource": "Insta360 store (store.insta360.com/product/memory_card) and Insta360 support microSD requirements (UHS-I, V30, exFAT)",
+      "boxSource": "insta360nepal.com",
+      "priceSource": "insta360nepal.com (official Nepal store), prices read 2026-12-07: Rs 19,399."
+    },
+    {
+      "name": "Insta360 microSD Card 512GB",
+      "line": "insta360",
+      "model": "Insta360 microSD, 512GB",
+      "category": "memory-cards",
+      "price": 29599,
+      "originalPrice": null,
+      "warranty": "1 year",
+      "countryOfOrigin": "China",
+      "badges": [],
+      "shortDescription": "Insta360's own 512GB V30 A2 microSD card, up to 90MB/s, for 4K, 5.7K and 8K recording.",
+      "description": "512GB holds roughly 10 to 12 hours of 4K video, depending on the mode.\n\nThe official Insta360 microSD card is the simple way to make sure your camera records without stopping. It is rated UHS-I, U3, V30 and A2, the speed Insta360 asks for in its cameras, so it keeps up with high-bitrate 4K, 5.7K and 8K video.\n\nIt reads and writes at up to 90MB/s, so copying a day of footage to your laptop is quick. Format it in the camera before first use. (The GO 3S has built-in storage and doesn't take a card.)",
+      "specifications": [
+        {
+          "key": "In the box",
+          "value": "Insta360 512GB microSD card"
+        },
+        {
+          "key": "Capacity",
+          "value": "512GB"
+        },
+        {
+          "key": "Type",
+          "value": "microSDXC"
+        },
+        {
+          "key": "Speed class",
+          "value": "UHS-I, U3, V30, A2"
+        },
+        {
+          "key": "Works with",
+          "value": "Insta360 X6, X5, X4, Ace Pro 2, Ace Pro, Luna Pro, Luna Ultra; any device that takes microSD"
+        },
+        {
+          "key": "Format",
+          "value": "exFAT (format in the camera before first use)"
+        },
+        {
+          "key": "Speed",
+          "value": "Read and write up to 90MB/s"
+        },
+        {
+          "key": "Operating temperature",
+          "value": "-25°C to 85°C"
+        },
+        {
+          "key": "Size and weight",
+          "value": "15 x 11 x 1 mm, 0.5 g"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How much video does 512GB hold?",
+          "answer": "Roughly 10 to 12 hours of 4K or 5.7K video, depending on the mode and bitrate. 8K uses more."
+        },
+        {
+          "question": "Does this card work with the Insta360 X6 and Ace Pro 2?",
+          "answer": "Yes. It meets the UHS-I V30 speed Insta360 recommends for 8K and 4K recording."
+        }
+      ],
+      "metaTitle": "Insta360 microSD Card 512GB Price in Nepal",
+      "metaDescription": "Buy the Insta360 microSD Card 512GB in Nepal at 361 Gadgets. 512GB V30 A2 card, up to 90MB/s, for the X6, X5, Ace Pro 2 and Luna.",
+      "colors": [],
+      "colorSource": "Single design, no colour options.",
+      "specSource": "Insta360 store (store.insta360.com/product/memory_card) and Insta360 support microSD requirements (UHS-I, V30, exFAT)",
+      "boxSource": "insta360nepal.com",
+      "priceSource": "insta360nepal.com (official Nepal store), prices read 2026-12-07: Rs 29,599."
+    }
+  ]
+}
