@@ -38,6 +38,11 @@ function withCheapestOffer<T extends { offers: { id: number }[] }>(p: T) {
   return { ...rest, cheapestOfferId: offers[0]?.id ?? null };
 }
 
+// Image alt text as typed in the admin: trimmed and cut to fit the column
+// (VARCHAR 191). Empty means "use the product name".
+const cleanAltText = (alt: unknown) =>
+  typeof alt === "string" ? alt.trim().slice(0, 191) : "";
+
 // Helper function to parse JSON fields
 const parseProductArrays = (product: any) => {
   return { ...product };
@@ -233,7 +238,7 @@ export class ProductController {
                 data: {
                   productId: newProduct.id,
                   imageUrl: image.imageUrl,
-                  altText: image.altText || newProduct.name,
+                  altText: cleanAltText(image.altText) || newProduct.name,
                   isPrimary: image.isPrimary,
                   displayOrder: image.displayOrder,
                 },
@@ -433,7 +438,7 @@ export class ProductController {
               ? {
                   create: p.images.map((img) => ({
                     imageUrl: img.imageUrl,
-                    altText: img.altText || p.name,
+                    altText: cleanAltText(img.altText) || p.name,
                     isPrimary: img.isPrimary,
                     displayOrder: img.displayOrder,
                   })),
@@ -623,7 +628,7 @@ export class ProductController {
                   data: {
                     productId,
                     imageUrl: image.imageUrl,
-                    altText: image.altText || updatedProduct.name,
+                    altText: cleanAltText(image.altText) || updatedProduct.name,
                     isPrimary: image.isPrimary,
                     displayOrder: image.displayOrder,
                   },

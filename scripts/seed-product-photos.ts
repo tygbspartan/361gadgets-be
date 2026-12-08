@@ -1,7 +1,7 @@
 /**
  * Adds downloaded product photos to catalogue products.
  *
- * Reads <dir>/manifest.json, a list of { brand, model, name, files: [{ file }] }
+ * Reads <dir>/manifest.json, a list of { brand, model, name, files: [{ file, alt? }] }
  * where each file is a WebP image relative to <dir>. Each entry is matched to
  * a product by the SKU its seed gave it ("ANK-<name>" for Anker, "RDG-<name>"
  * for Redragon), falling back to the exact product name.
@@ -32,7 +32,7 @@ interface Entry {
   brand: string;
   model: string;
   name: string;
-  files?: { file: string }[];
+  files?: { file: string; alt?: string }[];
 }
 
 // Must match how each seed script builds its SKUs.
@@ -81,7 +81,9 @@ async function main() {
       rows.push({
         productId: product.id,
         imageUrl,
-        altText: i === 0 ? product.name : `${product.name}, photo ${i + 1}`,
+        // "photo 2" tells Google nothing: use the manifest's description of
+        // the shot when it has one, else the product name (edit it in Admin).
+        altText: f.alt?.trim() ? `${product.name}, ${f.alt.trim()}`.slice(0, 191) : product.name,
         isPrimary: i === 0,
         displayOrder: i,
       });

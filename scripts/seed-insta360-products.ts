@@ -27,6 +27,7 @@ import { PrismaClient, Prisma } from "@prisma/client";
 import { CacheService } from "../src/services/cache.service";
 import { OfferService } from "../src/services/offer.service";
 import { SlugUtil } from "../src/utils/slug.util";
+import { warrantyPhrase } from "../src/utils/warranty.util";
 import { ROLES } from "../src/constants/roles.constants";
 import { faqsSchema } from "../src/validators/schemas";
 
@@ -95,7 +96,7 @@ async function main() {
       ...(p.faqs ?? []),
       {
         question: `Does the ${p.name} come with a warranty?`,
-        answer: `Yes, it comes with a ${p.warranty} warranty. Keep your bill and the warranty card, as you will need them for any warranty claim.`,
+        answer: `Yes, it comes with ${warrantyPhrase(p.warranty)} warranty. Keep your bill and the warranty card, as you will need them for any warranty claim.`,
       },
     ];
     const faqCheck = faqsSchema.safeParse(faqs);
