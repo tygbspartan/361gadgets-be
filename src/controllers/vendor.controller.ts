@@ -111,6 +111,8 @@ export class VendorController {
             sponsoredUntil: true,
             deliveryNote: true,
             warrantyNote: true,
+            // This seller's stock per colour, for the card's colour dots.
+            colorStocks: { select: { colorId: true, stockQuantity: true } },
             product: {
               select: {
                 id: true,
@@ -119,6 +121,7 @@ export class VendorController {
                 brand: { select: { name: true, slug: true } },
                 category: { select: { name: true, slug: true } },
                 images: { orderBy: [{ isPrimary: "desc" }, { displayOrder: "asc" }], take: 1, select: { imageUrl: true, altText: true } },
+                colors: { orderBy: { displayOrder: "asc" }, select: { id: true, name: true, hexCode: true, imageUrl: true } },
               },
             },
           },

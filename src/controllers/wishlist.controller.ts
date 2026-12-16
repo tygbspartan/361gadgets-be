@@ -53,6 +53,11 @@ export class WishlistController {
                 where: { isPrimary: true },
                 take: 1,
               },
+              // For the wishlist panel's colour dots (moving to the cart needs a colour).
+              colors: {
+                orderBy: { displayOrder: "asc" },
+                select: { id: true, name: true, hexCode: true, imageUrl: true, stockQuantity: true },
+              },
             },
           },
         },
@@ -82,6 +87,11 @@ export class WishlistController {
               images: {
                 where: { isPrimary: true },
                 take: 1,
+              },
+              // For the wishlist panel's colour dots (moving to the cart needs a colour).
+              colors: {
+                orderBy: { displayOrder: "asc" },
+                select: { id: true, name: true, hexCode: true, imageUrl: true, stockQuantity: true },
               },
             },
           },
