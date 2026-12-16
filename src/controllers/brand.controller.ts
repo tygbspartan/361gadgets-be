@@ -190,18 +190,16 @@ export class BrandController {
 
   static async getAll(req: Request, res: Response, next: NextFunction) {
     try {
-      const { isActive, isFeatured, category } = req.query;
+      const { isFeatured, category } = req.query;
 
       const cacheKey = `brands:all:${JSON.stringify(req.query)}`;
       const cached = await CacheService.get(cacheKey);
       if (cached) return ResponseUtil.success(res, cached, "Brands retrieved successfully");
 
-      // Build filter
-      const where: any = {};
-
-      if (isActive !== undefined) {
-        where.isActive = isActive === "true";
-      }
+      // Public list: active brands only, whatever ?isActive says. Inactive
+      // brands are hidden from the store (filters, /brands, sitemap); the admin
+      // panel lists every brand through /brands/admin/list.
+      const where: any = { isActive: true };
 
       if (isFeatured !== undefined) {
         where.isFeatured = isFeatured === "true";
