@@ -4,14 +4,15 @@ import { Request, Response, NextFunction } from "express";
 import type { MulterError } from "multer";
 import { BadRequestError } from "../utils/customError.util";
 
-const ALLOWED_MIME_TYPES = ["image/jpeg", "image/png", "image/webp", "image/gif"];
+const ALLOWED_MIME_TYPES = ["image/jpeg", "image/png", "image/webp", "image/avif", "image/gif"];
 const MAX_FILE_SIZE = 2 * 1024 * 1024; // 2 MB
 const MAX_FILES = 1; // every upload route uses upload.single(...)
 const MAX_DIMENSION = 2000; // px — cap the longest edge
 
 // sharp re-encodes these (which drops EXIF/metadata and caps dimensions).
 // Animated GIFs are passed through untouched to avoid flattening the animation.
-const REPROCESSABLE = new Set(["image/jpeg", "image/png", "image/webp"]);
+// AVIF is re-encoded as AVIF (sharp keeps the input format).
+const REPROCESSABLE = new Set(["image/jpeg", "image/png", "image/webp", "image/avif"]);
 
 // multer's own limit errors (too big, wrong field, too many files) are client
 // mistakes. The error handler turns them into a 400 with one of these messages.
@@ -36,7 +37,10 @@ const SHARP_FORMAT_TO_MIME: Record<string, string> = {
 
 async function detectImageMime(buffer: Buffer): Promise<string | null> {
   try {
-    const { format } = await sharp(buffer).metadata();
+    const { format, compression } = await sharp(buffer).metadata();
+    // sharp reports AVIF as the HEIF container with AV1 compression. Other HEIF
+    // (e.g. iPhone HEIC, compression "hevc") isn't accepted: browsers can't show it.
+    if (format === "heif") return compression === "av1" ? "image/avif" : null;
     return (format && SHARP_FORMAT_TO_MIME[format]) ?? null;
   } catch {
     return null; // not an image sharp can read
@@ -49,7 +53,7 @@ export const upload = multer({
   fileFilter: (_req, file, cb) => {
     // Header-level check — client-reported MIME type
     if (!ALLOWED_MIME_TYPES.includes(file.mimetype)) {
-      return cb(new BadRequestError("Only JPEG, PNG, WebP, and GIF images are allowed") as any);
+      return cb(new BadRequestError("Only JPEG, PNG, WebP, AVIF and GIF images are allowed") as any);
     }
     cb(null, true);
   },
@@ -76,6 +80,8 @@ export async function validateImageBuffer(
       if (!mime || !ALLOWED_MIME_TYPES.includes(mime)) {
         return next(new BadRequestError("Uploaded file is not a valid image"));
       }
+      // Store it under its real type, whatever the browser claimed.
+      file.mimetype = mime;
 
       if (REPROCESSABLE.has(mime)) {
         // .rotate() bakes in EXIF orientation before metadata is dropped; sharp
